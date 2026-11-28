@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25T16:25:11+00:00",
+  "generated_at": "2026-11-28T14:43:12+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -1333,7 +1333,7 @@
     {
       "id": "tracker:52bt",
       "name": "52BT",
-      "homepage": "https://71zlavfb.529075.xyz/",
+      "homepage": "https://ytxwhdnw.529075.xyz/",
       "hosts": [
         "0i8durjc.529075.xyz",
         "0uymtmbw.529075.xyz",
@@ -1349,15 +1349,15 @@
         "efn74pwm.529075.xyz",
         "ft28p1q8.529076.xyz",
         "h38jny4v.529076.xyz",
-        "ifz487ay.529076.xyz",
         "jsrtlgzx.529075.xyz",
         "kniqgmy2.529075.xyz",
         "l5vuntoi.529076.xyz",
-        "q0nw83uf.529075.xyz",
         "sftmtj84.529076.xyz",
+        "u5m2egbz.529076.xyz",
         "uld0z50p.529076.xyz",
         "wk98up47.529075.xyz",
-        "ytow713o.529076.xyz"
+        "ytow713o.529076.xyz",
+        "ytxwhdnw.529075.xyz"
       ],
       "privacy": "public",
       "language": "en-US",
@@ -2674,59 +2674,89 @@
       ],
       "privacy": "private",
       "language": "pt-BR",
-      "uses_api": false,
+      "uses_api": true,
       "codebase": "Custom",
       "codebase_source": "unknown",
       "mappings": [
         {
-          "id": 2,
+          "id": 42,
           "cat": "XXX",
-          "desc": "Adultos"
+          "desc": "Adultos / Estúdios"
         },
         {
-          "id": 23,
-          "cat": "XXX",
-          "desc": "Adultos: Gay"
+          "id": 4,
+          "cat": "Movies",
+          "desc": "Filmes e Séries / Filmes"
         },
         {
-          "id": 48,
-          "cat": "XXX",
-          "desc": "Adultos: Hentai"
+          "id": 68,
+          "cat": "Other",
+          "desc": "Modelos 3D / Impressão 3D"
+        },
+        {
+          "id": 58,
+          "cat": "Books/EBook",
+          "desc": "Livros e HQs / Livros"
+        },
+        {
+          "id": 34,
+          "cat": "PC/Games",
+          "desc": "Jogos / PC"
+        },
+        {
+          "id": 47,
+          "cat": "Other",
+          "desc": "Cursos / Videoaulas"
+        },
+        {
+          "id": 24,
+          "cat": "PC",
+          "desc": "Aplicativos / Windows"
+        },
+        {
+          "id": 54,
+          "cat": "Books/Technical",
+          "desc": "Cursos / Apostilas"
+        },
+        {
+          "id": 69,
+          "cat": "Other",
+          "desc": "Modelos 3D / CAD e modelagem"
         },
         {
           "id": 18,
           "cat": "XXX",
-          "desc": "Adultos: OnlyFans"
+          "desc": "Adultos / Criadores"
         },
         {
-          "id": 21,
-          "cat": "XXX",
-          "desc": "Adultos: Transex/Female"
+          "id": 20,
+          "cat": "Books/Comics",
+          "desc": "Livros e HQs / HQs"
         },
         {
-          "id": 42,
-          "cat": "XXX",
-          "desc": "Adultos: XXX"
+          "id": 7,
+          "cat": "PC/Games",
+          "desc": "Jogos"
         },
         {
-          "id": 11,
-          "cat": "TV/Anime",
-          "desc": "Anime"
+          "id": 36,
+          "cat": "PC/Mac",
+          "desc": "Jogos / Mac"
         },
         {
-          "id": 60,
-          "cat": "TV/Anime",
-          "desc": "Anime: Anime"
+          "id": 25,
+          "cat": "PC/Mac",
+          "desc": "Aplicativos / macOS"
         },
         {
-          "id": 59,
-          "cat": "TV/Anime",
-          "desc": "Anime: Filmes"
+          "id": 3,
+          "cat": "TV",
+          "desc": "Filmes e Séries / Séries"
         },
         {
-          "id": 61,
-          "cat": "TV/Anime",
-          "desc": "Anime: Séries"
+          "id": 49,
+          "cat": "PC/Mobile-Android",
+          "desc": "Jogos / Android"
         },
         {
           "id": 6,
@@ -2734,39 +2764,39 @@
           "desc": "Aplicativos"
         },
         {
-          "id": 26,
-          "cat": "PC/Mobile-Android",
-          "desc": "Aplicativos: Android"
-        },
-        {
-          "id": 29,
-          "cat": "PC/Mobile-iOS",
-          "desc": "Aplicativos: iPad"
-        },
-        {
-          "id": 28,
-          "cat": "PC/Mobile-iOS",
-          "desc": "Aplicativos: iPhone"
-        },
-        {
-          "id": 30,
-          "cat": "PC/Mobile-iOS",
-          "desc": "Aplicativos: iPod"
+          "id": 10,
+          "cat": "XXX/ImageSet",
+          "desc": "Adultos / Fotos"
         },
         {
           "id": 27,
           "cat": "PC",
-          "desc": "Aplicativos: Linux"
+          "desc": "Aplicativos / Linux"
         },
         {
-          "id": 25,
-          "cat": "PC/Mac",
-          "desc": "Aplicativos: Mac"
+          "id": 62,
+          "cat": "Books/Mags",
+          "desc": "Livros e HQs / Revistas"
         },
         {
-          "id": 24,
-          "cat": "PC/0day",
-          "desc": "Aplicativos: Windows"
+          "id": 26,
+          "cat": "PC/Mobile-Android",
+          "desc": "Aplicativos / Android"
+        },
+        {
+          "id": 56,
+          "cat": "Audio/Audiobook",
+          "desc": "Livros e HQs / Audiolivros"
+        },
+        {
+          "id": 5,
+          "cat": "Books",
+          "desc": "Livros e HQs"
+        },
+        {
+          "id": 81,
+          "cat": "Console/Other",
+          "desc": "Jogos / PS1"
         },
         {
           "id": 8,
@@ -2774,234 +2804,159 @@
           "desc": "Cursos"
         },
         {
-          "id": 54,
-          "cat": "Other",
-          "desc": "Cursos: Apostila"
-        },
-        {
-          "id": 44,
-          "cat": "Other",
-          "desc": "Cursos: Cursos"
-        },
-        {
-          "id": 47,
-          "cat": "Other",
-          "desc": "Cursos: Video Aula"
-        },
-        {
-          "id": 5,
-          "cat": "Books",
-          "desc": "Ebook"
-        },
-        {
-          "id": 56,
-          "cat": "Audio/Audiobook",
-          "desc": "Ebook: Audio-book"
-        },
-        {
-          "id": 20,
-          "cat": "Books/Comics",
-          "desc": "Ebook: HQs"
-        },
-        {
-          "id": 58,
-          "cat": "Books/EBook",
-          "desc": "Ebook: Livros"
+          "id": 28,
+          "cat": "PC/Mobile-iOS",
+          "desc": "Aplicativos / iOS"
         },
         {
           "id": 57,
           "cat": "Books/Comics",
-          "desc": "Ebook: Mangas"
+          "desc": "Livros e HQs / Mangás"
         },
         {
-          "id": 62,
-          "cat": "Books/Mags",
-          "desc": "Ebook: Revistas"
+          "id": 82,
+          "cat": "Console/Other",
+          "desc": "Jogos / PS2"
         },
         {
-          "id": 4,
-          "cat": "Movies",
-          "desc": "Filmes"
+          "id": 67,
+          "cat": "Other",
+          "desc": "Modelos 3D"
         },
         {
-          "id": 10,
-          "cat": "XXX",
-          "desc": "Fotos"
-        },
-        {
-          "id": 55,
-          "cat": "XXX",
-          "desc": "Fotos: Revistas, Livros e Fotos"
-        },
-        {
-          "id": 7,
-          "cat": "Console",
-          "desc": "Jogos"
-        },
-        {
-          "id": 49,
-          "cat": "Console",
-          "desc": "Jogos: Android"
-        },
-        {
-          "id": 40,
-          "cat": "Console",
-          "desc": "Jogos: Dreamcast"
-        },
-        {
-          "id": 31,
-          "cat": "Console",
-          "desc": "Jogos: Emulação"
-        },
-        {
-          "id": 35,
-          "cat": "Console",
-          "desc": "Jogos: Emuladores e Roms"
-        },
-        {
-          "id": 36,
-          "cat": "PC/Mac",
-          "desc": "Jogos: Mac"
-        },
-        {
-          "id": 46,
-          "cat": "Console/NDS",
-          "desc": "Jogos: Nintendo DS"
-        },
-        {
-          "id": 32,
-          "cat": "Console",
-          "desc": "Jogos: Nintendo Switch"
-        },
-        {
-          "id": 65,
-          "cat": "Console",
-          "desc": "Jogos: Nintendo Switch2"
-        },
-        {
-          "id": 34,
-          "cat": "PC/Games",
-          "desc": "Jogos: PC"
-        },
-        {
-          "id": 37,
-          "cat": "Console",
-          "desc": "Jogos: PS1"
-        },
-        {
-          "id": 38,
-          "cat": "Console",
-          "desc": "Jogos: PS2"
+          "id": 71,
+          "cat": "PC",
+          "desc": "Aplicativos / Plug-ins e extensões"
         },
         {
           "id": 39,
           "cat": "Console/PS3",
-          "desc": "Jogos: PS3"
-        },
-        {
-          "id": 33,
-          "cat": "Console/PS4",
-          "desc": "Jogos: PS4"
-        },
-        {
-          "id": 64,
-          "cat": "Console",
-          "desc": "Jogos: PS5"
-        },
-        {
-          "id": 50,
-          "cat": "Console/PSP",
-          "desc": "Jogos: PSP"
-        },
-        {
-          "id": 45,
-          "cat": "Console/Wii",
-          "desc": "Jogos: Wii"
-        },
-        {
-          "id": 41,
-          "cat": "Console/XBox 360",
-          "desc": "Jogos: X360"
-        },
-        {
-          "id": 43,
-          "cat": "Console/XBox",
-          "desc": "Jogos: Xbox"
-        },
-        {
-          "id": 53,
-          "cat": "Console/XBox One",
-          "desc": "Jogos: Xbox One"
+          "desc": "Jogos / PS3"
         },
         {
           "id": 1,
           "cat": "Other",
-          "desc": "Outros"
+          "desc": "Diversos"
         },
         {
-          "id": 14,
-          "cat": "Other",
-          "desc": "Outros: Add-ons"
+          "id": 33,
+          "cat": "Console/PS4",
+          "desc": "Jogos / PS4"
         },
         {
-          "id": 19,
-          "cat": "Other",
-          "desc": "Outros: Extensões"
+          "id": 2,
+          "cat": "XXX",
+          "desc": "Adultos"
         },
         {
-          "id": 16,
-          "cat": "Other",
-          "desc": "Outros: Fonts"
+          "id": 64,
+          "cat": "Console",
+          "desc": "Jogos / PS5"
         },
         {
-          "id": 17,
-          "cat": "Other",
-          "desc": "Outros: MOD"
+          "id": 50,
+          "cat": "Console/PSP",
+          "desc": "Jogos / PSP"
         },
         {
-          "id": 13,
-          "cat": "Other",
-          "desc": "Outros: Pack de Imagens"
+          "id": 83,
+          "cat": "Console/XBox",
+          "desc": "Jogos / Xbox"
         },
         {
-          "id": 15,
-          "cat": "Other",
-          "desc": "Outros: Plug-ins"
+          "id": 41,
+          "cat": "Console/XBox 360",
+          "desc": "Jogos / Xbox 360"
         },
         {
-          "id": 12,
-          "cat": "Other",
-          "desc": "Outros: Scripts"
+          "id": 72,
+          "cat": "Console/Other",
+          "desc": "Jogos / NES"
         },
         {
-          "id": 22,
-          "cat": "Other",
-          "desc": "Outros: Vetores"
+          "id": 73,
+          "cat": "Console/Other",
+          "desc": "Jogos / SNES"
         },
         {
-          "id": 3,
-          "cat": "TV",
-          "desc": "Series"
+          "id": 74,
+          "cat": "Console/Other",
+          "desc": "Jogos / N64"
         },
         {
-          "id": 9,
-          "cat": "TV",
-          "desc": "Tv"
+          "id": 75,
+          "cat": "Console/Other",
+          "desc": "Jogos / GameCube"
         },
         {
-          "id": 51,
-          "cat": "TV",
-          "desc": "Tv: Aberta"
+          "id": 45,
+          "cat": "Console/Wii",
+          "desc": "Jogos / Wii"
         },
         {
-          "id": 52,
-          "cat": "TV/Sport",
-          "desc": "Tv: Esportes"
+          "id": 32,
+          "cat": "Console",
+          "desc": "Jogos / Nintendo Switch"
         },
         {
-          "id": 63,
-          "cat": "TV",
-          "desc": "Tv: Fechada"
+          "id": 65,
+          "cat": "Console",
+          "desc": "Jogos / Nintendo Switch 2"
+        },
+        {
+          "id": 76,
+          "cat": "Console/Other",
+          "desc": "Jogos / Game Boy/GBC"
+        },
+        {
+          "id": 77,
+          "cat": "Console/Other",
+          "desc": "Jogos / GBA"
+        },
+        {
+          "id": 46,
+          "cat": "Console/NDS",
+          "desc": "Jogos / Nintendo DS"
+        },
+        {
+          "id": 78,
+          "cat": "Console/Other",
+          "desc": "Jogos / Master System"
+        },
+        {
+          "id": 79,
+          "cat": "Console/Other",
+          "desc": "Jogos / Mega Drive"
+        },
+        {
+          "id": 80,
+          "cat": "Console/Other",
+          "desc": "Jogos / Dreamcast"
+        },
+        {
+          "id": 84,
+          "cat": "Console/Other",
+          "desc": "Jogos / Arcade"
+        },
+        {
+          "id": 85,
+          "cat": "Console/Other",
+          "desc": "Jogos / Neo Geo"
+        },
+        {
+          "id": 86,
+          "cat": "Console/Other",
+          "desc": "Jogos / Atari"
+        },
+        {
+          "id": 87,
+          "cat": "Console/Other",
+          "desc": "Jogos / Vários sistemas"
+        },
+        {
+          "id": "anime",
+          "cat": "TV/Anime",
+          "desc": "Séries / Anime"
         }
       ],
       "search": null,
@@ -17215,6 +17170,11 @@
           "id": 4,
           "cat": "Audio",
           "desc": "SoundTrack"
+        },
+        {
+          "id": 5,
+          "cat": "Audio/Audiobook",
+          "desc": "Audiobook"
         }
       ],
       "search": {
@@ -19623,8 +19583,8 @@
         },
         {
           "id": 137,
-          "cat": "Books/Comics",
-          "desc": "ePaper > Comics"
+          "cat": "Books/Mags",
+          "desc": "ePaper > ePaper"
         },
         {
           "id": 76,
@@ -30493,6 +30453,7 @@
       "name": "HunTorrent",
       "homepage": "https://huntorrent.org/",
       "hosts": [
+        "bithorlo.info",
         "huntorrent.eu",
         "huntorrent.net",
         "huntorrent.org"
@@ -30749,74 +30710,109 @@
       "codebase_source": "prowlarr_comment",
       "mappings": [
         {
-          "id": 12,
-          "cat": "XXX",
-          "desc": "Adult"
+          "id": 46,
+          "cat": "Movies",
+          "desc": "Movie Parodie"
         },
         {
-          "id": 5,
-          "cat": "PC/Mobile-Android",
-          "desc": "Android"
+          "id": 11,
+          "cat": "Movies/DVD",
+          "desc": "Movie DVD-R"
         },
         {
-          "id": 30,
-          "cat": "PC/Mobile-iOS",
-          "desc": "iOS / iPhone"
+          "id": 13,
+          "cat": "Movies/HD",
+          "desc": "Movie 1080p"
         },
         {
-          "id": 7,
-          "cat": "PC/0day",
-          "desc": "Windows"
+          "id": 14,
+          "cat": "Movies/HD",
+          "desc": "Movie 720p"
         },
         {
-          "id": 8,
-          "cat": "PC",
-          "desc": "Linux"
+          "id": 15,
+          "cat": "Movies/3D",
+          "desc": "Movie 3D"
         },
         {
-          "id": 9,
-          "cat": "PC/Mac",
-          "desc": "Mac"
+          "id": 17,
+          "cat": "Movies/HD",
+          "desc": "Movie BDRip"
         },
         {
-          "id": 40,
-          "cat": "PC",
-          "desc": "Emulatori"
+          "id": 21,
+          "cat": "Movies/Other",
+          "desc": "Movie Films"
         },
         {
-          "id": 34,
-          "cat": "PC",
-          "desc": "Student's Office"
+          "id": 25,
+          "cat": "Movies/UHD",
+          "desc": "Movie 4K-UltraHD"
         },
         {
-          "id": 6,
-          "cat": "Books/EBook",
-          "desc": "Books"
+          "id": 28,
+          "cat": "Movies",
+          "desc": "Animazione --> Film"
         },
         {
-          "id": 45,
-          "cat": "Books/Comics",
-          "desc": "Fumetti"
+          "id": 29,
+          "cat": "TV",
+          "desc": "Animazione --> Serie"
         },
         {
-          "id": 51,
-          "cat": "Books/EBook",
-          "desc": "Pdf"
+          "id": 35,
+          "cat": "TV/Documentary",
+          "desc": "Documentari"
         },
         {
-          "id": 33,
-          "cat": "Books/EBook",
-          "desc": "Romanzi"
+          "id": 36,
+          "cat": "Movies",
+          "desc": "Movie TNT-Village"
         },
         {
-          "id": 26,
-          "cat": "Books/Mags",
-          "desc": "Edicola: Giornali/Quotidiani"
+          "id": 37,
+          "cat": "TV/Sport",
+          "desc": "Sport / Gare"
         },
         {
-          "id": 3,
-          "cat": "PC/Games",
-          "desc": "Games PC"
+          "id": 38,
+          "cat": "Movies",
+          "desc": "Commedia"
+        },
+        {
+          "id": 39,
+          "cat": "Movies/HD",
+          "desc": "Movie BDRip TNT"
+        },
+        {
+          "id": 19,
+          "cat": "TV/HD",
+          "desc": "TV Show 1080p"
+        },
+        {
+          "id": 20,
+          "cat": "TV/HD",
+          "desc": "TV Show 720"
+        },
+        {
+          "id": 24,
+          "cat": "TV/SD",
+          "desc": "TV Show Standard"
+        },
+        {
+          "id": 50,
+          "cat": "TV",
+          "desc": "TV Show (TNT Village)"
+        },
+        {
+          "id": 53,
+          "cat": "TV",
+          "desc": "TV Show Programmi TV"
+        },
+        {
+          "id": 52,
+          "cat": "TV",
+          "desc": "TV Show Video Corsi"
         },
         {
           "id": 27,
@@ -30839,9 +30835,69 @@
           "desc": "Games Nintendo"
         },
         {
-          "id": 2,
-          "cat": "Audio",
-          "desc": "Music"
+          "id": 3,
+          "cat": "PC/Games",
+          "desc": "Games PC"
+        },
+        {
+          "id": 40,
+          "cat": "PC",
+          "desc": "Emulatori"
+        },
+        {
+          "id": 7,
+          "cat": "PC/0day",
+          "desc": "Windows"
+        },
+        {
+          "id": 8,
+          "cat": "PC",
+          "desc": "Linux"
+        },
+        {
+          "id": 9,
+          "cat": "PC/Mac",
+          "desc": "Macintosh-Apple"
+        },
+        {
+          "id": 34,
+          "cat": "PC",
+          "desc": "Student's Office"
+        },
+        {
+          "id": 5,
+          "cat": "PC/Mobile-Android",
+          "desc": "Android"
+        },
+        {
+          "id": 30,
+          "cat": "PC/Mobile-iOS",
+          "desc": "iOS / iPhone"
+        },
+        {
+          "id": 45,
+          "cat": "Books/Comics",
+          "desc": "Fumetti"
+        },
+        {
+          "id": 51,
+          "cat": "Books/EBook",
+          "desc": "Pdf"
+        },
+        {
+          "id": 6,
+          "cat": "Books/EBook",
+          "desc": "Books"
+        },
+        {
+          "id": 33,
+          "cat": "Books/EBook",
+          "desc": "Romanzi"
+        },
+        {
+          "id": 26,
+          "cat": "Books/Mags",
+          "desc": "Edicola: Giornali/Quotidiani"
         },
         {
           "id": 48,
@@ -30854,104 +30910,9 @@
           "desc": "Radio Trasmissioni"
         },
         {
-          "id": 17,
-          "cat": "Movies/HD",
-          "desc": "Movie BDRip"
-        },
-        {
-          "id": 39,
-          "cat": "Movies/HD",
-          "desc": "Movie BDRip TNT"
-        },
-        {
-          "id": 21,
-          "cat": "Movies/Other",
-          "desc": "Movie Films"
-        },
-        {
-          "id": 11,
-          "cat": "Movies/DVD",
-          "desc": "Movie DVD-R"
-        },
-        {
-          "id": 14,
-          "cat": "Movies/HD",
-          "desc": "Movie 720p"
-        },
-        {
-          "id": 13,
-          "cat": "Movies/HD",
-          "desc": "Movie 1080p"
-        },
-        {
-          "id": 15,
-          "cat": "Movies/3D",
-          "desc": "Movie 3D"
-        },
-        {
-          "id": 25,
-          "cat": "Movies/UHD",
-          "desc": "Movie UHD"
-        },
-        {
-          "id": 36,
-          "cat": "Movies",
-          "desc": "Movie TNT"
-        },
-        {
-          "id": 24,
-          "cat": "TV/SD",
-          "desc": "TV Show Standard"
-        },
-        {
-          "id": 19,
-          "cat": "TV/HD",
-          "desc": "TV Show 1080p"
-        },
-        {
-          "id": 20,
-          "cat": "TV/HD",
-          "desc": "TV Show 720"
-        },
-        {
-          "id": 50,
-          "cat": "TV",
-          "desc": "TV Show TNT"
-        },
-        {
-          "id": 28,
-          "cat": "TV/Anime",
-          "desc": "Anime"
-        },
-        {
-          "id": 29,
-          "cat": "TV",
-          "desc": "Cartoons"
-        },
-        {
-          "id": 37,
-          "cat": "TV/Sport",
-          "desc": "Sport"
-        },
-        {
-          "id": 35,
-          "cat": "TV/Documentary",
-          "desc": "Documentari"
-        },
-        {
-          "id": 38,
-          "cat": "Movies",
-          "desc": "Commedia"
-        },
-        {
-          "id": 46,
-          "cat": "Movies",
-          "desc": "Movie Parodie"
-        },
-        {
-          "id": 4,
-          "cat": "Other",
-          "desc": "Other"
+          "id": 2,
+          "cat": "Audio",
+          "desc": "Music"
         },
         {
           "id": 23,
@@ -30962,6 +30923,16 @@
           "id": 42,
           "cat": "Other",
           "desc": "Disegni e Modelli"
+        },
+        {
+          "id": 4,
+          "cat": "Other",
+          "desc": "Other"
+        },
+        {
+          "id": 12,
+          "cat": "XXX",
+          "desc": "Adult"
         },
         {
           "id": 16,
@@ -38429,6 +38400,11 @@
           "desc": "AV Linux"
         },
         {
+          "id": 51,
+          "cat": "PC/ISO",
+          "desc": "AxOS"
+        },
+        {
           "id": 1231,
           "cat": "PC/ISO",
           "desc": "Backbox"
@@ -38862,6 +38838,11 @@
           "id": 2290,
           "cat": "PC/ISO",
           "desc": "FuryBSD"
+        },
+        {
+          "id": 52,
+          "cat": "PC/ISO",
+          "desc": "FUSS"
         },
         {
           "id": 2256,
@@ -39921,7 +39902,7 @@
         {
           "id": 2222,
           "cat": "PC/ISO",
-          "desc": "Univention Corporate"
+          "desc": "Univention Corporate Server"
         },
         {
           "id": 2149,
@@ -41243,11 +41224,11 @@
         "09y0il0i.8800593.xyz",
         "0dz0z4ll.8800594.xyz",
         "1n7cba2l.8800594.xyz",
+        "1x3f6jqi.8800594.xyz",
         "3da62obz.8800594.xyz",
         "64pvm8t5.8800591.xyz",
         "8ctnktjz.8800591.xyz",
         "9nre48ty.8800593.xyz",
-        "bc8s64gh.8800592.xyz",
         "cad4c58f.8800592.xyz",
         "clmclm.com",
         "ddva3qou.8800593.xyz",
@@ -41256,10 +41237,10 @@
         "h1nce2b5.8800591.xyz",
         "hsg8scvc.8800593.xyz",
         "j2nd5a3g.8800591.xyz",
-        "jg3ry47f.8800593.xyz",
         "kdahz0jv.8800592.xyz",
         "lv5rtav0.8800593.xyz",
         "magnetcatcat.com",
+        "mnoc5g40.8800592.xyz",
         "oxcz5mr1.8800592.xyz",
         "qetquy4s.8800593.xyz",
         "qpy7neeu.8800594.xyz",
@@ -41267,12 +41248,12 @@
         "u99bzkev.8800592.xyz",
         "v2m82n25.8800591.xyz",
         "vb5cvxjp.8800591.xyz",
-        "w91bn6ho.8800591.xyz",
-        "x1zle850.8800594.xyz",
+        "vvxtg2gy.8800593.xyz",
         "xzyfga3k.8800593.xyz",
         "y97x63dk.8800592.xyz",
         "ym8mc8vb.8800592.xyz",
-        "ypbxaab6.8800594.xyz"
+        "ypbxaab6.8800594.xyz",
+        "zcl69txv.8800591.xyz"
       ],
       "privacy": "public",
       "language": "en-US",
@@ -49451,6 +49432,11 @@
           "desc": " |- Старые Зарубежные Фильмы (HD, FHD, UHD, 3D)"
         },
         {
+          "id": 1382,
+          "cat": "Movies",
+          "desc": " |- Старые Зарубежные Фильмы (UHD)"
+        },
+        {
           "id": 220,
           "cat": "Movies",
           "desc": "Отечественное кино"
@@ -57245,6 +57231,11 @@
           "id": 1762,
           "cat": "XXX",
           "desc": "Фетиш / Fetish"
+        },
+        {
+          "id": 1881,
+          "cat": "XXX",
+          "desc": "Нетрадиционное VR и 3D-видео / Special Interest Virtual Reality & 3D Adult Video "
         },
         {
           "id": 1681,
