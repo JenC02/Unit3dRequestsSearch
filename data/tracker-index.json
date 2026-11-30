@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T14:43:12+00:00",
+  "generated_at": "2026-11-30T17:42:55+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -39060,6 +39060,11 @@
           "desc": "Kxstudio"
         },
         {
+          "id": 53,
+          "cat": "PC/ISO",
+          "desc": "LajtLinux"
+        },
+        {
           "id": 2258,
           "cat": "PC/ISO",
           "desc": "Lakka"
@@ -39295,6 +39300,11 @@
           "desc": "Obarun"
         },
         {
+          "id": 57,
+          "cat": "PC/ISO",
+          "desc": "Omarchy"
+        },
+        {
           "id": 2211,
           "cat": "PC/ISO",
           "desc": "Omarine"
@@ -39425,6 +39435,11 @@
           "desc": "Pfsense"
         },
         {
+          "id": 54,
+          "cat": "PC/ISO",
+          "desc": "PH4NTXM"
+        },
+        {
           "id": 2233,
           "cat": "PC/ISO",
           "desc": "PI MusicBox"
@@ -39498,6 +39513,11 @@
           "id": 2108,
           "cat": "PC/ISO",
           "desc": "Q4OS"
+        },
+        {
+          "id": 58,
+          "cat": "PC/ISO",
+          "desc": "Quarkos"
         },
         {
           "id": 2109,
@@ -39683,6 +39703,11 @@
           "id": 2303,
           "cat": "PC/ISO",
           "desc": "Slimbook OS"
+        },
+        {
+          "id": 55,
+          "cat": "PC/ISO",
+          "desc": "Sloth OS"
         },
         {
           "id": 2124,
@@ -41223,6 +41248,7 @@
         "027bpblv.8800592.xyz",
         "09y0il0i.8800593.xyz",
         "0dz0z4ll.8800594.xyz",
+        "18lryceh.8800591.xyz",
         "1n7cba2l.8800594.xyz",
         "1x3f6jqi.8800594.xyz",
         "3da62obz.8800594.xyz",
@@ -41236,14 +41262,17 @@
         "gip5amwp.8800594.xyz",
         "h1nce2b5.8800591.xyz",
         "hsg8scvc.8800593.xyz",
+        "ibt72otb.8800593.xyz",
         "j2nd5a3g.8800591.xyz",
         "kdahz0jv.8800592.xyz",
+        "kkx5zcmu.8800592.xyz",
         "lv5rtav0.8800593.xyz",
         "magnetcatcat.com",
         "mnoc5g40.8800592.xyz",
         "oxcz5mr1.8800592.xyz",
         "qetquy4s.8800593.xyz",
         "qpy7neeu.8800594.xyz",
+        "rag60oy1.8800594.xyz",
         "sngszic3.8800591.xyz",
         "u99bzkev.8800592.xyz",
         "v2m82n25.8800591.xyz",
@@ -56085,14 +56114,69 @@
       "codebase_source": "prowlarr_comment",
       "mappings": [
         {
-          "id": 10,
-          "cat": "PC/Games",
-          "desc": "Windows"
+          "id": 68,
+          "cat": "Console/NDS",
+          "desc": "3DS"
         },
         {
-          "id": 11,
-          "cat": "PC/Mac",
-          "desc": "Macintosh"
+          "id": 49,
+          "cat": "PC/Mobile-Android",
+          "desc": "Android"
+        },
+        {
+          "id": 71,
+          "cat": "PC/0day",
+          "desc": "Applications/Tools"
+        },
+        {
+          "id": 77,
+          "cat": "Other",
+          "desc": "Arcade"
+        },
+        {
+          "id": 72,
+          "cat": "Other",
+          "desc": "Board Games"
+        },
+        {
+          "id": 53,
+          "cat": "Books",
+          "desc": "Books/Mags"
+        },
+        {
+          "id": 60,
+          "cat": "Books",
+          "desc": "Comics"
+        },
+        {
+          "id": 54,
+          "cat": "Other",
+          "desc": "Updates/Fixes"
+        },
+        {
+          "id": 15,
+          "cat": "Console/NDS",
+          "desc": "DS"
+        },
+        {
+          "id": 57,
+          "cat": "Console/Other",
+          "desc": "Gamecube"
+        },
+        {
+          "id": 58,
+          "cat": "Audio/Video",
+          "desc": "Gaming Videos"
+        },
+        {
+          "id": 17,
+          "cat": "Books",
+          "desc": "Guides"
+        },
+        {
+          "id": 65,
+          "cat": "PC/Mobile-iOS",
+          "desc": "iOS"
         },
         {
           "id": 47,
@@ -56100,29 +56184,34 @@
           "desc": "Linux"
         },
         {
-          "id": 56,
-          "cat": "PC",
-          "desc": "VR"
+          "id": 11,
+          "cat": "PC/Mac",
+          "desc": "Macintosh"
         },
         {
-          "id": 14,
-          "cat": "Console/XBox",
-          "desc": "Xbox"
+          "id": 59,
+          "cat": "Other",
+          "desc": "Mods"
         },
         {
-          "id": 61,
-          "cat": "Console/XBox 360",
-          "desc": "Xbox 360"
+          "id": 52,
+          "cat": "Audio",
+          "desc": "OST"
         },
         {
-          "id": 62,
-          "cat": "Console/XBox One",
-          "desc": "Xbox One"
+          "id": 78,
+          "cat": "Other",
+          "desc": "Other"
+        },
+        {
+          "id": 75,
+          "cat": "Other",
+          "desc": "Paper Crafting"
         },
         {
           "id": 43,
           "cat": "Console/PS3",
-          "desc": "Playstation "
+          "desc": "Playstation"
         },
         {
           "id": 63,
@@ -56140,39 +56229,14 @@
           "desc": "Playstation 4"
         },
         {
+          "id": 83,
+          "cat": "Console/PS4",
+          "desc": "Playstation 5"
+        },
+        {
           "id": 12,
           "cat": "Console/Other",
           "desc": "PSN"
-        },
-        {
-          "id": 57,
-          "cat": "Console/Other",
-          "desc": "Gamecube"
-        },
-        {
-          "id": 44,
-          "cat": "Console/Wii",
-          "desc": "Wii"
-        },
-        {
-          "id": 46,
-          "cat": "Console/Wii",
-          "desc": "Wii U"
-        },
-        {
-          "id": 76,
-          "cat": "Console/Other",
-          "desc": "Switch"
-        },
-        {
-          "id": 15,
-          "cat": "Console/NDS",
-          "desc": "DS"
-        },
-        {
-          "id": 68,
-          "cat": "Console/NDS",
-          "desc": "3DS"
         },
         {
           "id": 69,
@@ -56185,49 +56249,14 @@
           "desc": "PSVita"
         },
         {
-          "id": 65,
-          "cat": "PC/Mobile-iOS",
-          "desc": "iOS"
-        },
-        {
-          "id": 49,
-          "cat": "PC/Mobile-Android",
-          "desc": "Android"
-        },
-        {
-          "id": 66,
-          "cat": "PC/Mobile-Other",
-          "desc": "Windows Mobile"
-        },
-        {
-          "id": 53,
-          "cat": "Books",
-          "desc": "Books/Mags"
-        },
-        {
-          "id": 60,
-          "cat": "Books",
-          "desc": "Comics"
-        },
-        {
-          "id": 17,
-          "cat": "Books",
-          "desc": "Guides"
-        },
-        {
-          "id": 58,
-          "cat": "Audio/Video",
-          "desc": "Gaming Videos"
-        },
-        {
-          "id": 52,
-          "cat": "Audio",
-          "desc": "OST"
-        },
-        {
-          "id": 55,
+          "id": 48,
           "cat": "Other",
-          "desc": "Time for a Break"
+          "desc": "Retro"
+        },
+        {
+          "id": 76,
+          "cat": "Console/Other",
+          "desc": "Switch"
         },
         {
           "id": 81,
@@ -56235,44 +56264,44 @@
           "desc": "Videos"
         },
         {
-          "id": 59,
-          "cat": "Other",
-          "desc": "Mods"
+          "id": 56,
+          "cat": "PC",
+          "desc": "VR"
         },
         {
-          "id": 54,
-          "cat": "Other",
-          "desc": "Updates/Fixes"
+          "id": 44,
+          "cat": "Console/Wii",
+          "desc": "Wii"
         },
         {
-          "id": 71,
-          "cat": "PC/0day",
-          "desc": "Applications/Tools"
+          "id": 46,
+          "cat": "Console/Wii",
+          "desc": "Wii U"
         },
         {
-          "id": 48,
-          "cat": "Other",
-          "desc": "Retro"
+          "id": 10,
+          "cat": "PC/Games",
+          "desc": "Windows"
         },
         {
-          "id": 72,
-          "cat": "Other",
-          "desc": "Board Games"
+          "id": 66,
+          "cat": "PC/Mobile-Other",
+          "desc": "Windows Mobile"
         },
         {
-          "id": 75,
-          "cat": "Other",
-          "desc": "Paper Crafting"
+          "id": 14,
+          "cat": "Console/XBox",
+          "desc": "Xbox"
         },
         {
-          "id": 77,
-          "cat": "Other",
-          "desc": "Arcade"
+          "id": 61,
+          "cat": "Console/XBox 360",
+          "desc": "Xbox 360"
         },
         {
-          "id": 78,
-          "cat": "Other",
-          "desc": "Other"
+          "id": 62,
+          "cat": "Console/XBox One",
+          "desc": "Xbox One"
         }
       ],
       "search": {
