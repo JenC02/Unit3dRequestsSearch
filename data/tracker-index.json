@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:42:55+00:00",
+  "generated_at": "2026-12-02T00:40:44+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -1333,10 +1333,9 @@
     {
       "id": "tracker:52bt",
       "name": "52BT",
-      "homepage": "https://ytxwhdnw.529075.xyz/",
+      "homepage": "https://m31770xb.529075.xyz/",
       "hosts": [
         "0i8durjc.529075.xyz",
-        "0uymtmbw.529075.xyz",
         "2qvpkvjj.529076.xyz",
         "4iua2ymm.529076.xyz",
         "52btbt.icu",
@@ -1352,7 +1351,8 @@
         "jsrtlgzx.529075.xyz",
         "kniqgmy2.529075.xyz",
         "l5vuntoi.529076.xyz",
-        "sftmtj84.529076.xyz",
+        "m31770xb.529075.xyz",
+        "mpm8gwt5.529076.xyz",
         "u5m2egbz.529076.xyz",
         "uld0z50p.529076.xyz",
         "wk98up47.529075.xyz",
@@ -23848,6 +23848,11 @@
           "desc": "Classic Movies"
         },
         {
+          "id": 33,
+          "cat": "Movies",
+          "desc": "Movies/Pack"
+        },
+        {
           "id": 29,
           "cat": "Movies/UHD",
           "desc": "Movies UHD"
@@ -39493,6 +39498,11 @@
           "id": 2247,
           "cat": "PC/ISO",
           "desc": "Project Trident"
+        },
+        {
+          "id": 59,
+          "cat": "PC/ISO",
+          "desc": "Proton OS"
         },
         {
           "id": 1230,
@@ -77365,6 +77375,96 @@
       "search_source": "prowlarr"
     },
     {
+      "id": "tracker:sportshd-api",
+      "name": "SportsHD",
+      "homepage": "https://www.sportshd.online/",
+      "hosts": [
+        "sportshd.online"
+      ],
+      "privacy": "private",
+      "language": "en-US",
+      "uses_api": true,
+      "codebase": "UNIT3D",
+      "codebase_source": "prowlarr_comment",
+      "mappings": [
+        {
+          "id": 11,
+          "cat": "TV/Sport",
+          "desc": "Wrestling"
+        },
+        {
+          "id": 3,
+          "cat": "TV/Sport",
+          "desc": "Football"
+        },
+        {
+          "id": 4,
+          "cat": "TV/Sport",
+          "desc": "Boxing"
+        },
+        {
+          "id": 5,
+          "cat": "TV/Sport",
+          "desc": "UFC"
+        },
+        {
+          "id": 6,
+          "cat": "TV/Sport",
+          "desc": "Formula 1"
+        },
+        {
+          "id": 7,
+          "cat": "TV/Sport",
+          "desc": "NBA"
+        },
+        {
+          "id": 8,
+          "cat": "TV/Sport",
+          "desc": "NFL"
+        },
+        {
+          "id": 9,
+          "cat": "TV/Sport",
+          "desc": "Cricket"
+        },
+        {
+          "id": 10,
+          "cat": "TV/Sport",
+          "desc": "Darts"
+        },
+        {
+          "id": 12,
+          "cat": "TV/Sport",
+          "desc": "Sports Movie"
+        },
+        {
+          "id": 13,
+          "cat": "TV/Sport",
+          "desc": "Other"
+        }
+      ],
+      "search": {
+        "path": "torrents",
+        "query_param": "name",
+        "params": {
+          "view": "card",
+          "startYear": "{year}",
+          "endYear": "{year}",
+          "seasonNumber": "{season}",
+          "episodeNumber": "{episode}",
+          "tmdbId": "{tmdbId}",
+          "imdbId": "{imdbNumeric}",
+          "tvdbId": "{tvdbId}"
+        },
+        "category": {
+          "mode": "indexed",
+          "param": "categoryIds[{index}]",
+          "source": "native"
+        }
+      },
+      "search_source": "codebase"
+    },
+    {
       "id": "tracker:springsunday",
       "name": "SpringSunday",
       "homepage": "https://springsunday.net/",
@@ -81624,359 +81724,6 @@
         "category": {
           "mode": "keyed",
           "param": "filter_cat[{id}]",
-          "value": "1",
-          "source": "native"
-        }
-      },
-      "search_source": "prowlarr"
-    },
-    {
-      "id": "tracker:thenewheaven",
-      "name": "The New Heaven",
-      "homepage": "https://tnhv2.com/",
-      "hosts": [
-        "tnhv2.com"
-      ],
-      "privacy": "private",
-      "language": "de-DE",
-      "uses_api": false,
-      "codebase": "NetVision",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 55,
-          "cat": "PC",
-          "desc": "Appz - Linux"
-        },
-        {
-          "id": 56,
-          "cat": "PC/Mac",
-          "desc": "Appz - Mac"
-        },
-        {
-          "id": 57,
-          "cat": "PC/Mobile-Other",
-          "desc": "Appz - Mobile"
-        },
-        {
-          "id": 58,
-          "cat": "PC",
-          "desc": "Appz - Other"
-        },
-        {
-          "id": 59,
-          "cat": "PC/0day",
-          "desc": "Appz - Win"
-        },
-        {
-          "id": 61,
-          "cat": "TV/Documentary",
-          "desc": "Docus - 3D"
-        },
-        {
-          "id": 62,
-          "cat": "TV/Documentary",
-          "desc": "Docus - HD"
-        },
-        {
-          "id": 63,
-          "cat": "TV/Documentary",
-          "desc": "Docus - Pack"
-        },
-        {
-          "id": 64,
-          "cat": "TV/Documentary",
-          "desc": "Docus - SD"
-        },
-        {
-          "id": 65,
-          "cat": "TV/Documentary",
-          "desc": "Docus - UHD"
-        },
-        {
-          "id": 113,
-          "cat": "Books",
-          "desc": "Ebooks - E-Book´s"
-        },
-        {
-          "id": 115,
-          "cat": "Books",
-          "desc": "Ebooks - E-Learning"
-        },
-        {
-          "id": 116,
-          "cat": "Books",
-          "desc": "Ebooks - E-Paper"
-        },
-        {
-          "id": 129,
-          "cat": "Books",
-          "desc": "Ebooks - Tageszeitung"
-        },
-        {
-          "id": 67,
-          "cat": "PC/Games",
-          "desc": "Games -  Linux"
-        },
-        {
-          "id": 68,
-          "cat": "PC/Games",
-          "desc": "Games - Mac"
-        },
-        {
-          "id": 69,
-          "cat": "PC/Games",
-          "desc": "Games - Misc"
-        },
-        {
-          "id": 70,
-          "cat": "PC/Mobile-Other",
-          "desc": "Games - Mobile"
-        },
-        {
-          "id": 71,
-          "cat": "Console/NDS",
-          "desc": "Games - Nintendo"
-        },
-        {
-          "id": 72,
-          "cat": "PC/Games",
-          "desc": "Games - PC"
-        },
-        {
-          "id": 73,
-          "cat": "Console/PS4",
-          "desc": "Games - Playstation"
-        },
-        {
-          "id": 134,
-          "cat": "Console",
-          "desc": "Games - Wimmelbild"
-        },
-        {
-          "id": 74,
-          "cat": "Console/XBox",
-          "desc": "Games - XBOX"
-        },
-        {
-          "id": 76,
-          "cat": "Movies/HD",
-          "desc": "Movies - 1080P"
-        },
-        {
-          "id": 78,
-          "cat": "Movies/3D",
-          "desc": "Movies - 3D"
-        },
-        {
-          "id": 77,
-          "cat": "Movies/HD",
-          "desc": "Movies - 720P"
-        },
-        {
-          "id": 79,
-          "cat": "Movies/BluRay",
-          "desc": "Movies - Blu-ray"
-        },
-        {
-          "id": 83,
-          "cat": "Movies/DVD",
-          "desc": "Movies - DVD-R"
-        },
-        {
-          "id": 84,
-          "cat": "Movies",
-          "desc": "Movies - Int."
-        },
-        {
-          "id": 80,
-          "cat": "Movies/SD",
-          "desc": "Movies - SD"
-        },
-        {
-          "id": 85,
-          "cat": "Movies/UHD",
-          "desc": "Movies - UHD"
-        },
-        {
-          "id": 88,
-          "cat": "Audio",
-          "desc": "Music - Charts"
-        },
-        {
-          "id": 89,
-          "cat": "Audio",
-          "desc": "Music - DVD-R"
-        },
-        {
-          "id": 90,
-          "cat": "Audio/Lossless",
-          "desc": "Music - Flac"
-        },
-        {
-          "id": 111,
-          "cat": "Audio",
-          "desc": "Music - Hörspiel"
-        },
-        {
-          "id": 92,
-          "cat": "Audio",
-          "desc": "Music - Misc"
-        },
-        {
-          "id": 87,
-          "cat": "Audio/MP3",
-          "desc": "Music - MP3"
-        },
-        {
-          "id": 93,
-          "cat": "Audio",
-          "desc": "Music - OST"
-        },
-        {
-          "id": 95,
-          "cat": "Audio",
-          "desc": "Music - Pack"
-        },
-        {
-          "id": 94,
-          "cat": "Audio",
-          "desc": "Music - Sampler"
-        },
-        {
-          "id": 97,
-          "cat": "Audio/Video",
-          "desc": "Music - Video"
-        },
-        {
-          "id": 99,
-          "cat": "TV/HD",
-          "desc": "Serien - Blu-ray"
-        },
-        {
-          "id": 100,
-          "cat": "TV/HD",
-          "desc": "Serien - HD"
-        },
-        {
-          "id": 101,
-          "cat": "TV",
-          "desc": "Serien - Int."
-        },
-        {
-          "id": 102,
-          "cat": "TV/HD",
-          "desc": "Serien - Pack HD"
-        },
-        {
-          "id": 103,
-          "cat": "TV/SD",
-          "desc": "Serien - Pack SD"
-        },
-        {
-          "id": 104,
-          "cat": "TV/UHD",
-          "desc": "Serien - Pack UHD"
-        },
-        {
-          "id": 105,
-          "cat": "TV/SD",
-          "desc": "Serien - SD"
-        },
-        {
-          "id": 106,
-          "cat": "TV/UHD",
-          "desc": "Serien - UHD"
-        },
-        {
-          "id": 112,
-          "cat": "TV/Anime",
-          "desc": "Sonstiges - Anime"
-        },
-        {
-          "id": 117,
-          "cat": "Movies/UHD",
-          "desc": "Sonstiges - Kids"
-        },
-        {
-          "id": 118,
-          "cat": "Other",
-          "desc": "Sonstiges - Line"
-        },
-        {
-          "id": 120,
-          "cat": "Other",
-          "desc": "Sonstiges - Other"
-        },
-        {
-          "id": 109,
-          "cat": "TV/Sport",
-          "desc": "Sport - HD"
-        },
-        {
-          "id": 108,
-          "cat": "TV/Sport",
-          "desc": "Sport - SD"
-        },
-        {
-          "id": 132,
-          "cat": "Audio/Lossless",
-          "desc": "TNH - FLAC"
-        },
-        {
-          "id": 131,
-          "cat": "Audio/MP3",
-          "desc": "TNH - MP3"
-        },
-        {
-          "id": 133,
-          "cat": "Other",
-          "desc": "TNH - Rätseltorrent"
-        },
-        {
-          "id": 122,
-          "cat": "XXX/x264",
-          "desc": "XXX - HD"
-        },
-        {
-          "id": 123,
-          "cat": "XXX",
-          "desc": "XXX - Hentai"
-        },
-        {
-          "id": 124,
-          "cat": "XXX/Other",
-          "desc": "XXX - Other"
-        },
-        {
-          "id": 125,
-          "cat": "XXX/Pack",
-          "desc": "XXX - Pack"
-        },
-        {
-          "id": 126,
-          "cat": "XXX/SD",
-          "desc": "XXX - SD"
-        },
-        {
-          "id": 127,
-          "cat": "XXX/UHD",
-          "desc": "XXX - UHD"
-        }
-      ],
-      "search": {
-        "path": "browse.php",
-        "query_param": "search",
-        "params": {
-          "showsearch": "1",
-          "blah": "0",
-          "incldead": "1",
-          "orderby": "added",
-          "sort": "desc"
-        },
-        "category": {
-          "mode": "keyed",
-          "param": "c{id}",
           "value": "1",
           "source": "native"
         }
@@ -86696,133 +86443,6 @@
           "id": "other",
           "cat": "Other",
           "desc": "Other"
-        }
-      ],
-      "search": null,
-      "search_source": null
-    },
-    {
-      "id": "tracker:torrentcore",
-      "name": "Torrent[CORE]",
-      "homepage": "https://torrentcore.xyz/",
-      "hosts": [
-        "torrentcore.xyz"
-      ],
-      "privacy": "public",
-      "language": "en-US",
-      "uses_api": false,
-      "codebase": "Custom",
-      "codebase_source": "unknown",
-      "mappings": [
-        {
-          "id": "0DAY",
-          "cat": "PC/0day",
-          "desc": "Software 0DAY"
-        },
-        {
-          "id": "DVDR",
-          "cat": "Movies/DVD",
-          "desc": "Movies DVDR"
-        },
-        {
-          "id": "EBOOK",
-          "cat": "Books",
-          "desc": "Ebook"
-        },
-        {
-          "id": "FLAC",
-          "cat": "Audio/Lossless",
-          "desc": "Music FLAC"
-        },
-        {
-          "id": "GAMES",
-          "cat": "PC/Games",
-          "desc": "Games"
-        },
-        {
-          "id": "MP3",
-          "cat": "Audio/MP3",
-          "desc": "Music MP3"
-        },
-        {
-          "id": "MP4",
-          "cat": "Movies",
-          "desc": "Movies MP4"
-        },
-        {
-          "id": "PDA",
-          "cat": "PC/Mobile-Other",
-          "desc": "Software PDA"
-        },
-        {
-          "id": "PS3",
-          "cat": "Console/PS3",
-          "desc": "Games PS3"
-        },
-        {
-          "id": "TV",
-          "cat": "TV",
-          "desc": "TV"
-        },
-        {
-          "id": "TV-DVDRIP",
-          "cat": "TV/SD",
-          "desc": "TV DVDRIP"
-        },
-        {
-          "id": "TV-X265",
-          "cat": "TV/HD",
-          "desc": "TV X265"
-        },
-        {
-          "id": "TV-XVID",
-          "cat": "TV/SD",
-          "desc": "TV XVID"
-        },
-        {
-          "id": "UNKNOWN",
-          "cat": "Other",
-          "desc": "Unknown"
-        },
-        {
-          "id": "X264",
-          "cat": "Movies/HD",
-          "desc": "Movies X264"
-        },
-        {
-          "id": "XBOX360",
-          "cat": "Console/XBox 360",
-          "desc": "Games XBOX360"
-        },
-        {
-          "id": "XVID",
-          "cat": "Movies/SD",
-          "desc": "Movies XVID"
-        },
-        {
-          "id": "XXX",
-          "cat": "XXX",
-          "desc": "Adult"
-        },
-        {
-          "id": "XXX-0DAY",
-          "cat": "XXX",
-          "desc": "Adult 0DAY"
-        },
-        {
-          "id": "XXX-IMGSET",
-          "cat": "XXX/ImageSet",
-          "desc": "Adult IMGSET"
-        },
-        {
-          "id": "XXX-X264",
-          "cat": "XXX",
-          "desc": "Adult X264"
-        },
-        {
-          "id": "XXX-X265",
-          "cat": "XXX",
-          "desc": "Adult X265"
         }
       ],
       "search": null,
