@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T00:40:44+00:00",
+  "generated_at": "2026-12-03T05:52:39+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -2679,11 +2679,6 @@
       "codebase_source": "unknown",
       "mappings": [
         {
-          "id": 42,
-          "cat": "XXX",
-          "desc": "Adultos / Estúdios"
-        },
-        {
           "id": 4,
           "cat": "Movies",
           "desc": "Filmes e Séries / Filmes"
@@ -2724,11 +2719,6 @@
           "desc": "Modelos 3D / CAD e modelagem"
         },
         {
-          "id": 18,
-          "cat": "XXX",
-          "desc": "Adultos / Criadores"
-        },
-        {
           "id": 20,
           "cat": "Books/Comics",
           "desc": "Livros e HQs / HQs"
@@ -2762,11 +2752,6 @@
           "id": 6,
           "cat": "PC",
           "desc": "Aplicativos"
-        },
-        {
-          "id": 10,
-          "cat": "XXX/ImageSet",
-          "desc": "Adultos / Fotos"
         },
         {
           "id": 27,
@@ -2957,6 +2942,36 @@
           "id": "anime",
           "cat": "TV/Anime",
           "desc": "Séries / Anime"
+        },
+        {
+          "id": "photos",
+          "cat": "XXX/ImageSet",
+          "desc": "Adultos / Fotos"
+        },
+        {
+          "id": "straight",
+          "cat": "XXX",
+          "desc": "Adultos / Hétero"
+        },
+        {
+          "id": "gay",
+          "cat": "XXX",
+          "desc": "Adultos / Gay"
+        },
+        {
+          "id": "lesbian",
+          "cat": "XXX",
+          "desc": "Adultos / Lésbico"
+        },
+        {
+          "id": "trans",
+          "cat": "XXX",
+          "desc": "Adultos / Trans"
+        },
+        {
+          "id": "hentai",
+          "cat": "XXX",
+          "desc": "Adultos / Hentai"
         }
       ],
       "search": null,
@@ -55930,48 +55945,6 @@
       "search_source": "prowlarr"
     },
     {
-      "id": "tracker:periodical",
-      "name": "Periodical",
-      "homepage": "https://periodical.me/",
-      "hosts": [
-        "periodical.me"
-      ],
-      "privacy": "private",
-      "language": "en-US",
-      "uses_api": true,
-      "codebase": "Custom",
-      "codebase_source": "unknown",
-      "mappings": [
-        {
-          "id": 7000,
-          "cat": "Books",
-          "desc": "Books"
-        },
-        {
-          "id": 7010,
-          "cat": "Books/Mags",
-          "desc": "Books/Mags"
-        },
-        {
-          "id": 7020,
-          "cat": "Books/EBook",
-          "desc": "Books/EBook"
-        },
-        {
-          "id": 7030,
-          "cat": "Books/Comics",
-          "desc": "Books/Comics"
-        },
-        {
-          "id": 7040,
-          "cat": "Books/Other",
-          "desc": "Books/Other"
-        }
-      ],
-      "search": null,
-      "search_source": null
-    },
-    {
       "id": "tracker:phoenixproject",
       "name": "Phoenix Project",
       "homepage": "https://phoenixproject.app/",
@@ -77438,6 +77411,31 @@
           "desc": "Sports Movie"
         },
         {
+          "id": 14,
+          "cat": "TV/Sport",
+          "desc": "MLS"
+        },
+        {
+          "id": 15,
+          "cat": "TV/Sport",
+          "desc": "EFL Championship"
+        },
+        {
+          "id": 16,
+          "cat": "TV/Sport",
+          "desc": "Hockey"
+        },
+        {
+          "id": 17,
+          "cat": "TV/Sport",
+          "desc": "Field Hockey"
+        },
+        {
+          "id": 18,
+          "cat": "TV/Sport",
+          "desc": "Nascar"
+        },
+        {
           "id": 13,
           "cat": "TV/Sport",
           "desc": "Other"
@@ -88500,9 +88498,8 @@
     {
       "id": "tracker:torrentsome",
       "name": "Torrentsome",
-      "homepage": "https://torrentsome274.com/",
+      "homepage": "https://torrentsome275.com/",
       "hosts": [
-        "torrentsome259.com",
         "torrentsome260.com",
         "torrentsome261.com",
         "torrentsome262.com",
@@ -88517,7 +88514,8 @@
         "torrentsome271.com",
         "torrentsome272.com",
         "torrentsome273.com",
-        "torrentsome274.com"
+        "torrentsome274.com",
+        "torrentsome275.com"
       ],
       "privacy": "public",
       "language": "ko-KR",
@@ -88592,9 +88590,8 @@
     {
       "id": "tracker:torrenttip",
       "name": "Torrenttip",
-      "homepage": "https://torrenttip254.top/",
+      "homepage": "https://torrenttip255.top/",
       "hosts": [
-        "torrenttip239.top",
         "torrenttip240.top",
         "torrenttip241.top",
         "torrenttip242.top",
@@ -88609,7 +88606,8 @@
         "torrenttip251.top",
         "torrenttip252.top",
         "torrenttip253.top",
-        "torrenttip254.top"
+        "torrenttip254.top",
+        "torrenttip255.top"
       ],
       "privacy": "public",
       "language": "ko-KR",

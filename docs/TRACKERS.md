@@ -5,7 +5,7 @@
 > A generated search link is **not** proof that the search works on the website.
 > Search and category test results are recorded manually.
 
-**529 trackers** · **334 searchable**
+**528 trackers** · **334 searchable**
 
 Category links use fixed example terms so they can be tested manually.
 `*` means category selection requires JavaScript and the URL alone is insufficient.
@@ -409,7 +409,7 @@ Category links use fixed example terms so they can be tested manually.
 | [Shareisland](https://shareisland.org/) | UNIT3D | ✅ | ❔ | [Movies](https://shareisland.org/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=28), [TV](https://shareisland.org/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=24), [Audio](https://shareisland.org/torrents?view=card&name=Pink+Floyd&categoryIds[0]=26&categoryIds[1]=3), [Books](https://shareisland.org/torrents?view=card&name=Dune&categoryIds[0]=15&categoryIds[1]=17), [PC](https://shareisland.org/torrents?view=card&name=Half+Life&categoryIds[0]=7&categoryIds[1]=23), [Other](https://shareisland.org/torrents?view=card&name=Linux&categoryIds[0]=25) | 0/6 |
 | [SkipTheCommercials](https://skipthecommercials.xyz/) | UNIT3D | ✅ | ❔ | [Movies](https://skipthecommercials.xyz/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://skipthecommercials.xyz/torrents?view=card&name=The+Sopranos&categoryIds[0]=2) | 0/2 |
 | [SportsCora](https://sportscora.com/) | UNIT3D | ✅ | ❔ | [Movies](https://sportscora.com/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://sportscora.com/torrents?view=card&name=The+Sopranos&categoryIds[0]=2), [Audio](https://sportscora.com/torrents?view=card&name=Pink+Floyd&categoryIds[0]=3), [PC](https://sportscora.com/torrents?view=card&name=Half+Life&categoryIds[0]=5), [Console](https://sportscora.com/torrents?view=card&name=Super+Mario&categoryIds[0]=4) | 0/5 |
-| [SportsHD](https://www.sportshd.online/) | UNIT3D | ✅ | ❔ | [TV](https://www.sportshd.online/torrents?view=card&name=The+Sopranos&categoryIds[0]=11&categoryIds[1]=3&categoryIds[2]=4&categoryIds[3]=5&categoryIds[4]=6&categoryIds[5]=7&categoryIds[6]=8&categoryIds[7]=9&categoryIds[8]=10&categoryIds[9]=12&categoryIds[10]=13) | 0/1 |
+| [SportsHD](https://www.sportshd.online/) | UNIT3D | ✅ | ❔ | [TV](https://www.sportshd.online/torrents?view=card&name=The+Sopranos&categoryIds[0]=11&categoryIds[1]=3&categoryIds[2]=4&categoryIds[3]=5&categoryIds[4]=6&categoryIds[5]=7&categoryIds[6]=8&categoryIds[7]=9&categoryIds[8]=10&categoryIds[9]=12&categoryIds[10]=14&categoryIds[11]=15&categoryIds[12]=16&categoryIds[13]=17&categoryIds[14]=18&categoryIds[15]=13) | 0/1 |
 | [TeamFlix](https://tracker.teamflix.cc/) | UNIT3D | ✅ | ❔ | [Movies](https://tracker.teamflix.cc/torrents?view=card&name=Terminator&categoryIds[0]=7&categoryIds[1]=1), [TV](https://tracker.teamflix.cc/torrents?view=card&name=The+Sopranos&categoryIds[0]=8&categoryIds[1]=14&categoryIds[2]=10&categoryIds[3]=9&categoryIds[4]=11&categoryIds[5]=2&categoryIds[6]=16), [Audio](https://tracker.teamflix.cc/torrents?view=card&name=Pink+Floyd&categoryIds[0]=12&categoryIds[1]=6), [Books](https://tracker.teamflix.cc/torrents?view=card&name=Dune&categoryIds[0]=13), [PC](https://tracker.teamflix.cc/torrents?view=card&name=Half+Life&categoryIds[0]=3&categoryIds[1]=5), [Console](https://tracker.teamflix.cc/torrents?view=card&name=Super+Mario&categoryIds[0]=4&categoryIds[1]=15) | 0/6 |
 | [The Old School](https://theoldschool.cc/) | UNIT3D | ✅ | ❔ | [Movies](https://theoldschool.cc/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=6), [TV](https://theoldschool.cc/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=7&categoryIds[2]=8&categoryIds[3]=9&categoryIds[4]=10), [Books](https://theoldschool.cc/torrents?view=card&name=Dune&categoryIds[0]=3), [PC](https://theoldschool.cc/torrents?view=card&name=Half+Life&categoryIds[0]=5), [Console](https://theoldschool.cc/torrents?view=card&name=Super+Mario&categoryIds[0]=4) | 0/5 |
 | [TheLeachZone](https://tlzdigital.com/) | UNIT3D | ✅ | ❔ | [Movies](https://tlzdigital.com/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://tlzdigital.com/torrents?view=card&name=The+Sopranos&categoryIds[0]=2), [Audio](https://tlzdigital.com/torrents?view=card&name=Pink+Floyd&categoryIds[0]=3), [Books](https://tlzdigital.com/torrents?view=card&name=Dune&categoryIds[0]=4), [PC](https://tlzdigital.com/torrents?view=card&name=Half+Life&categoryIds[0]=6), [Console](https://tlzdigital.com/torrents?view=card&name=Super+Mario&categoryIds[0]=5), [Other](https://tlzdigital.com/torrents?view=card&name=Linux&categoryIds[0]=7) | 0/7 |
@@ -602,8 +602,8 @@ Category links use fixed example terms so they can be tested manually.
 | [TorrentDownload](https://www.torrentdownload.info/) | Custom | — | — | — | — |
 | [TorrentKitty](https://www.torrentkitty.cam/) | Custom | — | — | — | — |
 | [TorrentProject2](https://torrentproject.cc/) | Custom | — | — | — | — |
-| [Torrentsome](https://torrentsome274.com/) | Custom | — | — | — | — |
-| [Torrenttip](https://torrenttip254.top/) | Custom | — | — | — | — |
+| [Torrentsome](https://torrentsome275.com/) | Custom | — | — | — | — |
+| [Torrenttip](https://torrenttip255.top/) | Custom | — | — | — | — |
 | [U3C3](https://u3c3.com/) | Custom | — | — | — | — |
 | [Uindex](https://uindex.org/) | Custom | ✅ | ❔ | — | — |
 | [VST Torrentz](https://vsttorrentz.net/) | WordPress | — | — | — | — |
@@ -615,7 +615,7 @@ Category links use fixed example terms so they can be tested manually.
 | [YTS](https://yts.pw/) | Custom | — | — | — | — |
 | [Zamunda LIFE](https://zamunda.life/) | Custom | — | — | — | — |
 
-## Unsupported (84)
+## Unsupported (83)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
@@ -674,7 +674,6 @@ Category links use fixed example terms so they can be tested manually.
 | [MVGroup Main](https://forums.mvgroup.org/) | Custom | — | — | — | — |
 | [nCore](https://ncore.pro/) | Custom | — | — | — | — |
 | [Nostradamus](https://nostradamus.foo/) | Custom | — | — | — | — |
-| [Periodical](https://periodical.me/) | Custom | — | — | — | — |
 | [PolishTracker](https://pte.nu/) | Custom | — | — | — | — |
 | [PornoLab](https://pornolab.net/) | Custom | — | — | — | — |
 | [RacingForMe](https://www.racingfor.me/) | Custom | — | — | — | — |
