@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T05:52:39+00:00",
+  "generated_at": "2026-12-04T06:33:21+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -23868,6 +23868,16 @@
           "desc": "Movies/Pack"
         },
         {
+          "id": 34,
+          "cat": "Movies/Other",
+          "desc": "Classic Cartoons"
+        },
+        {
+          "id": 35,
+          "cat": "Movies/Other",
+          "desc": "Classic Cartoons/Pack"
+        },
+        {
           "id": 29,
           "cat": "Movies/UHD",
           "desc": "Movies UHD"
@@ -41272,14 +41282,14 @@
       "hosts": [
         "027bpblv.8800592.xyz",
         "09y0il0i.8800593.xyz",
+        "0ayvvwct.8800592.xyz",
         "0dz0z4ll.8800594.xyz",
         "18lryceh.8800591.xyz",
-        "1n7cba2l.8800594.xyz",
         "1x3f6jqi.8800594.xyz",
         "3da62obz.8800594.xyz",
-        "64pvm8t5.8800591.xyz",
+        "70e0xqab.8800594.xyz",
         "8ctnktjz.8800591.xyz",
-        "9nre48ty.8800593.xyz",
+        "b6aidhan.8800591.xyz",
         "cad4c58f.8800592.xyz",
         "clmclm.com",
         "ddva3qou.8800593.xyz",
@@ -41298,8 +41308,8 @@
         "qetquy4s.8800593.xyz",
         "qpy7neeu.8800594.xyz",
         "rag60oy1.8800594.xyz",
+        "sby3uegc.8800593.xyz",
         "sngszic3.8800591.xyz",
-        "u99bzkev.8800592.xyz",
         "v2m82n25.8800591.xyz",
         "vb5cvxjp.8800591.xyz",
         "vvxtg2gy.8800593.xyz",
@@ -59240,6 +59250,11 @@
           "id": 88,
           "cat": "Movies",
           "desc": "Action Hun"
+        },
+        {
+          "id": 101,
+          "cat": "Movies",
+          "desc": "D3MON Release"
         },
         {
           "id": 79,
@@ -77429,6 +77444,16 @@
           "id": 17,
           "cat": "TV/Sport",
           "desc": "Field Hockey"
+        },
+        {
+          "id": 19,
+          "cat": "TV/Sport",
+          "desc": "Snooker"
+        },
+        {
+          "id": 20,
+          "cat": "TV/Sport",
+          "desc": "Cue Sports"
         },
         {
           "id": 18,
