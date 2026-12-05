@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T06:33:21+00:00",
+  "generated_at": "2026-12-05T14:52:13+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -1333,10 +1333,11 @@
     {
       "id": "tracker:52bt",
       "name": "52BT",
-      "homepage": "https://m31770xb.529075.xyz/",
+      "homepage": "https://4hedkwid.529075.xyz/",
       "hosts": [
         "0i8durjc.529075.xyz",
         "2qvpkvjj.529076.xyz",
+        "4hedkwid.529075.xyz",
         "4iua2ymm.529076.xyz",
         "52btbt.icu",
         "6yxm6rs4.529075.xyz",
@@ -1344,8 +1345,8 @@
         "8nxcbp6u.529076.xyz",
         "acjpmc4q.529076.xyz",
         "b66htcsm.529075.xyz",
-        "df1vkh27.529075.xyz",
         "efn74pwm.529075.xyz",
+        "f108jg09.529076.xyz",
         "ft28p1q8.529076.xyz",
         "h38jny4v.529076.xyz",
         "jsrtlgzx.529075.xyz",
@@ -1354,7 +1355,6 @@
         "m31770xb.529075.xyz",
         "mpm8gwt5.529076.xyz",
         "u5m2egbz.529076.xyz",
-        "uld0z50p.529076.xyz",
         "wk98up47.529075.xyz",
         "ytow713o.529076.xyz",
         "ytxwhdnw.529075.xyz"
@@ -41287,7 +41287,9 @@
         "18lryceh.8800591.xyz",
         "1x3f6jqi.8800594.xyz",
         "3da62obz.8800594.xyz",
+        "5tyib0j0.8800591.xyz",
         "70e0xqab.8800594.xyz",
+        "8byg6vf0.8800593.xyz",
         "8ctnktjz.8800591.xyz",
         "b6aidhan.8800591.xyz",
         "cad4c58f.8800592.xyz",
@@ -41304,17 +41306,15 @@
         "lv5rtav0.8800593.xyz",
         "magnetcatcat.com",
         "mnoc5g40.8800592.xyz",
+        "o4vpt0sw.8800594.xyz",
         "oxcz5mr1.8800592.xyz",
-        "qetquy4s.8800593.xyz",
-        "qpy7neeu.8800594.xyz",
         "rag60oy1.8800594.xyz",
+        "rxp35fpe.8800592.xyz",
         "sby3uegc.8800593.xyz",
         "sngszic3.8800591.xyz",
         "v2m82n25.8800591.xyz",
-        "vb5cvxjp.8800591.xyz",
         "vvxtg2gy.8800593.xyz",
         "xzyfga3k.8800593.xyz",
-        "y97x63dk.8800592.xyz",
         "ym8mc8vb.8800592.xyz",
         "ypbxaab6.8800594.xyz",
         "zcl69txv.8800591.xyz"
@@ -48478,6 +48478,16 @@
           "id": 556,
           "cat": "Audio",
           "desc": "Архив раздач (общий музыкальный)"
+        },
+        {
+          "id": 134,
+          "cat": "TV/Documentary",
+          "desc": "Документальные фильмы и телепередачи"
+        },
+        {
+          "id": 134,
+          "cat": "Movies/Other",
+          "desc": "Документальные фильмы и телепередачи"
         }
       ],
       "search": {
@@ -58686,44 +58696,14 @@
       ],
       "privacy": "private",
       "language": "zh-CN",
-      "uses_api": false,
+      "uses_api": true,
       "codebase": "NexusPHP",
       "codebase_source": "prowlarr_comment",
       "mappings": [
         {
-          "id": 401,
-          "cat": "Movies",
-          "desc": "Movies(电影)"
-        },
-        {
-          "id": 402,
-          "cat": "TV",
-          "desc": "TV Series(电视剧)"
-        },
-        {
-          "id": 403,
-          "cat": "TV/Other",
-          "desc": "TV Shows(电视节目)"
-        },
-        {
-          "id": 405,
-          "cat": "TV/Anime",
-          "desc": "Animations(动漫)"
-        },
-        {
-          "id": 414,
-          "cat": "Audio",
-          "desc": "Music(音乐)"
-        },
-        {
-          "id": 404,
-          "cat": "TV/Documentary",
-          "desc": "Documentaries(记录片)"
-        },
-        {
-          "id": 423,
-          "cat": "Movies",
-          "desc": "Movies Original(原创)"
+          "id": 424,
+          "cat": "Other",
+          "desc": "Limit(限制)"
         },
         {
           "id": 409,
@@ -58731,9 +58711,39 @@
           "desc": "Misc(其他)"
         },
         {
-          "id": 424,
-          "cat": "Other",
-          "desc": "Limit(限制)"
+          "id": 423,
+          "cat": "Movies",
+          "desc": "Movies Original(原创)"
+        },
+        {
+          "id": 404,
+          "cat": "TV/Documentary",
+          "desc": "Documentaries(记录片)"
+        },
+        {
+          "id": 414,
+          "cat": "Audio",
+          "desc": "Music(音乐)"
+        },
+        {
+          "id": 405,
+          "cat": "TV/Anime",
+          "desc": "Animations(动漫)"
+        },
+        {
+          "id": 403,
+          "cat": "TV/Other",
+          "desc": "TV Shows(电视节目)"
+        },
+        {
+          "id": 402,
+          "cat": "TV",
+          "desc": "TV Series(电视剧)"
+        },
+        {
+          "id": 401,
+          "cat": "Movies",
+          "desc": "Movies(电影)"
         }
       ],
       "search": {
@@ -84183,167 +84193,253 @@
       ],
       "privacy": "private",
       "language": "en-US",
-      "uses_api": false,
-      "codebase": "XBTIT",
-      "codebase_source": "prowlarr_comment",
+      "uses_api": true,
+      "codebase": "Custom",
+      "codebase_source": "unknown",
       "mappings": [
         {
-          "id": 29,
+          "id": 2000,
           "cat": "Movies",
-          "desc": "Movie Packs"
+          "desc": "Movies"
         },
         {
-          "id": 30,
-          "cat": "Movies",
-          "desc": "V.I.P"
-        },
-        {
-          "id": 13,
+          "id": 2050,
           "cat": "Movies/BluRay",
-          "desc": "BD-25/BD-50"
+          "desc": "Movies/BluRay"
         },
         {
-          "id": 32,
-          "cat": "Movies/BluRay",
-          "desc": "1080p BluRay"
-        },
-        {
-          "id": 33,
+          "id": 2040,
           "cat": "Movies/HD",
-          "desc": "BDRip / 720p"
+          "desc": "Movies/HD"
         },
         {
-          "id": 11,
+          "id": 2070,
           "cat": "Movies/DVD",
-          "desc": "DVD-R/DVD-DL"
+          "desc": "Movies/DVD"
         },
         {
-          "id": 22,
-          "cat": "Movies/DVD",
-          "desc": "Encoded DVDs"
-        },
-        {
-          "id": 17,
+          "id": 2080,
           "cat": "Movies/WEB-DL",
-          "desc": "WEB-DL/DTH"
+          "desc": "Movies/WEB-DL"
         },
         {
-          "id": 14,
-          "cat": "Movies/DVD",
-          "desc": "DVD-Rips"
-        },
-        {
-          "id": 15,
-          "cat": "Movies/HD",
-          "desc": "DTH/HD-Rip"
-        },
-        {
-          "id": 45,
+          "id": 2020,
           "cat": "Movies/Other",
-          "desc": "AI Encodes"
+          "desc": "Movies/Other"
         },
         {
-          "id": 20,
+          "id": 2030,
           "cat": "Movies/SD",
-          "desc": "VHS/TV-Rip"
+          "desc": "Movies/SD"
         },
         {
-          "id": 21,
-          "cat": "Movies",
-          "desc": "Video CDs"
-        },
-        {
-          "id": 19,
-          "cat": "Movies",
-          "desc": "Pre Releases "
-        },
-        {
-          "id": 42,
-          "cat": "Movies",
-          "desc": "Dubbed Movies"
-        },
-        {
-          "id": 44,
-          "cat": "Movies",
-          "desc": "TmG Special"
-        },
-        {
-          "id": 27,
+          "id": 3000,
           "cat": "Audio",
-          "desc": "MP3/FLAC/WAV"
+          "desc": "Audio"
         },
         {
-          "id": 23,
+          "id": 3020,
           "cat": "Audio/Video",
-          "desc": "Music Videos"
+          "desc": "Audio/Video"
         },
         {
-          "id": 37,
-          "cat": "Audio",
-          "desc": "Music Packs"
-        },
-        {
-          "id": 40,
+          "id": 5000,
           "cat": "TV",
-          "desc": "TV Shows"
+          "desc": "TV"
         },
         {
-          "id": 28,
-          "cat": "TV",
-          "desc": "TV Series"
-        },
-        {
-          "id": 25,
+          "id": 5060,
           "cat": "TV/Sport",
-          "desc": "Sports"
+          "desc": "TV/Sport"
         },
         {
-          "id": 26,
+          "id": 5080,
           "cat": "TV/Documentary",
-          "desc": "Documentary"
+          "desc": "TV/Documentary"
         },
         {
-          "id": 38,
-          "cat": "Books/EBook",
-          "desc": "E-Books"
-        },
-        {
-          "id": 34,
-          "cat": "Books",
-          "desc": "Guides / Tutorials"
-        },
-        {
-          "id": 5,
+          "id": 5070,
           "cat": "TV/Anime",
-          "desc": "Anime"
+          "desc": "TV/Anime"
         },
         {
-          "id": 39,
-          "cat": "Other",
-          "desc": "Religious"
+          "id": 7000,
+          "cat": "Books",
+          "desc": "Books"
         },
         {
-          "id": 43,
+          "id": 7020,
+          "cat": "Books/EBook",
+          "desc": "Books/EBook"
+        },
+        {
+          "id": 8000,
           "cat": "Other",
           "desc": "Other"
+        },
+        {
+          "id": 100001,
+          "cat": "Movies",
+          "desc": "Movies"
+        },
+        {
+          "id": 100029,
+          "cat": "Movies",
+          "desc": "Movies / Movie Packs"
+        },
+        {
+          "id": 100013,
+          "cat": "Movies/BluRay",
+          "desc": "Movies / BD-25/BD-50"
+        },
+        {
+          "id": 100032,
+          "cat": "Movies/BluRay",
+          "desc": "Movies / 1080p BluRay"
+        },
+        {
+          "id": 100040,
+          "cat": "TV",
+          "desc": "Television / TV Shows"
+        },
+        {
+          "id": 100033,
+          "cat": "Movies/HD",
+          "desc": "Movies / BDRip / 720p"
+        },
+        {
+          "id": 100011,
+          "cat": "Movies/DVD",
+          "desc": "Movies / DVD-R/DVD-DL"
+        },
+        {
+          "id": 100022,
+          "cat": "Movies/DVD",
+          "desc": "Movies / Encoded DVDs"
+        },
+        {
+          "id": 100017,
+          "cat": "Movies/WEB-DL",
+          "desc": "Movies / WEB-DL/DTH"
+        },
+        {
+          "id": 100014,
+          "cat": "Movies/DVD",
+          "desc": "Movies / DVD-Rips"
+        },
+        {
+          "id": 100015,
+          "cat": "Movies/WEB-DL",
+          "desc": "Movies / DTH/WEB-Rip"
+        },
+        {
+          "id": 100045,
+          "cat": "Movies",
+          "desc": "Movies / AI Encodes"
+        },
+        {
+          "id": 100020,
+          "cat": "Movies/SD",
+          "desc": "Movies / VHS/TV-Rip"
+        },
+        {
+          "id": 100021,
+          "cat": "Movies/SD",
+          "desc": "Movies / Video CDs"
+        },
+        {
+          "id": 100019,
+          "cat": "Movies",
+          "desc": "Movies / Pre Releases "
+        },
+        {
+          "id": 100042,
+          "cat": "Movies",
+          "desc": "Movies / Dubbed Movies"
+        },
+        {
+          "id": 100044,
+          "cat": "Movies",
+          "desc": "Movies / TmG Special"
+        },
+        {
+          "id": 100002,
+          "cat": "Audio",
+          "desc": "Music"
+        },
+        {
+          "id": 100027,
+          "cat": "Audio",
+          "desc": "Music / MP3/FLAC/WAV"
+        },
+        {
+          "id": 100023,
+          "cat": "Audio/Video",
+          "desc": "Music / Music Videos"
+        },
+        {
+          "id": 100037,
+          "cat": "Audio",
+          "desc": "Music / Music Packs"
+        },
+        {
+          "id": 100024,
+          "cat": "TV",
+          "desc": "Television"
+        },
+        {
+          "id": 100028,
+          "cat": "TV/WEB-DL",
+          "desc": "Television / TV/WEB Series"
+        },
+        {
+          "id": 100025,
+          "cat": "TV/Sport",
+          "desc": "Television / Sports"
+        },
+        {
+          "id": 100026,
+          "cat": "TV/Documentary",
+          "desc": "Television / Documentary"
+        },
+        {
+          "id": 100006,
+          "cat": "Books",
+          "desc": "Books"
+        },
+        {
+          "id": 100038,
+          "cat": "Books/EBook",
+          "desc": "Books / E-Books"
+        },
+        {
+          "id": 100034,
+          "cat": "Books/Other",
+          "desc": "Books / Guides / Tutorials"
+        },
+        {
+          "id": 100004,
+          "cat": "Other",
+          "desc": "Others"
+        },
+        {
+          "id": 100005,
+          "cat": "Other",
+          "desc": "Others / Anime"
+        },
+        {
+          "id": 100039,
+          "cat": "Other",
+          "desc": "Others / Religious"
+        },
+        {
+          "id": 100043,
+          "cat": "Other",
+          "desc": "Others / Other"
         }
       ],
-      "search": {
-        "path": "index.php",
-        "query_param": "search",
-        "params": {
-          "page": "torrents",
-          "active": "1",
-          "options": "0"
-        },
-        "category": {
-          "mode": "joined",
-          "param": "category",
-          "separator": ";",
-          "source": "native"
-        }
-      },
-      "search_source": "codebase"
+      "search": null,
+      "search_source": null
     },
     {
       "id": "tracker:tokyotosho",
@@ -95553,9 +95649,10 @@
     {
       "id": "tracker:world-torrent",
       "name": "World-torrent",
-      "homepage": "https://www.darkfox.ws/",
+      "homepage": "https://www.darkfox8.cc/",
       "hosts": [
         "darkflix.cc",
+        "darkfox.cc",
         "darkfox.my",
         "darkfox.proxy-site.cc",
         "darkfox.proxy-site2.cc",
@@ -95564,6 +95661,7 @@
         "darkfox4.cc",
         "darkfox5.cc",
         "darkfox6.cc",
+        "darkfox8.cc",
         "oxtorrent.lat",
         "oxtorrent.ml",
         "oxtorrent.proxy-site.cc",
