@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T14:52:13+00:00",
+  "generated_at": "2026-12-06T14:51:05+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -30261,8 +30261,8 @@
       "privacy": "private",
       "language": "vi-VN",
       "uses_api": false,
-      "codebase": "NexusPHP",
-      "codebase_source": "prowlarr_comment",
+      "codebase": "Custom",
+      "codebase_source": "unknown",
       "mappings": [
         {
           "id": 1,
@@ -30270,17 +30270,8 @@
           "desc": "Music"
         }
       ],
-      "search": {
-        "path": "torrents.php",
-        "query_param": "search",
-        "category": {
-          "mode": "keyed",
-          "param": "cat{id}",
-          "value": "1",
-          "source": "native"
-        }
-      },
-      "search_source": "codebase"
+      "search": null,
+      "search_source": null
     },
     {
       "id": "tracker:hudbt",
@@ -77471,6 +77462,111 @@
           "desc": "Nascar"
         },
         {
+          "id": 21,
+          "cat": "TV/Sport",
+          "desc": "AMS"
+        },
+        {
+          "id": 22,
+          "cat": "TV/Sport",
+          "desc": "BTCC"
+        },
+        {
+          "id": 23,
+          "cat": "TV/Sport",
+          "desc": "F1H20"
+        },
+        {
+          "id": 24,
+          "cat": "TV/Sport",
+          "desc": "FIA TCR World Tour"
+        },
+        {
+          "id": 25,
+          "cat": "TV/Sport",
+          "desc": "FIM MXGP"
+        },
+        {
+          "id": 26,
+          "cat": "TV/Sport",
+          "desc": "FIM Speedway"
+        },
+        {
+          "id": 27,
+          "cat": "TV/Sport",
+          "desc": "IMSA"
+        },
+        {
+          "id": 28,
+          "cat": "TV/Sport",
+          "desc": "IndyCar Series"
+        },
+        {
+          "id": 29,
+          "cat": "TV/Sport",
+          "desc": "IndyNXT Series"
+        },
+        {
+          "id": 30,
+          "cat": "TV/Sport",
+          "desc": "Isle Of Man TT"
+        },
+        {
+          "id": 31,
+          "cat": "TV/Sport",
+          "desc": "MotoGp"
+        },
+        {
+          "id": 32,
+          "cat": "TV/Sport",
+          "desc": "NASCAR Craftsman Truck Series"
+        },
+        {
+          "id": 33,
+          "cat": "TV/Sport",
+          "desc": "NASCAR Cup Series"
+        },
+        {
+          "id": 34,
+          "cat": "TV/Sport",
+          "desc": "NASCAR O'Reilly Auto Parts Series"
+        },
+        {
+          "id": 35,
+          "cat": "TV/Sport",
+          "desc": "NHRA"
+        },
+        {
+          "id": 36,
+          "cat": "TV/Sport",
+          "desc": "Porsche Mobil 1 Supercup"
+        },
+        {
+          "id": 37,
+          "cat": "TV/Sport",
+          "desc": "Supercars"
+        },
+        {
+          "id": 38,
+          "cat": "TV/Sport",
+          "desc": "WEC"
+        },
+        {
+          "id": 39,
+          "cat": "TV/Sport",
+          "desc": "WRC"
+        },
+        {
+          "id": 40,
+          "cat": "TV/Sport",
+          "desc": "WSBK"
+        },
+        {
+          "id": 41,
+          "cat": "TV/Sport",
+          "desc": "AFL"
+        },
+        {
           "id": 13,
           "cat": "TV/Sport",
           "desc": "Other"
@@ -95649,7 +95745,7 @@
     {
       "id": "tracker:world-torrent",
       "name": "World-torrent",
-      "homepage": "https://www.darkfox8.cc/",
+      "homepage": "https://www.darkfox.ws/",
       "hosts": [
         "darkflix.cc",
         "darkfox.cc",
