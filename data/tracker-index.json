@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:51:05+00:00",
+  "generated_at": "2026-12-07T17:49:41+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -30260,7 +30260,7 @@
       ],
       "privacy": "private",
       "language": "vi-VN",
-      "uses_api": false,
+      "uses_api": true,
       "codebase": "Custom",
       "codebase_source": "unknown",
       "mappings": [
