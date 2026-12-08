@@ -5,7 +5,7 @@
 > A generated search link is **not** proof that the search works on the website.
 > Search and category test results are recorded manually.
 
-**528 trackers** · **332 searchable**
+**527 trackers** · **332 searchable**
 
 Category links use fixed example terms so they can be tested manually.
 `*` means category selection requires JavaScript and the URL alone is insufficient.
@@ -536,7 +536,7 @@ Category links use fixed example terms so they can be tested manually.
 | --- | --- | :---: | :---: | --- | :---: |
 | [0Magnet](https://16mag.net/) | Custom | — | — | — | — |
 | [1337x](https://1337x.to/) | Custom | ✅ | ❔ | — | — |
-| [52BT](https://4hedkwid.529075.xyz/) | Custom | — | — | — | — |
+| [52BT](https://g6dvq6ii.529075.xyz/) | Custom | — | — | — | — |
 | [ACG.RIP](https://acg.rip/) | Custom | — | — | — | — |
 | [Anibt](https://anibt.net/) | Custom | — | — | — | — |
 | [Anime Tosho](https://animetosho.net/) | Custom | — | — | — | — |
@@ -613,7 +613,7 @@ Category links use fixed example terms so they can be tested manually.
 | [YTS](https://yts.pw/) | Custom | — | — | — | — |
 | [Zamunda LIFE](https://zamunda.life/) | Custom | — | — | — | — |
 
-## Unsupported (85)
+## Unsupported (84)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
@@ -666,7 +666,6 @@ Category links use fixed example terms so they can be tested manually.
 | [LinkoManija](https://www.linkomanija.net/) | Custom | — | — | — | — |
 | [LosslessClub](https://losslessclub.com/) | Custom | — | — | — | — |
 | [Marine Tracker](https://seatracker.org/) | Custom | — | — | — | — |
-| [Memphis](https://memphis.fit/) | Custom | — | — | — | — |
 | [Metal Tracker](https://en.metal-tracker.com/) | Custom | — | — | — | — |
 | [Milkie](https://milkie.cc/) | Custom | — | — | — | — |
 | [MOJBLiNK](https://www.mojblink.si/) | Custom | — | — | — | — |

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T17:49:41+00:00",
+  "generated_at": "2026-12-08T17:24:58+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -1333,7 +1333,7 @@
     {
       "id": "tracker:52bt",
       "name": "52BT",
-      "homepage": "https://4hedkwid.529075.xyz/",
+      "homepage": "https://g6dvq6ii.529075.xyz/",
       "hosts": [
         "0i8durjc.529075.xyz",
         "2qvpkvjj.529076.xyz",
@@ -1345,15 +1345,15 @@
         "8nxcbp6u.529076.xyz",
         "acjpmc4q.529076.xyz",
         "b66htcsm.529075.xyz",
-        "efn74pwm.529075.xyz",
         "f108jg09.529076.xyz",
         "ft28p1q8.529076.xyz",
+        "g6dvq6ii.529075.xyz",
         "h38jny4v.529076.xyz",
         "jsrtlgzx.529075.xyz",
         "kniqgmy2.529075.xyz",
-        "l5vuntoi.529076.xyz",
         "m31770xb.529075.xyz",
         "mpm8gwt5.529076.xyz",
+        "rxc3rcm0.529076.xyz",
         "u5m2egbz.529076.xyz",
         "wk98up47.529075.xyz",
         "ytow713o.529076.xyz",
@@ -43878,93 +43878,6 @@
           "id": 178,
           "cat": "Other",
           "desc": "Страницы (Pages)"
-        }
-      ],
-      "search": null,
-      "search_source": null
-    },
-    {
-      "id": "tracker:memphis",
-      "name": "Memphis",
-      "homepage": "https://memphis.fit/",
-      "hosts": [
-        "memphis.fit"
-      ],
-      "privacy": "private",
-      "language": "fr-FR",
-      "uses_api": true,
-      "codebase": "Custom",
-      "codebase_source": "unknown",
-      "mappings": [
-        {
-          "id": 2000,
-          "cat": "Movies",
-          "desc": "Movies"
-        },
-        {
-          "id": 2030,
-          "cat": "Movies/SD",
-          "desc": "Movies SD"
-        },
-        {
-          "id": 2040,
-          "cat": "Movies/HD",
-          "desc": "Movies HD"
-        },
-        {
-          "id": 2045,
-          "cat": "Movies/UHD",
-          "desc": "Movies UHD"
-        },
-        {
-          "id": 5000,
-          "cat": "TV",
-          "desc": "TV"
-        },
-        {
-          "id": 5030,
-          "cat": "TV/SD",
-          "desc": "TV SD"
-        },
-        {
-          "id": 5040,
-          "cat": "TV/HD",
-          "desc": "TV HD"
-        },
-        {
-          "id": 5045,
-          "cat": "TV/UHD",
-          "desc": "TV UHD"
-        },
-        {
-          "id": 5060,
-          "cat": "TV/Sport",
-          "desc": "Sport"
-        },
-        {
-          "id": 5070,
-          "cat": "TV/Anime",
-          "desc": "TV Anime"
-        },
-        {
-          "id": 4050,
-          "cat": "PC/Games",
-          "desc": "PC/Games"
-        },
-        {
-          "id": 7020,
-          "cat": "Books/EBook",
-          "desc": "Books/Ebook"
-        },
-        {
-          "id": 3000,
-          "cat": "Audio",
-          "desc": "Audio"
-        },
-        {
-          "id": 4000,
-          "cat": "PC",
-          "desc": "PC"
         }
       ],
       "search": null,
