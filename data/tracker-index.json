@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T17:24:58+00:00",
+  "generated_at": "2026-12-09T19:38:14+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -16451,7 +16451,8 @@
       "name": "DirtyBytes",
       "homepage": "https://dirtybytes.net/",
       "hosts": [
-        "dirtybytes.net"
+        "dirtybytes.net",
+        "trackerprxy.dirtybytes.net"
       ],
       "privacy": "private",
       "language": "en-US",
@@ -36301,6 +36302,11 @@
           "desc": "Films FanEdits/Restorations"
         },
         {
+          "id": 87,
+          "cat": "Movies/Other",
+          "desc": "Films Remux"
+        },
+        {
           "id": 2,
           "cat": "TV",
           "desc": "Series [Complete Seasons]"
@@ -39651,6 +39657,11 @@
           "desc": "Runtu"
         },
         {
+          "id": 60,
+          "cat": "PC/ISO",
+          "desc": "RuscaLinux"
+        },
+        {
           "id": 14,
           "cat": "PC/ISO",
           "desc": "Sabayon"
@@ -41271,23 +41282,22 @@
       "name": "Magnet Cat",
       "homepage": "https://magnetcatcat.com/",
       "hosts": [
-        "027bpblv.8800592.xyz",
-        "09y0il0i.8800593.xyz",
         "0ayvvwct.8800592.xyz",
         "0dz0z4ll.8800594.xyz",
         "18lryceh.8800591.xyz",
         "1x3f6jqi.8800594.xyz",
-        "3da62obz.8800594.xyz",
         "5tyib0j0.8800591.xyz",
+        "5vv5ha0z.8800591.xyz",
         "70e0xqab.8800594.xyz",
         "8byg6vf0.8800593.xyz",
         "8ctnktjz.8800591.xyz",
+        "8ggojnwu.8800592.xyz",
+        "9gwf1eio.8800591.xyz",
         "b6aidhan.8800591.xyz",
-        "cad4c58f.8800592.xyz",
+        "blra74eg.8800593.xyz",
         "clmclm.com",
-        "ddva3qou.8800593.xyz",
+        "e8zdvd91.8800593.xyz",
         "g0285ce5.8800594.xyz",
-        "gip5amwp.8800594.xyz",
         "h1nce2b5.8800591.xyz",
         "hsg8scvc.8800593.xyz",
         "ibt72otb.8800593.xyz",
@@ -41301,14 +41311,15 @@
         "oxcz5mr1.8800592.xyz",
         "rag60oy1.8800594.xyz",
         "rxp35fpe.8800592.xyz",
+        "s215j3wt.8800592.xyz",
         "sby3uegc.8800593.xyz",
-        "sngszic3.8800591.xyz",
-        "v2m82n25.8800591.xyz",
         "vvxtg2gy.8800593.xyz",
+        "xjlv7dn5.8800594.xyz",
         "xzyfga3k.8800593.xyz",
         "ym8mc8vb.8800592.xyz",
         "ypbxaab6.8800594.xyz",
-        "zcl69txv.8800591.xyz"
+        "zcl69txv.8800591.xyz",
+        "zr2pgx8x.8800594.xyz"
       ],
       "privacy": "public",
       "language": "en-US",
@@ -88628,9 +88639,8 @@
     {
       "id": "tracker:torrentsome",
       "name": "Torrentsome",
-      "homepage": "https://torrentsome275.com/",
+      "homepage": "https://torrentsome276.com/",
       "hosts": [
-        "torrentsome260.com",
         "torrentsome261.com",
         "torrentsome262.com",
         "torrentsome263.com",
@@ -88645,7 +88655,8 @@
         "torrentsome272.com",
         "torrentsome273.com",
         "torrentsome274.com",
-        "torrentsome275.com"
+        "torrentsome275.com",
+        "torrentsome276.com"
       ],
       "privacy": "public",
       "language": "ko-KR",
@@ -88720,9 +88731,8 @@
     {
       "id": "tracker:torrenttip",
       "name": "Torrenttip",
-      "homepage": "https://torrenttip255.top/",
+      "homepage": "https://torrenttip256.top/",
       "hosts": [
-        "torrenttip240.top",
         "torrenttip241.top",
         "torrenttip242.top",
         "torrenttip243.top",
@@ -88737,7 +88747,8 @@
         "torrenttip252.top",
         "torrenttip253.top",
         "torrenttip254.top",
-        "torrenttip255.top"
+        "torrenttip255.top",
+        "torrenttip256.top"
       ],
       "privacy": "public",
       "language": "ko-KR",
@@ -95658,7 +95669,7 @@
     {
       "id": "tracker:world-torrent",
       "name": "World-torrent",
-      "homepage": "https://www.darkfox.ws/",
+      "homepage": "https://www.darkfox8.cc/",
       "hosts": [
         "darkflix.cc",
         "darkfox.cc",
@@ -95680,6 +95691,7 @@
         "oxtorrent.ws",
         "oxtorrent2.my",
         "oxtorrent5.ws",
+        "oxtorrent8.cc",
         "protege-liens.net",
         "rantop.my",
         "rantop.org",
@@ -95707,6 +95719,7 @@
         "torrent911.store",
         "torrent911.wiki",
         "torrent911.win",
+        "vidlox.mom",
         "vidlox.my",
         "vidlox.proxy-site.cc",
         "vidlox.proxy-site2.cc",
