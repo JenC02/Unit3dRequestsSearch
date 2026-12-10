@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T19:38:14+00:00",
+  "generated_at": "2026-12-10T21:35:47+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -6672,9 +6672,10 @@
     {
       "id": "tracker:beload",
       "name": "Beload",
-      "homepage": "https://beload.org/",
+      "homepage": "https://beload.pro/",
       "hosts": [
-        "beload.org"
+        "beload.org",
+        "beload.pro"
       ],
       "privacy": "private",
       "language": "hu-HU",
@@ -26097,18 +26098,10 @@
         }
       ],
       "search": {
-        "path": "selection.php",
+        "path": "cart.php",
         "query_param": "search",
         "params": {
-          "blah": "0",
-          "orderby": "added",
-          "sort": "desc"
-        },
-        "category": {
-          "mode": "keyed",
-          "param": "c{id}",
-          "value": "1",
-          "source": "native"
+          "cat": "0"
         }
       },
       "search_source": "prowlarr"
@@ -95712,6 +95705,7 @@
         "torrent-site.my",
         "torrent.onl",
         "torrent911.lat",
+        "torrent911.mom",
         "torrent911.proxy-site.cc",
         "torrent911.proxy-site2.cc",
         "torrent911.pw",
