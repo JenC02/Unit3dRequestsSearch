@@ -5,7 +5,7 @@
 > A generated search link is **not** proof that the search works on the website.
 > Search and category test results are recorded manually.
 
-**527 trackers** · **332 searchable**
+**528 trackers** · **332 searchable**
 
 Category links use fixed example terms so they can be tested manually.
 `*` means category selection requires JavaScript and the URL alone is insufficient.
@@ -228,10 +228,11 @@ Category links use fixed example terms so they can be tested manually.
 | [DigitalCore](https://digitalcore.club/) | RarTracker | ✅ | ❔ | [Movies](https://digitalcore.club/search?dead=false&page=1&viewMode=table&sort=d&order=desc&search=Terminator&cats=2%2C1%2C5%2C6%2C4%2C3%2C38%2C7&fc=true), [TV](https://digitalcore.club/search?dead=false&page=1&viewMode=table&sort=d&order=desc&search=The+Sopranos&cats=10%2C11%2C8%2C9%2C13%2C14%2C12%2C15&fc=true), [Audio](https://digitalcore.club/search?dead=false&page=1&viewMode=table&sort=d&order=desc&search=Pink+Floyd&cats=22%2C23%2C24%2C29%2C39%2C40%2C44&fc=true), [Books](https://digitalcore.club/search?dead=false&page=1&viewMode=table&sort=d&order=desc&search=Dune&cats=28&fc=true), [PC](https://digitalcore.club/search?dead=false&page=1&viewMode=table&sort=d&order=desc&search=Half+Life&cats=18%2C20%2C21%2C33%2C25%2C27&fc=true), [Console](https://digitalcore.club/search?dead=false&page=1&viewMode=table&sort=d&order=desc&search=Super+Mario&cats=26%2C43&fc=true), [XXX](https://digitalcore.club/search?dead=false&page=1&viewMode=table&sort=d&order=desc&search=Test&cats=42%2C30%2C31%2C32%2C35%2C36%2C37%2C34%2C41&fc=true), [Other](https://digitalcore.club/search?dead=false&page=1&viewMode=table&sort=d&order=desc&search=Linux&cats=17&fc=true) | 0/8 |
 | [Superbits](https://superbits.org/) | RarTracker | — | — | — | — |
 
-## TBDev (10)
+## TBDev (11)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
+| [BlueBird](https://bluebird-hd.org/) | TBDev | — | — | — | — |
 | [Carpathians](https://mycarpathians.net/) | TBDev | — | — | — | — |
 | [CyclingArchiveClub](https://cyclingarchive.club/) | TBDev | ✅ | ❔ | [TV](https://cyclingarchive.club/browse.php?_by=0&format=0&incldead=0&language=0&sort=added&d=DESC&search=The+Sopranos&c25=1&c28=1&c21=1&c24=1&c26=1&c22=1&c23=1&c27=1) | 0/1 |
 | [DocsPedia](https://www.docspedia.world/) | TBDev | ✅ | ❔ | [TV](https://www.docspedia.world/browse.php?incldead=0&sort=4&type=desc&search=The+Sopranos&c59=1&c60=1&c79=1&c56=1), [Audio](https://www.docspedia.world/browse.php?incldead=0&sort=4&type=desc&search=Pink+Floyd&c65=1&c74=1), [Books](https://www.docspedia.world/browse.php?incldead=0&sort=4&type=desc&search=Dune&c83=1&c84=1&c85=1&c64=1&c66=1&c68=1&c80=1&c86=1&c92=1&c93=1&c94=1&c82=1&c87=1&c72=1&c57=1&c88=1&c58=1&c95=1&c70=1&c81=1&c91=1&c89=1&c76=1&c90=1), [PC](https://www.docspedia.world/browse.php?incldead=0&sort=4&type=desc&search=Half+Life&c77=1), [Other](https://www.docspedia.world/browse.php?incldead=0&sort=4&type=desc&search=Linux&c71=1&c69=1&c61=1) | 0/5 |
@@ -536,7 +537,7 @@ Category links use fixed example terms so they can be tested manually.
 | --- | --- | :---: | :---: | --- | :---: |
 | [0Magnet](https://16mag.net/) | Custom | — | — | — | — |
 | [1337x](https://1337x.to/) | Custom | ✅ | ❔ | — | — |
-| [52BT](https://g6dvq6ii.529075.xyz/) | Custom | — | — | — | — |
+| [52BT](https://is290ll2.529075.xyz/) | Custom | — | — | — | — |
 | [ACG.RIP](https://acg.rip/) | Custom | — | — | — | — |
 | [Anibt](https://anibt.net/) | Custom | — | — | — | — |
 | [Anime Tosho](https://animetosho.net/) | Custom | — | — | — | — |

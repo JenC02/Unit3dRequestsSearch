@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T21:35:47+00:00",
+  "generated_at": "2026-12-11T22:38:13+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -1333,12 +1333,11 @@
     {
       "id": "tracker:52bt",
       "name": "52BT",
-      "homepage": "https://g6dvq6ii.529075.xyz/",
+      "homepage": "https://is290ll2.529075.xyz/",
       "hosts": [
         "0i8durjc.529075.xyz",
         "2qvpkvjj.529076.xyz",
         "4hedkwid.529075.xyz",
-        "4iua2ymm.529076.xyz",
         "52btbt.icu",
         "6yxm6rs4.529075.xyz",
         "71zlavfb.529075.xyz",
@@ -1349,13 +1348,14 @@
         "ft28p1q8.529076.xyz",
         "g6dvq6ii.529075.xyz",
         "h38jny4v.529076.xyz",
-        "jsrtlgzx.529075.xyz",
+        "is290ll2.529075.xyz",
         "kniqgmy2.529075.xyz",
         "m31770xb.529075.xyz",
         "mpm8gwt5.529076.xyz",
         "rxc3rcm0.529076.xyz",
         "u5m2egbz.529076.xyz",
         "wk98up47.529075.xyz",
+        "xrzocy76.529076.xyz",
         "ytow713o.529076.xyz",
         "ytxwhdnw.529075.xyz"
       ],
@@ -9464,6 +9464,63 @@
           "id": 24,
           "cat": "Books/Mags",
           "desc": "Jornais"
+        }
+      ],
+      "search": null,
+      "search_source": null
+    },
+    {
+      "id": "tracker:bluebird",
+      "name": "BlueBird",
+      "homepage": "https://bluebird-hd.org/",
+      "hosts": [
+        "bluebird-hd.org"
+      ],
+      "privacy": "private",
+      "language": "ru-RU",
+      "uses_api": false,
+      "codebase": "TBDev",
+      "codebase_source": "prowlarr_comment",
+      "mappings": [
+        {
+          "id": 1,
+          "cat": "Movies",
+          "desc": "Фильмы Films"
+        },
+        {
+          "id": 2,
+          "cat": "TV/Anime",
+          "desc": "Мультфильмы Cartoons"
+        },
+        {
+          "id": 3,
+          "cat": "TV/Documentary",
+          "desc": "Документалистика Documentary"
+        },
+        {
+          "id": 4,
+          "cat": "Audio",
+          "desc": "Шоу/Музыка Show/Music"
+        },
+        {
+          "id": 5,
+          "cat": "TV/Sport",
+          "desc": "Спорт Sport"
+        },
+        {
+          "id": 6,
+          "cat": "TV",
+          "desc": "Сериалы TV Series"
+        },
+        {
+          "id": 7,
+          "cat": "XXX",
+          "desc": "Эротика Erotica"
+        },
+        {
+          "id": 8,
+          "cat": "Other",
+          "desc": "Дэмо/Misc Demo/Misc"
         }
       ],
       "search": null,
@@ -95723,6 +95780,7 @@
         "vidlox5.cc",
         "vidlox6.cc",
         "vidlox7.cc",
+        "wikibox.mom",
         "wikibox.my",
         "wikibox.proxy-site.cc",
         "wikibox.proxy-site2.cc",
@@ -95732,6 +95790,7 @@
         "wikibox4.cc",
         "wikibox5.cc",
         "workino.cc",
+        "workino.mom",
         "workino.proxy-site.cc",
         "workino.proxy-site2.cc",
         "workino.pw",
