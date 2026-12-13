@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T22:38:13+00:00",
+  "generated_at": "2026-12-13T20:34:58+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -2976,6 +2976,233 @@
       ],
       "search": null,
       "search_source": null
+    },
+    {
+      "id": "tracker:angel-of-liberty",
+      "name": "Angel-of-Liberty",
+      "homepage": "https://angel-of-liberty.com/",
+      "hosts": [
+        "angel-of-liberty.com"
+      ],
+      "privacy": "private",
+      "language": "de-DE",
+      "uses_api": false,
+      "codebase": "Custom",
+      "codebase_source": "unknown",
+      "mappings": [
+        {
+          "id": 119,
+          "cat": "Other",
+          "desc": "Bilder"
+        },
+        {
+          "id": 139,
+          "cat": "TV/Documentary",
+          "desc": "Doku - HD"
+        },
+        {
+          "id": 141,
+          "cat": "TV/Documentary",
+          "desc": "Doku - Pack"
+        },
+        {
+          "id": 140,
+          "cat": "TV/Documentary",
+          "desc": "Doku - SD"
+        },
+        {
+          "id": 142,
+          "cat": "TV/Documentary",
+          "desc": "Doku - Sonstige"
+        },
+        {
+          "id": 120,
+          "cat": "Books/EBook",
+          "desc": "Ebook"
+        },
+        {
+          "id": 131,
+          "cat": "Movies/Other",
+          "desc": "Filme - Anime"
+        },
+        {
+          "id": 101,
+          "cat": "Movies/BluRay",
+          "desc": "Filme - Blue Ray"
+        },
+        {
+          "id": 102,
+          "cat": "Movies/Other",
+          "desc": "Filme - Bollywood"
+        },
+        {
+          "id": 103,
+          "cat": "Movies/DVD",
+          "desc": "Filme - DVD"
+        },
+        {
+          "id": 104,
+          "cat": "Movies/DVD",
+          "desc": "Filme - DVD-R"
+        },
+        {
+          "id": 135,
+          "cat": "Movies/HD",
+          "desc": "Filme - HD"
+        },
+        {
+          "id": 134,
+          "cat": "Movies/SD",
+          "desc": "Filme - SD"
+        },
+        {
+          "id": 136,
+          "cat": "Movies/UHD",
+          "desc": "Filme - UHD"
+        },
+        {
+          "id": 105,
+          "cat": "Movies/HD",
+          "desc": "Filme - x264/x265"
+        },
+        {
+          "id": 106,
+          "cat": "Movies/SD",
+          "desc": "Filme - XviD / DivX"
+        },
+        {
+          "id": 127,
+          "cat": "Movies",
+          "desc": "Für Unsere kleinsten"
+        },
+        {
+          "id": 121,
+          "cat": "Other",
+          "desc": "Handy Stuff"
+        },
+        {
+          "id": 124,
+          "cat": "Audio",
+          "desc": "Musik - Alben"
+        },
+        {
+          "id": 123,
+          "cat": "Audio",
+          "desc": "Musik - Discography"
+        },
+        {
+          "id": 122,
+          "cat": "Audio/Audiobook",
+          "desc": "Musik - Hörbuch"
+        },
+        {
+          "id": 133,
+          "cat": "Audio",
+          "desc": "Musik - MP3/Mp4/Flac"
+        },
+        {
+          "id": 125,
+          "cat": "Audio/Video",
+          "desc": "Musik - Video"
+        },
+        {
+          "id": 113,
+          "cat": "PC",
+          "desc": "Programme - Linux"
+        },
+        {
+          "id": 114,
+          "cat": "PC/Mac",
+          "desc": "Programme - Mac"
+        },
+        {
+          "id": 115,
+          "cat": "PC/0day",
+          "desc": "Programme - Windows"
+        },
+        {
+          "id": 137,
+          "cat": "TV/HD",
+          "desc": "Serien - HD"
+        },
+        {
+          "id": 116,
+          "cat": "TV",
+          "desc": "Serien - Pack"
+        },
+        {
+          "id": 138,
+          "cat": "TV/SD",
+          "desc": "Serien - SD"
+        },
+        {
+          "id": 143,
+          "cat": "TV/Other",
+          "desc": "Serien - Sonstige"
+        },
+        {
+          "id": 144,
+          "cat": "TV/UHD",
+          "desc": "Serien - UHD"
+        },
+        {
+          "id": 129,
+          "cat": "Other",
+          "desc": "Sonstiges"
+        },
+        {
+          "id": 109,
+          "cat": "Console",
+          "desc": "Spiele - Handy"
+        },
+        {
+          "id": 112,
+          "cat": "Console",
+          "desc": "Spiele - Konsolen"
+        },
+        {
+          "id": 111,
+          "cat": "PC/Games",
+          "desc": "Spiele - Mac / Linux"
+        },
+        {
+          "id": 110,
+          "cat": "PC/Games",
+          "desc": "Spiele - PC"
+        },
+        {
+          "id": 130,
+          "cat": "Movies",
+          "desc": "Ü30 Filme"
+        },
+        {
+          "id": 118,
+          "cat": "TV/Sport",
+          "desc": "WWE - Sport"
+        },
+        {
+          "id": 69,
+          "cat": "XXX",
+          "desc": "XXX"
+        }
+      ],
+      "search": {
+        "path": "browse.php",
+        "query_param": "search",
+        "params": {
+          "showsearch": "1",
+          "incldead": "1",
+          "orderby": "added",
+          "sort": "desc"
+        },
+        "category": {
+          "mode": "keyed",
+          "param": "c{id}",
+          "value": "1",
+          "source": "native"
+        }
+      },
+      "search_source": "prowlarr"
     },
     {
       "id": "tracker:anibt",
@@ -8505,7 +8732,8 @@
       "homepage": "http://127.0.0.1:3333/",
       "hosts": [
         "127.0.0.1",
-        "bitmagnet"
+        "bitmagnet",
+        "magnetissimo"
       ],
       "privacy": "semi-private",
       "language": "en-US",
@@ -8607,6 +8835,276 @@
           "id": 8000,
           "cat": "Other",
           "desc": "Unknown"
+        },
+        {
+          "id": 1000,
+          "cat": "Console",
+          "desc": "Console"
+        },
+        {
+          "id": 1010,
+          "cat": "Console/NDS",
+          "desc": "Console/NDS"
+        },
+        {
+          "id": 1020,
+          "cat": "Console/PSP",
+          "desc": "Console/PSP"
+        },
+        {
+          "id": 1030,
+          "cat": "Console/Wii",
+          "desc": "Console/Wii"
+        },
+        {
+          "id": 1040,
+          "cat": "Console/XBox",
+          "desc": "Console/XBox"
+        },
+        {
+          "id": 1050,
+          "cat": "Console/XBox 360",
+          "desc": "Console/XBox 360"
+        },
+        {
+          "id": 1060,
+          "cat": "Console/Wiiware",
+          "desc": "Console/Wiiware"
+        },
+        {
+          "id": 1070,
+          "cat": "Console/XBox 360 DLC",
+          "desc": "Console/XBox 360 DLC"
+        },
+        {
+          "id": 1080,
+          "cat": "Console/PS3",
+          "desc": "Console/PS3"
+        },
+        {
+          "id": 1090,
+          "cat": "Console/Other",
+          "desc": "Console/Other"
+        },
+        {
+          "id": 1110,
+          "cat": "Console/3DS",
+          "desc": "Console/3DS"
+        },
+        {
+          "id": 1120,
+          "cat": "Console/PS Vita",
+          "desc": "Console/PS Vita"
+        },
+        {
+          "id": 1130,
+          "cat": "Console/WiiU",
+          "desc": "Console/WiiU"
+        },
+        {
+          "id": 1140,
+          "cat": "Console/XBox One",
+          "desc": "Console/XBox One"
+        },
+        {
+          "id": 1180,
+          "cat": "Console/PS4",
+          "desc": "Console/PS4"
+        },
+        {
+          "id": 2010,
+          "cat": "Movies/Foreign",
+          "desc": "Movies/Foreign"
+        },
+        {
+          "id": 2020,
+          "cat": "Movies/Other",
+          "desc": "Movies/Other"
+        },
+        {
+          "id": 2050,
+          "cat": "Movies/BluRay",
+          "desc": "Movies/BluRay"
+        },
+        {
+          "id": 2070,
+          "cat": "Movies/DVD",
+          "desc": "Movies/DVD"
+        },
+        {
+          "id": 2080,
+          "cat": "Movies/WEB-DL",
+          "desc": "Movies/WEB-DL"
+        },
+        {
+          "id": 2090,
+          "cat": "Movies",
+          "desc": "Movies/x265"
+        },
+        {
+          "id": 3010,
+          "cat": "Audio/MP3",
+          "desc": "Audio/MP3"
+        },
+        {
+          "id": 3020,
+          "cat": "Audio/Video",
+          "desc": "Audio/Video"
+        },
+        {
+          "id": 3040,
+          "cat": "Audio/Lossless",
+          "desc": "Audio/Lossless"
+        },
+        {
+          "id": 3050,
+          "cat": "Audio/Other",
+          "desc": "Audio/Other"
+        },
+        {
+          "id": 3060,
+          "cat": "Audio/Foreign",
+          "desc": "Audio/Foreign"
+        },
+        {
+          "id": 4010,
+          "cat": "PC/0day",
+          "desc": "PC/0day"
+        },
+        {
+          "id": 4020,
+          "cat": "PC/ISO",
+          "desc": "PC/ISO\""
+        },
+        {
+          "id": 4030,
+          "cat": "PC/Mac",
+          "desc": "PC/Mac"
+        },
+        {
+          "id": 4040,
+          "cat": "PC/Mobile-Other",
+          "desc": "PC/Mobile-Other"
+        },
+        {
+          "id": 4060,
+          "cat": "PC/Mobile-iOS",
+          "desc": "PC/Mobile-iOS"
+        },
+        {
+          "id": 4070,
+          "cat": "PC/Mobile-Android",
+          "desc": "PC/Mobile-Android"
+        },
+        {
+          "id": 5010,
+          "cat": "TV/WEB-DL",
+          "desc": "TV/WEB-DL"
+        },
+        {
+          "id": 5020,
+          "cat": "TV/Foreign",
+          "desc": "TV/Foreign"
+        },
+        {
+          "id": 5050,
+          "cat": "TV/Other",
+          "desc": "TV/Other"
+        },
+        {
+          "id": 5060,
+          "cat": "TV/Sport",
+          "desc": "TV/Sport"
+        },
+        {
+          "id": 5070,
+          "cat": "TV/Anime",
+          "desc": "TV/Anime"
+        },
+        {
+          "id": 5080,
+          "cat": "TV/Documentary",
+          "desc": "TV/Documentary"
+        },
+        {
+          "id": 5090,
+          "cat": "TV",
+          "desc": "TV/x265"
+        },
+        {
+          "id": 6010,
+          "cat": "XXX/DVD",
+          "desc": "XXX/DVD"
+        },
+        {
+          "id": 6020,
+          "cat": "XXX/WMV",
+          "desc": "XXX/WMV"
+        },
+        {
+          "id": 6030,
+          "cat": "XXX/XviD",
+          "desc": "XXX/XviD"
+        },
+        {
+          "id": 6040,
+          "cat": "XXX/x264",
+          "desc": "XXX/x264"
+        },
+        {
+          "id": 6045,
+          "cat": "XXX/UHD",
+          "desc": "XXX/UHD"
+        },
+        {
+          "id": 6050,
+          "cat": "XXX/Pack",
+          "desc": "XXX/Pack"
+        },
+        {
+          "id": 6060,
+          "cat": "XXX/ImageSet",
+          "desc": "XXX/ImageSet"
+        },
+        {
+          "id": 6080,
+          "cat": "XXX/SD",
+          "desc": "XXX/SD"
+        },
+        {
+          "id": 6090,
+          "cat": "XXX/WEB-DL",
+          "desc": "XXX/WEB-DL"
+        },
+        {
+          "id": 7010,
+          "cat": "Books/Mags",
+          "desc": "Books/Mags"
+        },
+        {
+          "id": 7040,
+          "cat": "Books/Technical",
+          "desc": "Books/Technical"
+        },
+        {
+          "id": 7050,
+          "cat": "Books/Other",
+          "desc": "Books/Other"
+        },
+        {
+          "id": 7060,
+          "cat": "Books/Foreign",
+          "desc": "Books/Foreign"
+        },
+        {
+          "id": 8010,
+          "cat": "Other/Misc",
+          "desc": "Other/Misc"
+        },
+        {
+          "id": 8020,
+          "cat": "Other/Hashed",
+          "desc": "Other/Hashed"
         }
       ],
       "search": null,
@@ -19658,7 +20156,7 @@
         {
           "id": 137,
           "cat": "Books/Mags",
-          "desc": "ePaper > ePaper"
+          "desc": "ePaper > Magazine"
         },
         {
           "id": 76,
@@ -32887,6 +33385,11 @@
           "desc": "Movies Asian"
         },
         {
+          "id": "MoviesCAM/TS",
+          "cat": "Movies",
+          "desc": "Movies CAM/TS"
+        },
+        {
           "id": "MoviesDVD",
           "cat": "Movies/DVD",
           "desc": "Movies DVD"
@@ -41338,25 +41841,27 @@
         "1x3f6jqi.8800594.xyz",
         "5tyib0j0.8800591.xyz",
         "5vv5ha0z.8800591.xyz",
+        "6p3fzz7t.8800592.xyz",
         "70e0xqab.8800594.xyz",
         "8byg6vf0.8800593.xyz",
         "8ctnktjz.8800591.xyz",
         "8ggojnwu.8800592.xyz",
+        "9564k96l.8800594.xyz",
         "9gwf1eio.8800591.xyz",
         "b6aidhan.8800591.xyz",
         "blra74eg.8800593.xyz",
         "clmclm.com",
+        "dbjh7j5s.8800593.xyz",
         "e8zdvd91.8800593.xyz",
-        "g0285ce5.8800594.xyz",
         "h1nce2b5.8800591.xyz",
         "hsg8scvc.8800593.xyz",
         "ibt72otb.8800593.xyz",
-        "j2nd5a3g.8800591.xyz",
         "kdahz0jv.8800592.xyz",
         "kkx5zcmu.8800592.xyz",
         "lv5rtav0.8800593.xyz",
         "magnetcatcat.com",
         "mnoc5g40.8800592.xyz",
+        "n2cklec9.8800591.xyz",
         "o4vpt0sw.8800594.xyz",
         "oxcz5mr1.8800592.xyz",
         "rag60oy1.8800594.xyz",
@@ -41365,8 +41870,6 @@
         "sby3uegc.8800593.xyz",
         "vvxtg2gy.8800593.xyz",
         "xjlv7dn5.8800594.xyz",
-        "xzyfga3k.8800593.xyz",
-        "ym8mc8vb.8800592.xyz",
         "ypbxaab6.8800594.xyz",
         "zcl69txv.8800591.xyz",
         "zr2pgx8x.8800594.xyz"
@@ -87401,6 +87904,11 @@
           "desc": "Anime Hentai"
         },
         {
+          "id": "AnimeOnePiece",
+          "cat": "TV/Anime",
+          "desc": "Anime One Piece"
+        },
+        {
           "id": "Applications",
           "cat": "PC/0day",
           "desc": "Applications"
@@ -87506,9 +88014,24 @@
           "desc": "Movies"
         },
         {
+          "id": "Movies3DMovies",
+          "cat": "Movies/3D",
+          "desc": "Movies 3D Movies"
+        },
+        {
           "id": "MoviesAction",
           "cat": "Movies",
           "desc": "Movies Action"
+        },
+        {
+          "id": "MoviesAdventure",
+          "cat": "Movies",
+          "desc": "Movies Adventure"
+        },
+        {
+          "id": "MoviesAnimation",
+          "cat": "Movies",
+          "desc": "Movies Animation"
         },
         {
           "id": "MoviesBollywood",
@@ -87536,9 +88059,19 @@
           "desc": "Movies Documentary"
         },
         {
+          "id": "MoviesDrama",
+          "cat": "Movies",
+          "desc": "Movies Drama"
+        },
+        {
           "id": "MoviesDubbedMovies",
           "cat": "Movies",
           "desc": "Movies Dubbed Movies"
+        },
+        {
+          "id": "MoviesFantasy",
+          "cat": "Movies",
+          "desc": "Movies Fantasy"
         },
         {
           "id": "MoviesHighresMovies",
@@ -87549,6 +88082,11 @@
           "id": "MoviesHorror",
           "cat": "Movies",
           "desc": "Movies Horror"
+        },
+        {
+          "id": "MoviesMoviesOther",
+          "cat": "Movies/Other",
+          "desc": "Movies Other"
         },
         {
           "id": "MoviesMusicvideos",
@@ -87596,7 +88134,7 @@
           "desc": "Music Lossless"
         },
         {
-          "id": "MusicMp",
+          "id": "MusicMp3",
           "cat": "Audio/MP3",
           "desc": "Music Mp3"
         },
@@ -87609,6 +88147,11 @@
           "id": "MusicRap",
           "cat": "Audio",
           "desc": "Music Rap"
+        },
+        {
+          "id": "MusicSoundtracks",
+          "cat": "Audio/Other",
+          "desc": "Music Soundtracks"
         },
         {
           "id": "MusicTranceHouseDance",
@@ -88406,6 +88949,11 @@
           "id": 48,
           "cat": "Console/Other",
           "desc": "Games Nintendo Switch"
+        },
+        {
+          "id": 50,
+          "cat": "Console/Other",
+          "desc": "Games Nintendo Switch 2"
         },
         {
           "id": 23,
@@ -95721,23 +96269,18 @@
       "name": "World-torrent",
       "homepage": "https://www.darkfox8.cc/",
       "hosts": [
-        "darkflix.cc",
         "darkfox.cc",
-        "darkfox.my",
         "darkfox.proxy-site.cc",
         "darkfox.proxy-site2.cc",
         "darkfox.store",
         "darkfox.ws",
         "darkfox4.cc",
-        "darkfox5.cc",
         "darkfox6.cc",
         "darkfox8.cc",
-        "oxtorrent.lat",
         "oxtorrent.ml",
         "oxtorrent.proxy-site.cc",
         "oxtorrent.proxy-site2.cc",
         "oxtorrent.store",
-        "oxtorrent.win",
         "oxtorrent.ws",
         "oxtorrent2.my",
         "oxtorrent5.ws",
@@ -95747,9 +96290,10 @@
         "rantop.org",
         "rantop.xyz",
         "sharkibox.cc",
+        "sharkibox.mom",
+        "sharkibox.officiel.cc",
         "sharkibox.proxy-site.cc",
         "sharkibox.proxy-site2.cc",
-        "sharkibox.pw",
         "sharkibox.store",
         "sharkibox.ws",
         "sharkibox1.cc",
@@ -95761,7 +96305,6 @@
         "torrent-site.com",
         "torrent-site.my",
         "torrent.onl",
-        "torrent911.lat",
         "torrent911.mom",
         "torrent911.proxy-site.cc",
         "torrent911.proxy-site2.cc",
@@ -95769,38 +96312,31 @@
         "torrent911.run",
         "torrent911.store",
         "torrent911.wiki",
-        "torrent911.win",
         "vidlox.mom",
-        "vidlox.my",
         "vidlox.proxy-site.cc",
         "vidlox.proxy-site2.cc",
-        "vidlox.pw",
         "vidlox.store",
         "vidlox.ws",
-        "vidlox5.cc",
         "vidlox6.cc",
         "vidlox7.cc",
         "wikibox.mom",
-        "wikibox.my",
         "wikibox.proxy-site.cc",
         "wikibox.proxy-site2.cc",
         "wikibox.store",
         "wikibox.ws",
         "wikibox3.cc",
         "wikibox4.cc",
-        "wikibox5.cc",
         "workino.cc",
         "workino.mom",
         "workino.proxy-site.cc",
         "workino.proxy-site2.cc",
-        "workino.pw",
         "workino.run",
         "workino.store",
         "workino.ws",
         "worldivx.cc",
+        "worldivx.mom",
         "worldivx.proxy-site.cc",
         "worldivx.proxy-site2.cc",
-        "worldivx.pw",
         "worldivx.store",
         "worldivx.ws",
         "worldivx1.cc",
