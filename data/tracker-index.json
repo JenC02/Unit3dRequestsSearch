@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T20:34:58+00:00",
+  "generated_at": "2026-12-14T23:50:13+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -1333,16 +1333,16 @@
     {
       "id": "tracker:52bt",
       "name": "52BT",
-      "homepage": "https://is290ll2.529075.xyz/",
+      "homepage": "https://8vney4ul.529075.xyz/",
       "hosts": [
         "0i8durjc.529075.xyz",
         "2qvpkvjj.529076.xyz",
         "4hedkwid.529075.xyz",
         "52btbt.icu",
-        "6yxm6rs4.529075.xyz",
         "71zlavfb.529075.xyz",
         "8nxcbp6u.529076.xyz",
-        "acjpmc4q.529076.xyz",
+        "8vney4ul.529075.xyz",
+        "9e2bmuve.529076.xyz",
         "b66htcsm.529075.xyz",
         "f108jg09.529076.xyz",
         "ft28p1q8.529076.xyz",
@@ -3313,6 +3313,36 @@
           "id": 52,
           "cat": "TV/Anime",
           "desc": "Альтернативные части"
+        },
+        {
+          "id": 81,
+          "cat": "TV/Anime",
+          "desc": "Архив (для сохранения)"
+        },
+        {
+          "id": 84,
+          "cat": "Other",
+          "desc": "Информация (инфосайты)"
+        },
+        {
+          "id": 85,
+          "cat": "Other",
+          "desc": "Озвучка (русская)"
+        },
+        {
+          "id": 86,
+          "cat": "Other",
+          "desc": "Субтитры (русские)"
+        },
+        {
+          "id": 87,
+          "cat": "Other",
+          "desc": "Раздача аниме"
+        },
+        {
+          "id": 88,
+          "cat": "Other",
+          "desc": "Информация (общая)"
         }
       ],
       "search": null,
@@ -89029,10 +89059,11 @@
     {
       "id": "tracker:torrentmasters",
       "name": "TorrentMasters",
-      "homepage": "https://torrentmasters.org/",
+      "homepage": "https://torrentmasters.pro/",
       "hosts": [
         "torrentmasters.info",
-        "torrentmasters.org"
+        "torrentmasters.org",
+        "torrentmasters.pro"
       ],
       "privacy": "semi-private",
       "language": "hu-HU",
