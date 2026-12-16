@@ -5,7 +5,7 @@
 > A generated search link is **not** proof that the search works on the website.
 > Search and category test results are recorded manually.
 
-**529 trackers** · **333 searchable**
+**530 trackers** · **333 searchable**
 
 Category links use fixed example terms so they can be tested manually.
 `*` means category selection requires JavaScript and the URL alone is insufficient.
@@ -334,13 +334,14 @@ Category links use fixed example terms so they can be tested manually.
 | [R3V WTF!](https://r3vuk.wtf/) | U-232 | ✅ | ❔ | [Movies](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Terminator&c36=1&c20=1&c17=1&c26=1&c44=1&c10=1&c46=1), [TV](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=The+Sopranos&c23=1&c16=1&c49=1&c15=1), [Audio](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Pink+Floyd&c34=1&c38=1&c37=1&c14=1&c40=1&c22=1&c53=1&c42=1), [Books](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Dune&c24=1), [PC](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Half+Life&c1=1&c51=1), [XXX](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Test&c50=1), [Other](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Linux&c39=1) | 0/7 |
 | [UsefulTrash](https://usefultrash.net/) | U-232 | ✅ | ❔ | — | — |
 
-## UNIT3D (87)
+## UNIT3D (88)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
 | [0DayFiles](https://0dayfiles.net/) | UNIT3D | ✅ | ❔ | [Movies](https://0dayfiles.net/torrents?view=card&name=Terminator&categoryIds[0]=9&categoryIds[1]=10&categoryIds[2]=11&categoryIds[3]=12&categoryIds[4]=13&categoryIds[5]=14&categoryIds[6]=17&categoryIds[7]=18&categoryIds[8]=19&categoryIds[9]=20&categoryIds[10]=58&categoryIds[11]=62&categoryIds[12]=63), [TV](https://0dayfiles.net/torrents?view=card&name=The+Sopranos&categoryIds[0]=21&categoryIds[1]=22&categoryIds[2]=23&categoryIds[3]=25&categoryIds[4]=26&categoryIds[5]=28&categoryIds[6]=30&categoryIds[7]=31&categoryIds[8]=32&categoryIds[9]=59&categoryIds[10]=43&categoryIds[11]=61&categoryIds[12]=48), [Audio](https://0dayfiles.net/torrents?view=card&name=Pink+Floyd&categoryIds[0]=38&categoryIds[1]=39&categoryIds[2]=41&categoryIds[3]=42&categoryIds[4]=44), [Books](https://0dayfiles.net/torrents?view=card&name=Dune&categoryIds[0]=46), [PC](https://0dayfiles.net/torrents?view=card&name=Half+Life&categoryIds[0]=34&categoryIds[1]=51&categoryIds[2]=1), [Console](https://0dayfiles.net/torrents?view=card&name=Super+Mario&categoryIds[0]=33), [XXX](https://0dayfiles.net/torrents?view=card&name=Test&categoryIds[0]=54&categoryIds[1]=55&categoryIds[2]=56), [Other](https://0dayfiles.net/torrents?view=card&name=Linux&categoryIds[0]=49) | 0/8 |
 | [3D Vault](https://3dvault.org/) | UNIT3D | ✅ | ❔ | [Movies](https://3dvault.org/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://3dvault.org/torrents?view=card&name=The+Sopranos&categoryIds[0]=2) | 0/2 |
 | [Aither](https://aither.cc/) | UNIT3D | ✅ | ❔ | [Movies](https://aither.cc/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://aither.cc/torrents?view=card&name=The+Sopranos&categoryIds[0]=9&categoryIds[1]=2) | 0/2 |
+| [AnimeCove](https://animecove.moe/) | UNIT3D | ✅ | ❔ | [Movies](https://animecove.moe/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://animecove.moe/torrents?view=card&name=The+Sopranos&categoryIds[0]=2) | 0/2 |
 | [AnimeWorld](https://animeworld.cx/) | UNIT3D | ✅ | ❔ | [Movies](https://animeworld.cx/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=8&categoryIds[2]=13), [TV](https://animeworld.cx/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=9&categoryIds[2]=14), [Audio](https://animeworld.cx/torrents?view=card&name=Pink+Floyd&categoryIds[0]=3&categoryIds[1]=11), [Books](https://animeworld.cx/torrents?view=card&name=Dune&categoryIds[0]=12), [PC](https://animeworld.cx/torrents?view=card&name=Half+Life&categoryIds[0]=4&categoryIds[1]=6&categoryIds[2]=10), [XXX](https://animeworld.cx/torrents?view=card&name=Test&categoryIds[0]=5&categoryIds[1]=15), [Other](https://animeworld.cx/torrents?view=card&name=Linux&categoryIds[0]=7) | 0/7 |
 | [ArabicSource](https://arabicsource.net/) | UNIT3D | ✅ | ❔ | [Movies](https://arabicsource.net/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=2&categoryIds[2]=3&categoryIds[3]=4&categoryIds[4]=14&categoryIds[5]=21&categoryIds[6]=9), [TV](https://arabicsource.net/torrents?view=card&name=The+Sopranos&categoryIds[0]=5&categoryIds[1]=6&categoryIds[2]=7&categoryIds[3]=22&categoryIds[4]=8&categoryIds[5]=20), [Audio](https://arabicsource.net/torrents?view=card&name=Pink+Floyd&categoryIds[0]=13), [Other](https://arabicsource.net/torrents?view=card&name=Linux&categoryIds[0]=10&categoryIds[1]=11&categoryIds[2]=12&categoryIds[3]=19&categoryIds[4]=15) | 0/4 |
 | [AsianCinema](https://eiga.moi/) | UNIT3D | ✅ | ❔ | [Movies](https://eiga.moi/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://eiga.moi/torrents?view=card&name=The+Sopranos&categoryIds[0]=2), [Audio](https://eiga.moi/torrents?view=card&name=Pink+Floyd&categoryIds[0]=3) | 0/3 |
@@ -473,7 +474,7 @@ Category links use fixed example terms so they can be tested manually.
 | [Korsar](http://filbi1976.org/) | phpBB | — | — | — | — |
 | [RiperAM](https://riperam.org/) | phpBB | — | — | — | — |
 
-## Custom (54)
+## Custom (53)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
@@ -514,7 +515,6 @@ Category links use fixed example terms so they can be tested manually.
 | [Red Angel](https://red-angel.net/) | Custom | ✅ | ❔ | — | — |
 | [Red Star Torrent](http://rstorrent.org.pl/) | Custom | ✅ | ❔ | [Movies](http://rstorrent.org.pl/browse.php?incldead=1&polish=0&search=Terminator&c15=1&c20=1&c5=1&c19=1&c29=1&c40=1), [TV](http://rstorrent.org.pl/browse.php?incldead=1&polish=0&search=The+Sopranos&c23=1&c12=1&c7=1&c3=1&c35=1&c26=1&c31=1), [Audio](http://rstorrent.org.pl/browse.php?incldead=1&polish=0&search=Pink+Floyd&c6=1&c27=1), [Books](http://rstorrent.org.pl/browse.php?incldead=1&polish=0&search=Dune&c30=1), [PC](http://rstorrent.org.pl/browse.php?incldead=1&polish=0&search=Half+Life&c34=1&c1=1&c4=1), [XXX](http://rstorrent.org.pl/browse.php?incldead=1&polish=0&search=Test&c9=1), [Other](http://rstorrent.org.pl/browse.php?incldead=1&polish=0&search=Linux&c28=1&c25=1&c36=1) | 0/7 |
 | [Romanian Metal Torrents](https://metal.iplay.ro/) | Custom | ✅ | ❔ | [Audio](https://metal.iplay.ro/browse.php?tlt=50&incldead=2&type=desc&search=Pink+Floyd&c86=1&c84=1&c20=1&c36=1&c63=1&c65=1&c51=1&c46=1&c38=1&c45=1&c39=1&c64=1&c40=1&c71=1&c85=1&c74=1&c41=1&c43=1&c73=1&c75=1&c53=1&c44=1&c2=1&c42=1&c52=1&c69=1&c54=1) | 0/1 |
-| [RUDUB](https://r4.rudub.world/) | Custom | ✅ | ❔ | — | — |
 | [SceneRush](https://www.scene-rush.pt/) | Custom | ✅ | ❔ | [Movies](https://www.scene-rush.pt/browse.php?incldead=1&blah=0&sort=4&type=desc&search=Terminator&c38=1&c23=1&c53=1&c6=1&c46=1&c32=1&c3=1&c42=1), [TV](https://www.scene-rush.pt/browse.php?incldead=1&blah=0&sort=4&type=desc&search=The+Sopranos&c4=1&c17=1&c48=1&c47=1&c16=1&c44=1&c13=1&c49=1&c20=1&c35=1&c50=1&c8=1&c51=1), [Audio](https://www.scene-rush.pt/browse.php?incldead=1&blah=0&sort=4&type=desc&search=Pink+Floyd&c9=1&c14=1), [Books](https://www.scene-rush.pt/browse.php?incldead=1&blah=0&sort=4&type=desc&search=Dune&c43=1&c52=1), [PC](https://www.scene-rush.pt/browse.php?incldead=1&blah=0&sort=4&type=desc&search=Half+Life&c5=1&c1=1&c21=1&c36=1), [Console](https://www.scene-rush.pt/browse.php?incldead=1&blah=0&sort=4&type=desc&search=Super+Mario&c15=1&c11=1&c33=1), [XXX](https://www.scene-rush.pt/browse.php?incldead=1&blah=0&sort=4&type=desc&search=Test&c7=1), [Other](https://www.scene-rush.pt/browse.php?incldead=1&blah=0&sort=4&type=desc&search=Linux&c31=1&c10=1&c39=1) | 0/8 |
 | [SeedFile](https://seedfile.io/) | Custom | ✅ | ❔ | [Movies](https://seedfile.io/browse?incldead=1&search=Terminator&c5=1&c6=1&c7=1&c8=1&c9=1&c10=1&c11=1&c36=1&c37=1&c38=1&c40=1), [TV](https://seedfile.io/browse?incldead=1&search=The+Sopranos&c18=1&c19=1&c20=1&c21=1&c22=1&c41=1), [Audio](https://seedfile.io/browse?incldead=1&search=Pink+Floyd&c15=1&c23=1), [Books](https://seedfile.io/browse?incldead=1&search=Dune&c1=1), [PC](https://seedfile.io/browse?incldead=1&search=Half+Life&c14=1&c16=1&c17=1), [Console](https://seedfile.io/browse?incldead=1&search=Super+Mario&c13=1), [XXX](https://seedfile.io/browse?incldead=1&search=Test&c24=1), [Other](https://seedfile.io/browse?incldead=1&search=Linux&c2=1&c3=1&c12=1) | 0/8 |
 | [ShaKaw](https://tracker.shakaw.com.br/) | Custom | ✅ | ❔ | — | — |
@@ -615,7 +615,7 @@ Category links use fixed example terms so they can be tested manually.
 | [YTS](https://yts.pw/) | Custom | — | — | — | — |
 | [Zamunda LIFE](https://zamunda.life/) | Custom | — | — | — | — |
 
-## Unsupported (84)
+## Unsupported (85)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
@@ -701,5 +701,6 @@ Category links use fixed example terms so they can be tested manually.
 | [White Angel](https://white-angel.hu/) | Custom | — | — | — | — |
 | [World-In-HD](https://world-in-hd.net/) | Custom | — | — | — | — |
 | [World-of-Tomorrow](https://w-o-t.pro/) | Custom | — | — | — | — |
+| [YemaPT](https://www.yemapt.org/) | Custom | — | — | — | — |
 | [YggReborn](https://www.yggreborn.org/) | Custom | — | — | — | — |
 | [ZXX CLUB](https://zxxclub.com/) | Custom | — | — | — | — |

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T23:50:13+00:00",
+  "generated_at": "2026-12-16T01:42:56+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -3370,6 +3370,51 @@
       ],
       "search": null,
       "search_source": null
+    },
+    {
+      "id": "tracker:animecove-api",
+      "name": "AnimeCove",
+      "homepage": "https://animecove.moe/",
+      "hosts": [
+        "animecove.moe"
+      ],
+      "privacy": "private",
+      "language": "en-US",
+      "uses_api": true,
+      "codebase": "UNIT3D",
+      "codebase_source": "prowlarr_comment",
+      "mappings": [
+        {
+          "id": 1,
+          "cat": "Movies",
+          "desc": "Movie"
+        },
+        {
+          "id": 2,
+          "cat": "TV",
+          "desc": "TV"
+        }
+      ],
+      "search": {
+        "path": "torrents",
+        "query_param": "name",
+        "params": {
+          "view": "card",
+          "startYear": "{year}",
+          "endYear": "{year}",
+          "seasonNumber": "{season}",
+          "episodeNumber": "{episode}",
+          "tmdbId": "{tmdbId}",
+          "imdbId": "{imdbNumeric}",
+          "tvdbId": "{tvdbId}"
+        },
+        "category": {
+          "mode": "indexed",
+          "param": "categoryIds[{index}]",
+          "source": "native"
+        }
+      },
+      "search_source": "codebase"
     },
     {
       "id": "tracker:animelayer",
@@ -39015,6 +39060,11 @@
           "desc": "AxOS"
         },
         {
+          "id": 62,
+          "cat": "PC/ISO",
+          "desc": "B1ackOS"
+        },
+        {
           "id": 1231,
           "cat": "PC/ISO",
           "desc": "Backbox"
@@ -39743,6 +39793,11 @@
           "id": 1218,
           "cat": "PC/ISO",
           "desc": "Lubuntu"
+        },
+        {
+          "id": 61,
+          "cat": "PC/ISO",
+          "desc": "Lunar Linux"
         },
         {
           "id": 2068,
@@ -41866,7 +41921,6 @@
       "homepage": "https://magnetcatcat.com/",
       "hosts": [
         "0ayvvwct.8800592.xyz",
-        "0dz0z4ll.8800594.xyz",
         "18lryceh.8800591.xyz",
         "1x3f6jqi.8800594.xyz",
         "5tyib0j0.8800591.xyz",
@@ -41874,7 +41928,6 @@
         "6p3fzz7t.8800592.xyz",
         "70e0xqab.8800594.xyz",
         "8byg6vf0.8800593.xyz",
-        "8ctnktjz.8800591.xyz",
         "8ggojnwu.8800592.xyz",
         "9564k96l.8800594.xyz",
         "9gwf1eio.8800591.xyz",
@@ -41884,9 +41937,10 @@
         "dbjh7j5s.8800593.xyz",
         "e8zdvd91.8800593.xyz",
         "h1nce2b5.8800591.xyz",
-        "hsg8scvc.8800593.xyz",
+        "i5s2o6zc.8800594.xyz",
         "ibt72otb.8800593.xyz",
-        "kdahz0jv.8800592.xyz",
+        "iwnczqz9.8800592.xyz",
+        "k1dmgrpo.8800593.xyz",
         "kkx5zcmu.8800592.xyz",
         "lv5rtav0.8800593.xyz",
         "magnetcatcat.com",
@@ -41898,6 +41952,7 @@
         "rxp35fpe.8800592.xyz",
         "s215j3wt.8800592.xyz",
         "sby3uegc.8800593.xyz",
+        "u7ngg047.8800591.xyz",
         "vvxtg2gy.8800593.xyz",
         "xjlv7dn5.8800594.xyz",
         "ypbxaab6.8800594.xyz",
@@ -69797,51 +69852,6 @@
       "search_source": null
     },
     {
-      "id": "tracker:rudub",
-      "name": "RUDUB",
-      "homepage": "https://r4.rudub.world/",
-      "hosts": [
-        "dec13.rudub.bet",
-        "dec14.rudub.bet",
-        "dec15.rudub.bet",
-        "dec16.rudub.bet",
-        "dec17.rudub.bet",
-        "dec18.rudub.bet",
-        "dec19.rudub.bet",
-        "dec20.rudub.bet",
-        "dec21.rudub.bet",
-        "dec22.rudub.bet",
-        "dec23.rudub.bet",
-        "dec24.rudub.bet",
-        "dec25.rudub.bet",
-        "dec26.rudub.bet",
-        "r2.rudub.world",
-        "r4.rudub.world"
-      ],
-      "privacy": "semi-private",
-      "language": "ru-RU",
-      "uses_api": false,
-      "codebase": "Custom",
-      "codebase_source": "unknown",
-      "mappings": [
-        {
-          "id": 1,
-          "cat": "TV",
-          "desc": "TV"
-        }
-      ],
-      "search": {
-        "path": "browse.php",
-        "query_param": "search",
-        "params": {
-          "incldead": "0",
-          "sort": "4",
-          "type": "desc"
-        }
-      },
-      "search_source": "prowlarr"
-    },
-    {
       "id": "tracker:rustorka",
       "name": "Rustorka",
       "homepage": "https://rustorka.com/",
@@ -97594,6 +97604,123 @@
           "id": "XXX",
           "cat": "XXX",
           "desc": "XXX"
+        }
+      ],
+      "search": null,
+      "search_source": null
+    },
+    {
+      "id": "tracker:yemapt",
+      "name": "YemaPT",
+      "homepage": "https://www.yemapt.org/",
+      "hosts": [
+        "yemapt.org"
+      ],
+      "privacy": "private",
+      "language": "zh-CN",
+      "uses_api": true,
+      "codebase": "Custom",
+      "codebase_source": "unknown",
+      "mappings": [
+        {
+          "id": 2000,
+          "cat": "Movies",
+          "desc": ""
+        },
+        {
+          "id": 2030,
+          "cat": "Movies/SD",
+          "desc": ""
+        },
+        {
+          "id": 2040,
+          "cat": "Movies/HD",
+          "desc": ""
+        },
+        {
+          "id": 2045,
+          "cat": "Movies/UHD",
+          "desc": ""
+        },
+        {
+          "id": 2050,
+          "cat": "Movies/BluRay",
+          "desc": ""
+        },
+        {
+          "id": 2070,
+          "cat": "Movies/DVD",
+          "desc": ""
+        },
+        {
+          "id": 3000,
+          "cat": "Audio",
+          "desc": ""
+        },
+        {
+          "id": 3020,
+          "cat": "Audio/Video",
+          "desc": ""
+        },
+        {
+          "id": 3030,
+          "cat": "Audio/Audiobook",
+          "desc": ""
+        },
+        {
+          "id": 4000,
+          "cat": "PC",
+          "desc": ""
+        },
+        {
+          "id": 4050,
+          "cat": "PC/Games",
+          "desc": ""
+        },
+        {
+          "id": 5000,
+          "cat": "TV",
+          "desc": ""
+        },
+        {
+          "id": 5030,
+          "cat": "TV/SD",
+          "desc": ""
+        },
+        {
+          "id": 5040,
+          "cat": "TV/HD",
+          "desc": ""
+        },
+        {
+          "id": 5045,
+          "cat": "TV/UHD",
+          "desc": ""
+        },
+        {
+          "id": 5060,
+          "cat": "TV/Sport",
+          "desc": ""
+        },
+        {
+          "id": 5070,
+          "cat": "TV/Anime",
+          "desc": ""
+        },
+        {
+          "id": 5080,
+          "cat": "TV/Documentary",
+          "desc": ""
+        },
+        {
+          "id": 7000,
+          "cat": "Books",
+          "desc": ""
+        },
+        {
+          "id": 8000,
+          "cat": "Other",
+          "desc": ""
         }
       ],
       "search": null,
