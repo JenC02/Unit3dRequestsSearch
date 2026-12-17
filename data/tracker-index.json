@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T01:42:56+00:00",
+  "generated_at": "2026-12-17T12:02:41+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -1333,17 +1333,17 @@
     {
       "id": "tracker:52bt",
       "name": "52BT",
-      "homepage": "https://8vney4ul.529075.xyz/",
+      "homepage": "https://1czr17js.529075.xyz/",
       "hosts": [
         "0i8durjc.529075.xyz",
-        "2qvpkvjj.529076.xyz",
+        "1czr17js.529075.xyz",
         "4hedkwid.529075.xyz",
         "52btbt.icu",
+        "5dnq5vkq.529076.xyz",
         "71zlavfb.529075.xyz",
         "8nxcbp6u.529076.xyz",
         "8vney4ul.529075.xyz",
         "9e2bmuve.529076.xyz",
-        "b66htcsm.529075.xyz",
         "f108jg09.529076.xyz",
         "ft28p1q8.529076.xyz",
         "g6dvq6ii.529075.xyz",
@@ -1903,6 +1903,113 @@
           "id": 73,
           "cat": "TV/Sport",
           "desc": "Other sports - Auto, moto racing"
+        }
+      ],
+      "search": null,
+      "search_source": null
+    },
+    {
+      "id": "tracker:97d",
+      "name": "97D",
+      "homepage": "https://97d.org/",
+      "hosts": [
+        "97d.org"
+      ],
+      "privacy": "public",
+      "language": "en-US",
+      "uses_api": true,
+      "codebase": "Custom",
+      "codebase_source": "unknown",
+      "mappings": [
+        {
+          "id": 20,
+          "cat": "XXX",
+          "desc": "Real Life"
+        },
+        {
+          "id": 22,
+          "cat": "XXX/DVD",
+          "desc": "Real Life - Japanese Censored"
+        },
+        {
+          "id": 23,
+          "cat": "XXX/x264",
+          "desc": "Real Life - Japanese Uncensored"
+        },
+        {
+          "id": 24,
+          "cat": "XXX/WEB-DL",
+          "desc": "Real Life - Chinese Subtitled"
+        },
+        {
+          "id": 25,
+          "cat": "XXX/Other",
+          "desc": "Real Life - Chinese / Domestic"
+        },
+        {
+          "id": 26,
+          "cat": "XXX/WMV",
+          "desc": "Real Life - Western"
+        },
+        {
+          "id": 27,
+          "cat": "XXX/Other",
+          "desc": "Real Life - Korean / Asian"
+        },
+        {
+          "id": 28,
+          "cat": "XXX/UHD",
+          "desc": "Real Life - VR / 4K"
+        },
+        {
+          "id": 21,
+          "cat": "XXX/ImageSet",
+          "desc": "Real Life - Photobooks / Pictures"
+        },
+        {
+          "id": 10,
+          "cat": "XXX/Other",
+          "desc": "Art"
+        },
+        {
+          "id": 11,
+          "cat": "XXX/Other",
+          "desc": "Art - Anime"
+        },
+        {
+          "id": 14,
+          "cat": "XXX/ImageSet",
+          "desc": "Art - Manga"
+        },
+        {
+          "id": 12,
+          "cat": "XXX/ImageSet",
+          "desc": "Art - Doujinshi"
+        },
+        {
+          "id": 13,
+          "cat": "XXX/Other",
+          "desc": "Art - Games"
+        },
+        {
+          "id": 15,
+          "cat": "XXX/ImageSet",
+          "desc": "Art - Pictures / Audio"
+        },
+        {
+          "id": 30,
+          "cat": "XXX/Other",
+          "desc": "AI Generated"
+        },
+        {
+          "id": 31,
+          "cat": "XXX/Other",
+          "desc": "AI Generated - AI Videos"
+        },
+        {
+          "id": 32,
+          "cat": "XXX/ImageSet",
+          "desc": "AI Generated - AI Pictures"
         }
       ],
       "search": null,
@@ -38018,358 +38125,115 @@
     {
       "id": "tracker:lesaloon",
       "name": "LeSaloon",
-      "homepage": "https://lesaloonv2-0.lol/",
+      "homepage": "https://lsv3.net/",
       "hosts": [
         "lesaloonv2-0.lol",
         "lesaloonv2-0.net",
-        "lesaloonv2-0.xyz"
+        "lesaloonv2-0.xyz",
+        "lsv3.net"
       ],
       "privacy": "private",
       "language": "fr-FR",
-      "uses_api": false,
-      "codebase": "Custom",
-      "codebase_source": "unknown",
+      "uses_api": true,
+      "codebase": "UNIT3D",
+      "codebase_source": "prowlarr_comment",
       "mappings": [
         {
-          "id": 13,
-          "cat": "Movies/BluRay",
-          "desc": "Films BD-Rip / BRRip"
+          "id": 1,
+          "cat": "Movies",
+          "desc": "Films"
         },
         {
-          "id": 19,
-          "cat": "Movies/WEB-DL",
-          "desc": "Films WEB-DL / WEB-Rip"
+          "id": 2,
+          "cat": "TV",
+          "desc": "Séries-Télé"
+        },
+        {
+          "id": 3,
+          "cat": "TV/Anime",
+          "desc": "Séries animées"
+        },
+        {
+          "id": 4,
+          "cat": "Movies",
+          "desc": "Documentaires"
+        },
+        {
+          "id": 5,
+          "cat": "TV/Documentary",
+          "desc": "Séries documentaires"
+        },
+        {
+          "id": 6,
+          "cat": "Audio",
+          "desc": "Musique"
+        },
+        {
+          "id": 7,
+          "cat": "PC/Games",
+          "desc": "Jeux"
+        },
+        {
+          "id": 8,
+          "cat": "Books/EBook",
+          "desc": "Livres"
+        },
+        {
+          "id": 9,
+          "cat": "Books/Mags",
+          "desc": "Presse"
+        },
+        {
+          "id": 10,
+          "cat": "Books/Comics",
+          "desc": "Bandes dessinées"
+        },
+        {
+          "id": 11,
+          "cat": "PC/0day",
+          "desc": "Logiciels"
+        },
+        {
+          "id": 12,
+          "cat": "TV/Other",
+          "desc": "Spectacles"
+        },
+        {
+          "id": 13,
+          "cat": "TV/Sport",
+          "desc": "Sports"
+        },
+        {
+          "id": 14,
+          "cat": "Other",
+          "desc": "Autres"
         },
         {
           "id": 15,
-          "cat": "Movies/DVD",
-          "desc": "Films DVD-Rip"
-        },
-        {
-          "id": 18,
-          "cat": "Movies/HD",
-          "desc": "Films HD 720p"
-        },
-        {
-          "id": 20,
-          "cat": "Movies/HD",
-          "desc": "Films HD 1080p"
-        },
-        {
-          "id": 26,
-          "cat": "Movies/HD",
-          "desc": "Films mHD 720p"
-        },
-        {
-          "id": 27,
-          "cat": "Movies/HD",
-          "desc": "Films mHD 1080p"
-        },
-        {
-          "id": 28,
-          "cat": "Movies/HD",
-          "desc": "Films x265"
-        },
-        {
-          "id": 29,
-          "cat": "Movies",
-          "desc": "Films Remux"
-        },
-        {
-          "id": 30,
-          "cat": "Movies/BluRay",
-          "desc": "Films Blu-Ray (complet)"
-        },
-        {
-          "id": 31,
-          "cat": "Movies/3D",
-          "desc": "Films 3D"
-        },
-        {
-          "id": 32,
-          "cat": "Movies/UHD",
-          "desc": "Films 4K UHD"
-        },
-        {
-          "id": 33,
-          "cat": "Movies/SD",
-          "desc": "Films Québécois SD"
-        },
-        {
-          "id": 34,
-          "cat": "Movies/HD",
-          "desc": "Films Québécois HD"
-        },
-        {
-          "id": 35,
-          "cat": "Movies/DVD",
-          "desc": "Films Québécois DVD-R"
-        },
-        {
-          "id": 37,
-          "cat": "Movies/DVD",
-          "desc": "Films DVD-R"
-        },
-        {
-          "id": 38,
-          "cat": "Movies/SD",
-          "desc": "Films V.O.S.T. SD"
-        },
-        {
-          "id": 39,
-          "cat": "Movies/HD",
-          "desc": "Films V.O.S.T. HD"
-        },
-        {
-          "id": 40,
-          "cat": "Movies/SD",
-          "desc": "Films V.O. SD"
-        },
-        {
-          "id": 41,
-          "cat": "Movies/HD",
-          "desc": "Films V.O. HD"
-        },
-        {
-          "id": 42,
-          "cat": "Movies",
-          "desc": "Films TV-Rip"
-        },
-        {
-          "id": 21,
-          "cat": "TV/SD",
-          "desc": "Séries-Télé SD"
-        },
-        {
-          "id": 22,
-          "cat": "TV/HD",
-          "desc": "Séries-Télé HD"
-        },
-        {
-          "id": 17,
-          "cat": "TV/SD",
-          "desc": "Séries-Télé Pack SD"
-        },
-        {
-          "id": 23,
-          "cat": "TV/HD",
-          "desc": "Séries-Télé Pack HD"
-        },
-        {
-          "id": 45,
-          "cat": "TV/SD",
-          "desc": "Séries-Télé Québécois SD"
-        },
-        {
-          "id": 46,
-          "cat": "TV/HD",
-          "desc": "Séries-Télé Québécois HD"
-        },
-        {
-          "id": 47,
-          "cat": "TV/SD",
-          "desc": "Séries-Télé V.O.S.T. SD"
-        },
-        {
-          "id": 48,
-          "cat": "TV/HD",
-          "desc": "Séries-Télé V.O.S.T. HD"
-        },
-        {
-          "id": 49,
-          "cat": "TV/SD",
-          "desc": "Séries-Télé Émissions TV SD"
-        },
-        {
-          "id": 50,
-          "cat": "TV/HD",
-          "desc": "Séries-Télé Émissions TV HD"
-        },
-        {
-          "id": 51,
           "cat": "TV",
-          "desc": "Séries-Télé Blu-Ray"
-        },
-        {
-          "id": 52,
-          "cat": "TV",
-          "desc": "Séries-Télé DVD-R"
-        },
-        {
-          "id": 43,
-          "cat": "TV/SD",
-          "desc": "Séries-Télé Pack SD Québec"
-        },
-        {
-          "id": 44,
-          "cat": "TV/HD",
-          "desc": "Séries-Télé Pack HD Québec"
-        },
-        {
-          "id": 77,
-          "cat": "TV/Documentary",
-          "desc": "Docu. SD"
-        },
-        {
-          "id": 78,
-          "cat": "TV/Documentary",
-          "desc": "Docu. HD"
-        },
-        {
-          "id": 79,
-          "cat": "TV/Documentary",
-          "desc": "Docu. V.O.S.T. SD"
-        },
-        {
-          "id": 80,
-          "cat": "TV/Documentary",
-          "desc": "Docu. V.O.S.T. HD"
-        },
-        {
-          "id": 85,
-          "cat": "TV/Documentary",
-          "desc": "Docu-Série SD"
-        },
-        {
-          "id": 86,
-          "cat": "TV/Documentary",
-          "desc": "Docu-Série HD"
-        },
-        {
-          "id": 87,
-          "cat": "TV/Documentary",
-          "desc": "Docu-Pack SD"
-        },
-        {
-          "id": 88,
-          "cat": "TV/Documentary",
-          "desc": "Docu-Pack HD"
-        },
-        {
-          "id": 54,
-          "cat": "Audio/MP3",
-          "desc": "Musique MP3"
-        },
-        {
-          "id": 55,
-          "cat": "Audio/Lossless",
-          "desc": "Musique FLAC"
-        },
-        {
-          "id": 56,
-          "cat": "Audio",
-          "desc": "Musique DSD"
-        },
-        {
-          "id": 57,
-          "cat": "Audio",
-          "desc": "Musique Karaoke"
-        },
-        {
-          "id": 58,
-          "cat": "Audio/Other",
-          "desc": "Musique Autres"
-        },
-        {
-          "id": 59,
-          "cat": "PC/Games",
-          "desc": "Jeux PC"
-        },
-        {
-          "id": 60,
-          "cat": "Console",
-          "desc": "Jeux Consoles"
-        },
-        {
-          "id": 61,
-          "cat": "Books/EBook",
-          "desc": "Livres epub"
-        },
-        {
-          "id": 62,
-          "cat": "Books/EBook",
-          "desc": "Livres pdf"
-        },
-        {
-          "id": 63,
-          "cat": "Books/Mags",
-          "desc": "Livres Journaux"
-        },
-        {
-          "id": 64,
-          "cat": "Books/Mags",
-          "desc": "Livres Magazines"
-        },
-        {
-          "id": 65,
-          "cat": "Books/Comics",
-          "desc": "Livres Bandes Dessinées"
-        },
-        {
-          "id": 66,
-          "cat": "Books/Other",
-          "desc": "Livres Multi-Format"
-        },
-        {
-          "id": 68,
-          "cat": "PC/0day",
-          "desc": "Logiciels Windows"
-        },
-        {
-          "id": 69,
-          "cat": "PC/Mac",
-          "desc": "Logiciels Mac"
-        },
-        {
-          "id": 71,
-          "cat": "TV/Other",
-          "desc": "Spectacles Humour"
-        },
-        {
-          "id": 72,
-          "cat": "TV/Other",
-          "desc": "Spectacles Live"
-        },
-        {
-          "id": 84,
-          "cat": "TV/Other",
-          "desc": "Théâtre"
-        },
-        {
-          "id": 83,
-          "cat": "TV/Anime",
-          "desc": "Séries Animées"
-        },
-        {
-          "id": 74,
-          "cat": "TV/Sport",
-          "desc": "Sports [Français]"
-        },
-        {
-          "id": 75,
-          "cat": "TV/Sport",
-          "desc": "Sports [Anglais]"
-        },
-        {
-          "id": 82,
-          "cat": "Other",
-          "desc": "Autres / Inclassable"
+          "desc": "Séries québécoises"
         }
       ],
       "search": {
-        "path": "index.php",
-        "query_param": "search",
+        "path": "torrents",
+        "query_param": "name",
         "params": {
-          "page": "torrents",
-          "parentcategory": "0",
-          "category": "0",
-          "genre": "0",
-          "options": "0",
-          "active": "0",
-          "iwantdots": "1"
+          "view": "card",
+          "startYear": "{year}",
+          "endYear": "{year}",
+          "seasonNumber": "{season}",
+          "episodeNumber": "{episode}",
+          "tmdbId": "{tmdbId}",
+          "imdbId": "{imdbNumeric}",
+          "tvdbId": "{tvdbId}"
+        },
+        "category": {
+          "mode": "indexed",
+          "param": "categoryIds[{index}]",
+          "source": "native"
         }
       },
-      "search_source": "prowlarr"
+      "search_source": "codebase"
     },
     {
       "id": "tracker:letseed",
@@ -89278,9 +89142,8 @@
     {
       "id": "tracker:torrentsome",
       "name": "Torrentsome",
-      "homepage": "https://torrentsome276.com/",
+      "homepage": "https://torrentsome277.com/",
       "hosts": [
-        "torrentsome261.com",
         "torrentsome262.com",
         "torrentsome263.com",
         "torrentsome264.com",
@@ -89295,7 +89158,8 @@
         "torrentsome273.com",
         "torrentsome274.com",
         "torrentsome275.com",
-        "torrentsome276.com"
+        "torrentsome276.com",
+        "torrentsome277.com"
       ],
       "privacy": "public",
       "language": "ko-KR",
@@ -89370,9 +89234,8 @@
     {
       "id": "tracker:torrenttip",
       "name": "Torrenttip",
-      "homepage": "https://torrenttip256.top/",
+      "homepage": "https://torrenttip257.top/",
       "hosts": [
-        "torrenttip241.top",
         "torrenttip242.top",
         "torrenttip243.top",
         "torrenttip244.top",
@@ -89387,7 +89250,8 @@
         "torrenttip253.top",
         "torrenttip254.top",
         "torrenttip255.top",
-        "torrenttip256.top"
+        "torrenttip256.top",
+        "torrenttip257.top"
       ],
       "privacy": "public",
       "language": "ko-KR",
