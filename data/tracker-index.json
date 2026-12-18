@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T12:02:41+00:00",
+  "generated_at": "2026-12-18T11:44:43+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -10159,48 +10159,48 @@
       "privacy": "private",
       "language": "ru-RU",
       "uses_api": false,
-      "codebase": "TBDev",
-      "codebase_source": "prowlarr_comment",
+      "codebase": "Custom",
+      "codebase_source": "unknown",
       "mappings": [
         {
           "id": 1,
           "cat": "Movies",
-          "desc": "Фильмы Films"
+          "desc": "Фильмы"
         },
         {
           "id": 2,
           "cat": "TV/Anime",
-          "desc": "Мультфильмы Cartoons"
+          "desc": "Мультфильмы"
         },
         {
           "id": 3,
           "cat": "TV/Documentary",
-          "desc": "Документалистика Documentary"
+          "desc": "Документалистика"
         },
         {
           "id": 4,
           "cat": "Audio",
-          "desc": "Шоу/Музыка Show/Music"
+          "desc": "Шоу/Музыка"
         },
         {
           "id": 5,
           "cat": "TV/Sport",
-          "desc": "Спорт Sport"
+          "desc": "Спорт"
         },
         {
           "id": 6,
           "cat": "TV",
-          "desc": "Сериалы TV Series"
+          "desc": "Сериалы TV"
         },
         {
           "id": 7,
           "cat": "XXX",
-          "desc": "Эротика Erotica"
+          "desc": "Эротика"
         },
         {
           "id": 8,
           "cat": "Other",
-          "desc": "Дэмо/Misc Demo/Misc"
+          "desc": "Дэмо/Misc"
         }
       ],
       "search": null,
@@ -74110,6 +74110,38 @@
           "id": 100024,
           "cat": "PC/Mobile-Other",
           "desc": "Mobile Apps"
+        }
+      ],
+      "search": null,
+      "search_source": null
+    },
+    {
+      "id": "tracker:secretcinema",
+      "name": "Secret Cinema",
+      "homepage": "https://secret-cinema.pw/",
+      "hosts": [
+        "secret-cinema.pw"
+      ],
+      "privacy": "private",
+      "language": "en-US",
+      "uses_api": true,
+      "codebase": "Custom",
+      "codebase_source": "unknown",
+      "mappings": [
+        {
+          "id": 2000,
+          "cat": "Movies",
+          "desc": "Movies"
+        },
+        {
+          "id": 3000,
+          "cat": "Audio",
+          "desc": "Audio"
+        },
+        {
+          "id": 7000,
+          "cat": "Books",
+          "desc": "Books"
         }
       ],
       "search": null,
