@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T11:44:43+00:00",
+  "generated_at": "2026-12-19T11:12:30+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -16008,81 +16008,6 @@
       "search_source": "codebase"
     },
     {
-      "id": "tracker:deep-water-api",
-      "name": "Deep-Water",
-      "homepage": "https://deep-water.info/",
-      "hosts": [
-        "deep-water.info"
-      ],
-      "privacy": "private",
-      "language": "de-DE",
-      "uses_api": true,
-      "codebase": "UNIT3D",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 1,
-          "cat": "Movies",
-          "desc": "Movies"
-        },
-        {
-          "id": 2,
-          "cat": "TV",
-          "desc": "TV-Staffelpack"
-        },
-        {
-          "id": 5,
-          "cat": "TV",
-          "desc": "TV-Film"
-        },
-        {
-          "id": 4,
-          "cat": "TV",
-          "desc": "TV-Episoden"
-        },
-        {
-          "id": 3,
-          "cat": "XXX",
-          "desc": "XXX"
-        },
-        {
-          "id": 6,
-          "cat": "PC/Games",
-          "desc": "Games-PC"
-        },
-        {
-          "id": 7,
-          "cat": "Console/NDS",
-          "desc": "Games-Nintendo"
-        },
-        {
-          "id": 8,
-          "cat": "Console/PS4",
-          "desc": "Games-Playstation"
-        }
-      ],
-      "search": {
-        "path": "torrents",
-        "query_param": "name",
-        "params": {
-          "view": "card",
-          "startYear": "{year}",
-          "endYear": "{year}",
-          "seasonNumber": "{season}",
-          "episodeNumber": "{episode}",
-          "tmdbId": "{tmdbId}",
-          "imdbId": "{imdbNumeric}",
-          "tvdbId": "{tvdbId}"
-        },
-        "category": {
-          "mode": "indexed",
-          "param": "categoryIds[{index}]",
-          "source": "native"
-        }
-      },
-      "search_source": "codebase"
-    },
-    {
       "id": "tracker:deildu",
       "name": "Deildu",
       "homepage": "https://deildu.net/",
@@ -26504,19 +26429,34 @@
       "codebase_source": "prowlarr_comment",
       "mappings": [
         {
+          "id": 263,
+          "cat": "Movies/HD",
+          "desc": "Movie 720P"
+        },
+        {
+          "id": 260,
+          "cat": "Movies/HD",
+          "desc": "Movie 1080P"
+        },
+        {
           "id": 32,
           "cat": "Movies/HD",
           "desc": "Movie HD"
         },
         {
-          "id": 208,
-          "cat": "Movies/UHD",
-          "desc": "Movie 4 K"
-        },
-        {
           "id": 196,
           "cat": "Movies/UHD",
           "desc": "Movie UHD"
+        },
+        {
+          "id": 26,
+          "cat": "Movies/HD",
+          "desc": "Movie HDR"
+        },
+        {
+          "id": 208,
+          "cat": "Movies/UHD",
+          "desc": "Movie 4 K"
         },
         {
           "id": 217,
@@ -26549,19 +26489,14 @@
           "desc": "Movie SD"
         },
         {
-          "id": 26,
-          "cat": "Movies/HD",
-          "desc": "Movie HDR"
+          "id": 57,
+          "cat": "TV/HD",
+          "desc": "Serien HD"
         },
         {
           "id": 257,
           "cat": "TV/HD",
           "desc": "Serien HDR"
-        },
-        {
-          "id": 57,
-          "cat": "TV/HD",
-          "desc": "Serien HD"
         },
         {
           "id": 215,
@@ -26589,14 +26524,19 @@
           "desc": "Serien SD"
         },
         {
+          "id": 183,
+          "cat": "TV/Anime",
+          "desc": "Anime HD"
+        },
+        {
           "id": 212,
           "cat": "TV/Anime",
           "desc": "Anime Serie HD"
         },
         {
-          "id": 183,
+          "id": 189,
           "cat": "TV/Anime",
-          "desc": "Anime HD"
+          "desc": "Anime Serie"
         },
         {
           "id": 214,
@@ -26609,11 +26549,6 @@
           "desc": "Anime Pack HD"
         },
         {
-          "id": 189,
-          "cat": "TV/Anime",
-          "desc": "Anime Serie"
-        },
-        {
           "id": 184,
           "cat": "TV/Anime",
           "desc": "Anime SD"
@@ -26624,9 +26559,9 @@
           "desc": "Anime 4K"
         },
         {
-          "id": 258,
-          "cat": "Movies/UHD",
-          "desc": "Kids UHD"
+          "id": 222,
+          "cat": "Movies/HD",
+          "desc": "Kids HD"
         },
         {
           "id": 259,
@@ -26634,9 +26569,9 @@
           "desc": "Kids HDR"
         },
         {
-          "id": 222,
-          "cat": "Movies/HD",
-          "desc": "Kids HD"
+          "id": 258,
+          "cat": "Movies/UHD",
+          "desc": "Kids UHD"
         },
         {
           "id": 226,
@@ -26644,14 +26579,14 @@
           "desc": "TV Film"
         },
         {
-          "id": 256,
-          "cat": "TV/Documentary",
-          "desc": "TV Doku"
-        },
-        {
           "id": 223,
           "cat": "TV",
           "desc": "TV Serie"
+        },
+        {
+          "id": 256,
+          "cat": "TV/Documentary",
+          "desc": "TV Doku"
         },
         {
           "id": 228,
@@ -26662,6 +26597,16 @@
           "id": 157,
           "cat": "Movies/HD",
           "desc": "Klassiker HD"
+        },
+        {
+          "id": 264,
+          "cat": "Movies/HD",
+          "desc": "Klassiker 1080P"
+        },
+        {
+          "id": 265,
+          "cat": "Movies/HD",
+          "desc": "Klassiker 720P"
         },
         {
           "id": 253,
@@ -26714,14 +26659,14 @@
           "desc": "Releaser DVD"
         },
         {
-          "id": 244,
-          "cat": "Movies/BluRay",
-          "desc": "Releaser BD"
-        },
-        {
           "id": 245,
           "cat": "Movies/UHD",
           "desc": "Releaser UHD"
+        },
+        {
+          "id": 244,
+          "cat": "Movies/BluRay",
+          "desc": "Releaser BD"
         },
         {
           "id": 221,
@@ -26734,14 +26679,14 @@
           "desc": "Doku Serie"
         },
         {
-          "id": 120,
-          "cat": "Console/PS3",
-          "desc": "Game PlayStation"
-        },
-        {
           "id": 218,
           "cat": "Console/Other",
           "desc": "Game Nintendo Switch"
+        },
+        {
+          "id": 120,
+          "cat": "Console/PS3",
+          "desc": "Game PlayStation"
         },
         {
           "id": 17,
@@ -26784,6 +26729,26 @@
           "desc": "App Mac"
         },
         {
+          "id": 73,
+          "cat": "XXX/x264",
+          "desc": "XXX HD"
+        },
+        {
+          "id": 76,
+          "cat": "XXX/SD",
+          "desc": "XXX SD"
+        },
+        {
+          "id": 75,
+          "cat": "XXX/Pack",
+          "desc": "XXX Pack"
+        },
+        {
+          "id": 113,
+          "cat": "XXX/DVD",
+          "desc": "XXX DVD"
+        },
+        {
           "id": 51,
           "cat": "TV/Sport",
           "desc": "Sonstiges Sport"
@@ -26812,26 +26777,6 @@
           "id": 71,
           "cat": "Books/Other",
           "desc": "Sonstiges Other"
-        },
-        {
-          "id": 75,
-          "cat": "XXX/Pack",
-          "desc": "XXX Pack"
-        },
-        {
-          "id": 73,
-          "cat": "XXX/x264",
-          "desc": "XXX HD"
-        },
-        {
-          "id": 113,
-          "cat": "XXX/DVD",
-          "desc": "XXX DVD"
-        },
-        {
-          "id": 76,
-          "cat": "XXX/SD",
-          "desc": "XXX SD"
         }
       ],
       "search": {
@@ -38516,24 +38461,8 @@
           "desc": "Magazin/Hun"
         }
       ],
-      "search": {
-        "path": "browse.php",
-        "query_param": "search",
-        "params": {
-          "searchwhere": "",
-          "subcat": "",
-          "musicstyle": "",
-          "format": "",
-          "incldead": "1"
-        },
-        "category": {
-          "mode": "keyed",
-          "param": "cat{id}",
-          "value": "1",
-          "source": "native"
-        }
-      },
-      "search_source": "prowlarr"
+      "search": null,
+      "search_source": null
     },
     {
       "id": "tracker:limetorrents",
@@ -41786,6 +41715,7 @@
       "hosts": [
         "0ayvvwct.8800592.xyz",
         "18lryceh.8800591.xyz",
+        "1i89e71s.8800593.xyz",
         "1x3f6jqi.8800594.xyz",
         "5tyib0j0.8800591.xyz",
         "5vv5ha0z.8800591.xyz",
@@ -41795,31 +41725,30 @@
         "8ggojnwu.8800592.xyz",
         "9564k96l.8800594.xyz",
         "9gwf1eio.8800591.xyz",
+        "9jvv64kk.8800591.xyz",
         "b6aidhan.8800591.xyz",
         "blra74eg.8800593.xyz",
         "clmclm.com",
         "dbjh7j5s.8800593.xyz",
         "e8zdvd91.8800593.xyz",
-        "h1nce2b5.8800591.xyz",
         "i5s2o6zc.8800594.xyz",
         "ibt72otb.8800593.xyz",
         "iwnczqz9.8800592.xyz",
         "k1dmgrpo.8800593.xyz",
         "kkx5zcmu.8800592.xyz",
-        "lv5rtav0.8800593.xyz",
         "magnetcatcat.com",
         "mnoc5g40.8800592.xyz",
         "n2cklec9.8800591.xyz",
         "o4vpt0sw.8800594.xyz",
-        "oxcz5mr1.8800592.xyz",
         "rag60oy1.8800594.xyz",
         "rxp35fpe.8800592.xyz",
         "s215j3wt.8800592.xyz",
         "sby3uegc.8800593.xyz",
         "u7ngg047.8800591.xyz",
         "vvxtg2gy.8800593.xyz",
+        "wjn8xe3u.8800592.xyz",
         "xjlv7dn5.8800594.xyz",
-        "ypbxaab6.8800594.xyz",
+        "yaeicoft.8800594.xyz",
         "zcl69txv.8800591.xyz",
         "zr2pgx8x.8800594.xyz"
       ],
