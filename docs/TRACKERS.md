@@ -5,7 +5,7 @@
 > A generated search link is **not** proof that the search works on the website.
 > Search and category test results are recorded manually.
 
-**531 trackers** · **331 searchable**
+**529 trackers** · **331 searchable**
 
 Category links use fixed example terms so they can be tested manually.
 `*` means category selection requires JavaScript and the URL alone is insufficient.
@@ -530,13 +530,13 @@ Category links use fixed example terms so they can be tested manually.
 | [XWT-Classics](https://xwt-classics.net/) | Custom | ✅ | ❔ | [TV](https://xwt-classics.net/browse.php?incldead=1&sort=4&type=desc&search=The+Sopranos&c1=1&c9=1&c7=1&c6=1&c8=1&c11=1&c4=1&c12=1&c5=1&c10=1&c13=1&c2=1) | 0/1 |
 | [XWtorrents](https://xtremewrestlingtorrents.net/) | Custom | ✅ | ❔ | [Movies](https://xtremewrestlingtorrents.net/browse.php?incldead=1&sort=4&type=desc&search=Terminator&c14=1), [TV](https://xtremewrestlingtorrents.net/browse.php?incldead=1&sort=4&type=desc&search=The+Sopranos&c82=1&c83=1&c74=1&c75=1&c78=1&c79=1&c76=1&c77=1&c90=1&c47=1&c20=1&c2=1&c26=1&c21=1&c69=1&c70=1&c23=1&c24=1&c59=1&c86=1&c87=1&c30=1&c68=1&c29=1&c18=1&c52=1&c45=1&c4=1&c7=1&c49=1&c6=1&c55=1&c66=1&c67=1&c57=1&c58=1&c22=1&c12=1&c71=1&c15=1&c72=1&c73=1&c16=1&c63=1&c64=1&c65=1&c46=1&c50=1&c9=1&c56=1&c10=1&c51=1&c11=1&c53=1&c43=1&c54=1&c89=1&c19=1&c31=1), [Books](https://xtremewrestlingtorrents.net/browse.php?incldead=1&sort=4&type=desc&search=Dune&c88=1) | 0/3 |
 
-## Public trackers (79)
+## Public trackers (78)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
 | [0Magnet](https://16mag.net/) | Custom | — | — | — | — |
 | [1337x](https://1337x.to/) | Custom | ✅ | ❔ | — | — |
-| [52BT](https://1czr17js.529075.xyz/) | Custom | — | — | — | — |
+| [52BT](https://q2sv0ekc.529075.xyz/) | Custom | — | — | — | — |
 | [97D](https://97d.org/) | Custom | — | — | — | — |
 | [ACG.RIP](https://acg.rip/) | Custom | — | — | — | — |
 | [Anibt](https://anibt.net/) | Custom | — | — | — | — |
@@ -546,7 +546,7 @@ Category links use fixed example terms so they can be tested manually.
 | [BigFANGroup](https://bigfangroup.org/) | Custom | ✅ | ❔ | — | — |
 | [BlueRoms](https://www.blueroms.ws/) | Custom | ✅ | ❔ | — | — |
 | [BT.etree](https://bt.etree.org/) | Custom | — | — | — | — |
-| [BTdirectory](https://btmulu.live/) | Custom | — | — | — | — |
+| [BTdirectory](https://btmulu.net/) | Custom | — | — | — | — |
 | [Byrutor](https://byrutgame.org/) | Custom | — | — | — | — |
 | [Catorrent](https://catorrent.net/) | DataLife | — | — | — | — |
 | [CrackingPatching](https://crackingpatching.com/) | WordPress | — | — | — | — |
@@ -600,7 +600,6 @@ Category links use fixed example terms so they can be tested manually.
 | [TorrentByte](https://torrentbyte.cc/) | Custom | — | — | — | — |
 | [TorrentDownload](https://www.torrentdownload.info/) | Custom | — | — | — | — |
 | [TorrentKitty](https://www.torrentkitty.cam/) | Custom | — | — | — | — |
-| [TorrentProject2](https://torrentproject.cc/) | Custom | — | — | — | — |
 | [Torrentsome](https://torrentsome277.com/) | Custom | — | — | — | — |
 | [Torrenttip](https://torrenttip257.top/) | Custom | — | — | — | — |
 | [U3C3](https://u3c3.com/) | Custom | — | — | — | — |
@@ -614,7 +613,7 @@ Category links use fixed example terms so they can be tested manually.
 | [YTS](https://yts.pw/) | Custom | — | — | — | — |
 | [Zamunda LIFE](https://zamunda.life/) | Custom | — | — | — | — |
 
-## Unsupported (87)
+## Unsupported (86)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
@@ -693,7 +692,6 @@ Category links use fixed example terms so they can be tested manually.
 | [TorrentDD](https://www.torrentdd.com/) | Custom | — | — | — | — |
 | [Torrenting](https://torrenting.com/) | Custom | — | — | — | — |
 | [ToTheGlory](https://totheglory.im/) | Custom | — | — | — | — |
-| [TR4KER](https://tr4ker.net/) | Custom | — | — | — | — |
 | [TrackerZero](https://trackerzero.it/) | Custom | — | — | — | — |
 | [TranceTraffic](https://www.trancetraffic.com/) | Custom | — | — | — | — |
 | [TribalMixes](https://www.tribalmixes.com/) | Custom | — | — | — | — |
