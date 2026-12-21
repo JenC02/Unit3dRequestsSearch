@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T11:21:19+00:00",
+  "generated_at": "2026-12-21T13:45:50+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -2724,52 +2724,6 @@
       ],
       "search": null,
       "search_source": null
-    },
-    {
-      "id": "tracker:alingpt",
-      "name": "alingPT",
-      "homepage": "https://pt.aling.de/",
-      "hosts": [
-        "pt.aling.de"
-      ],
-      "privacy": "private",
-      "language": "zh-CN",
-      "uses_api": true,
-      "codebase": "NexusPHP",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 405,
-          "cat": "TV/Anime",
-          "desc": "Animations/动画"
-        },
-        {
-          "id": 402,
-          "cat": "TV",
-          "desc": "TV Series/电视剧"
-        },
-        {
-          "id": 401,
-          "cat": "Movies",
-          "desc": "Movies/电影"
-        },
-        {
-          "id": 404,
-          "cat": "TV/Documentary",
-          "desc": "Documentary/纪录片"
-        }
-      ],
-      "search": {
-        "path": "torrents.php",
-        "query_param": "search",
-        "category": {
-          "mode": "keyed",
-          "param": "cat{id}",
-          "value": "1",
-          "source": "native"
-        }
-      },
-      "search_source": "codebase"
     },
     {
       "id": "tracker:amigosshare",
@@ -26435,11 +26389,6 @@
       "codebase_source": "prowlarr_comment",
       "mappings": [
         {
-          "id": 263,
-          "cat": "Movies/HD",
-          "desc": "Movie 720P"
-        },
-        {
           "id": 260,
           "cat": "Movies/HD",
           "desc": "Movie 1080P"
@@ -26448,6 +26397,11 @@
           "id": 32,
           "cat": "Movies/HD",
           "desc": "Movie HD"
+        },
+        {
+          "id": 268,
+          "cat": "Movies/WEB-DL",
+          "desc": "Movie WEB"
         },
         {
           "id": 196,
@@ -26505,6 +26459,11 @@
           "desc": "Serien HDR"
         },
         {
+          "id": 271,
+          "cat": "TV/WEB-DL",
+          "desc": "Serien WEB"
+        },
+        {
           "id": 215,
           "cat": "TV/UHD",
           "desc": "Serien UHD"
@@ -26530,14 +26489,19 @@
           "desc": "Serien SD"
         },
         {
-          "id": 183,
-          "cat": "TV/Anime",
-          "desc": "Anime HD"
-        },
-        {
           "id": 212,
           "cat": "TV/Anime",
-          "desc": "Anime Serie HD"
+          "desc": "Anime Serie"
+        },
+        {
+          "id": 183,
+          "cat": "TV/Anime",
+          "desc": "Anime Serie 1080p"
+        },
+        {
+          "id": 267,
+          "cat": "Movies",
+          "desc": "Anime Film"
         },
         {
           "id": 189,
@@ -26565,14 +26529,24 @@
           "desc": "Anime 4K"
         },
         {
+          "id": 270,
+          "cat": "Movies/BluRay",
+          "desc": "Kids BluRay"
+        },
+        {
           "id": 222,
           "cat": "Movies/HD",
-          "desc": "Kids HD"
+          "desc": "Kids 1080p"
+        },
+        {
+          "id": 269,
+          "cat": "Movies/WEB-DL",
+          "desc": "Kids WEB"
         },
         {
           "id": 259,
           "cat": "Movies/HD",
-          "desc": "Kids HDR"
+          "desc": "Kids 720p"
         },
         {
           "id": 258,
@@ -26675,6 +26649,26 @@
           "desc": "Releaser BD"
         },
         {
+          "id": 73,
+          "cat": "XXX/x264",
+          "desc": "XXX HD"
+        },
+        {
+          "id": 76,
+          "cat": "XXX/SD",
+          "desc": "XXX SD"
+        },
+        {
+          "id": 75,
+          "cat": "XXX/Pack",
+          "desc": "XXX Pack"
+        },
+        {
+          "id": 113,
+          "cat": "XXX/DVD",
+          "desc": "XXX DVD"
+        },
+        {
           "id": 221,
           "cat": "TV/Documentary",
           "desc": "Doku HD"
@@ -26685,14 +26679,14 @@
           "desc": "Doku Serie"
         },
         {
-          "id": 218,
-          "cat": "Console/Other",
-          "desc": "Game Nintendo Switch"
-        },
-        {
           "id": 120,
           "cat": "Console/PS3",
           "desc": "Game PlayStation"
+        },
+        {
+          "id": 218,
+          "cat": "Console/Other",
+          "desc": "Game Nintendo Switch"
         },
         {
           "id": 17,
@@ -26733,26 +26727,6 @@
           "id": 10,
           "cat": "PC/Mac",
           "desc": "App Mac"
-        },
-        {
-          "id": 73,
-          "cat": "XXX/x264",
-          "desc": "XXX HD"
-        },
-        {
-          "id": 76,
-          "cat": "XXX/SD",
-          "desc": "XXX SD"
-        },
-        {
-          "id": 75,
-          "cat": "XXX/Pack",
-          "desc": "XXX Pack"
-        },
-        {
-          "id": 113,
-          "cat": "XXX/DVD",
-          "desc": "XXX DVD"
         },
         {
           "id": 51,
@@ -32227,6 +32201,11 @@
           "desc": "Sorozat/Eng/UHD"
         },
         {
+          "id": 48,
+          "cat": "TV/Sport",
+          "desc": "Sport/TV"
+        },
+        {
           "id": 41,
           "cat": "Movies/SD",
           "desc": "Film/Hun/SD"
@@ -33149,6 +33128,7 @@
         "kickass.torrentsbay.org",
         "kickass.ws",
         "kickasshydra.dev",
+        "kickasskat.org",
         "kickasst.net",
         "kickasstorrent.cr",
         "kickasstorrents.abcproxy.org",
@@ -33162,6 +33142,7 @@
         "kickasstorrents.unblockninja.com",
         "kkat.net",
         "kkickass.com",
+        "thekat.app",
         "thekat.cc",
         "thekat.nz",
         "thekat.se"
