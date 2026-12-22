@@ -5,7 +5,7 @@
 > A generated search link is **not** proof that the search works on the website.
 > Search and category test results are recorded manually.
 
-**528 trackers** · **330 searchable**
+**528 trackers** · **331 searchable**
 
 Category links use fixed example terms so they can be tested manually.
 `*` means category selection requires JavaScript and the URL alone is insufficient.
@@ -332,7 +332,7 @@ Category links use fixed example terms so they can be tested manually.
 | [R3V WTF!](https://r3vuk.wtf/) | U-232 | ✅ | ❔ | [Movies](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Terminator&c36=1&c20=1&c17=1&c26=1&c44=1&c10=1&c46=1), [TV](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=The+Sopranos&c23=1&c16=1&c49=1&c15=1), [Audio](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Pink+Floyd&c34=1&c38=1&c37=1&c14=1&c40=1&c22=1&c53=1&c42=1), [Books](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Dune&c24=1), [PC](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Half+Life&c1=1&c51=1), [XXX](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Test&c50=1), [Other](https://r3vuk.wtf/browse.php?searchin=title&incldead=1&only_free=0&sort=4&type=2&search=Linux&c39=1) | 0/7 |
 | [UsefulTrash](https://usefultrash.net/) | U-232 | ✅ | ❔ | — | — |
 
-## UNIT3D (88)
+## UNIT3D (89)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
@@ -345,6 +345,7 @@ Category links use fixed example terms so they can be tested manually.
 | [AsianCinema](https://eiga.moi/) | UNIT3D | ✅ | ❔ | [Movies](https://eiga.moi/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://eiga.moi/torrents?view=card&name=The+Sopranos&categoryIds[0]=2), [Audio](https://eiga.moi/torrents?view=card&name=Pink+Floyd&categoryIds[0]=3) | 0/3 |
 | [BitPorn](https://bitporn.eu/) | UNIT3D | ✅ | ❔ | [XXX](https://bitporn.eu/torrents?view=card&name=Test&categoryIds[0]=54&categoryIds[1]=4&categoryIds[2]=5&categoryIds[3]=6&categoryIds[4]=7&categoryIds[5]=8&categoryIds[6]=9&categoryIds[7]=10&categoryIds[8]=11&categoryIds[9]=12&categoryIds[10]=13&categoryIds[11]=14&categoryIds[12]=15&categoryIds[13]=16&categoryIds[14]=18&categoryIds[15]=19&categoryIds[16]=20&categoryIds[17]=21&categoryIds[18]=22&categoryIds[19]=23&categoryIds[20]=24&categoryIds[21]=25&categoryIds[22]=26&categoryIds[23]=27&categoryIds[24]=28&categoryIds[25]=29&categoryIds[26]=30&categoryIds[27]=31&categoryIds[28]=32&categoryIds[29]=33&categoryIds[30]=34&categoryIds[31]=35&categoryIds[32]=36&categoryIds[33]=37&categoryIds[34]=53&categoryIds[35]=38&categoryIds[36]=17&categoryIds[37]=39&categoryIds[38]=40&categoryIds[39]=41&categoryIds[40]=55&categoryIds[41]=42&categoryIds[42]=43&categoryIds[43]=44&categoryIds[44]=48&categoryIds[45]=45&categoryIds[46]=46&categoryIds[47]=47&categoryIds[48]=49&categoryIds[49]=50&categoryIds[50]=51&categoryIds[51]=52) | 0/1 |
 | [Blutopia](https://blutopia.cc/) | UNIT3D | ✅ | ❔ | [Movies](https://blutopia.cc/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=3&categoryIds[2]=5), [TV](https://blutopia.cc/torrents?view=card&name=The+Sopranos&categoryIds[0]=2), [Audio](https://blutopia.cc/torrents?view=card&name=Pink+Floyd&categoryIds[0]=9), [Other](https://blutopia.cc/torrents?view=card&name=Linux&categoryIds[0]=8) | 0/4 |
+| [BookVault](https://bookvault.cc/) | UNIT3D | ✅ | ❔ | [Audio](https://bookvault.cc/torrents?view=card&name=Pink+Floyd&categoryIds[0]=2), [Books](https://bookvault.cc/torrents?view=card&name=Dune&categoryIds[0]=1&categoryIds[1]=3) | 0/2 |
 | [CapybaraBR](https://capybarabr.com/) | UNIT3D | ✅ | ❔ | [Movies](https://capybarabr.com/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=6), [TV](https://capybarabr.com/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=4&categoryIds[2]=8), [Books](https://capybarabr.com/torrents?view=card&name=Dune&categoryIds[0]=10&categoryIds[1]=11&categoryIds[2]=13), [PC](https://capybarabr.com/torrents?view=card&name=Half+Life&categoryIds[0]=9), [Console](https://capybarabr.com/torrents?view=card&name=Super+Mario&categoryIds[0]=5), [Other](https://capybarabr.com/torrents?view=card&name=Linux&categoryIds[0]=12) | 0/6 |
 | [Cinematik](https://cinematik.net/) | UNIT3D | ✅ | ❔ | [Movies](https://cinematik.net/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=3&categoryIds[2]=5&categoryIds[3]=6), [TV](https://cinematik.net/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=4), [PC](https://cinematik.net/torrents?view=card&name=Half+Life&categoryIds[0]=8) | 0/3 |
 | [ClearJAV](https://clearjav.com/) | UNIT3D | ✅ | ❔ | [XXX](https://clearjav.com/torrents?view=card&name=Test&categoryIds[0]=1) | 0/1 |
@@ -612,7 +613,7 @@ Category links use fixed example terms so they can be tested manually.
 | [YTS](https://yts.pw/) | Custom | — | — | — | — |
 | [Zamunda LIFE](https://zamunda.life/) | Custom | — | — | — | — |
 
-## Unsupported (86)
+## Unsupported (85)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
@@ -621,7 +622,6 @@ Category links use fixed example terms so they can be tested manually.
 | [Amigos Share Club](https://amigos-share.club/) | Custom | — | — | — | — |
 | [AnimeLayer](https://animelayer.ru/) | Custom | — | — | — | — |
 | [Anthelion](https://anthelion.me/) | Custom | — | — | — | — |
-| [AstraTorrent](https://astratorrent.la/) | Custom | — | — | — | — |
 | [AudioNews](https://audionews.org/) | Custom | — | — | — | — |
 | [Best-Core](https://best-core.info/) | Custom | — | — | — | — |
 | [Best-Torrents](https://best-torrents.com/) | Custom | — | — | — | — |

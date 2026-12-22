@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T13:45:50+00:00",
+  "generated_at": "2026-12-22T13:09:28+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -5303,88 +5303,6 @@
       "search_source": "prowlarr"
     },
     {
-      "id": "tracker:astratorrent",
-      "name": "AstraTorrent",
-      "homepage": "https://astratorrent.la/",
-      "hosts": [
-        "astratorrent.la"
-      ],
-      "privacy": "private",
-      "language": "fr-FR",
-      "uses_api": true,
-      "codebase": "Custom",
-      "codebase_source": "unknown",
-      "mappings": [
-        {
-          "id": 2000,
-          "cat": "Movies",
-          "desc": "Movies"
-        },
-        {
-          "id": 2040,
-          "cat": "Movies/HD",
-          "desc": "Movies/HD"
-        },
-        {
-          "id": 2045,
-          "cat": "Movies/UHD",
-          "desc": "Movies/UHD"
-        },
-        {
-          "id": 5000,
-          "cat": "TV",
-          "desc": "TV"
-        },
-        {
-          "id": 5040,
-          "cat": "TV/HD",
-          "desc": "TV/HD"
-        },
-        {
-          "id": 5045,
-          "cat": "TV/UHD",
-          "desc": "TV/UHD"
-        },
-        {
-          "id": 5070,
-          "cat": "TV/Anime",
-          "desc": "TV/Anime"
-        },
-        {
-          "id": 1000,
-          "cat": "PC/Games",
-          "desc": "PC/Games"
-        },
-        {
-          "id": 3000,
-          "cat": "Audio",
-          "desc": "Audio"
-        },
-        {
-          "id": 3040,
-          "cat": "Audio/Lossless",
-          "desc": "Audio/Lossless"
-        },
-        {
-          "id": 7000,
-          "cat": "Books",
-          "desc": "Books"
-        },
-        {
-          "id": 7020,
-          "cat": "Books/EBook",
-          "desc": "Books/Ebook"
-        },
-        {
-          "id": 4000,
-          "cat": "PC",
-          "desc": "PC"
-        }
-      ],
-      "search": null,
-      "search_source": null
-    },
-    {
       "id": "tracker:audiences",
       "name": "Audiences",
       "homepage": "https://audiences.me/",
@@ -10627,6 +10545,56 @@
         }
       },
       "search_source": "prowlarr"
+    },
+    {
+      "id": "tracker:bookvault-api",
+      "name": "BookVault",
+      "homepage": "https://bookvault.cc/",
+      "hosts": [
+        "bookvault.cc"
+      ],
+      "privacy": "private",
+      "language": "en-US",
+      "uses_api": true,
+      "codebase": "UNIT3D",
+      "codebase_source": "prowlarr_comment",
+      "mappings": [
+        {
+          "id": 1,
+          "cat": "Books/EBook",
+          "desc": "E-books"
+        },
+        {
+          "id": 2,
+          "cat": "Audio/Audiobook",
+          "desc": "Audiobooks"
+        },
+        {
+          "id": 3,
+          "cat": "Books/Comics",
+          "desc": "Comics & Graphic Novels"
+        }
+      ],
+      "search": {
+        "path": "torrents",
+        "query_param": "name",
+        "params": {
+          "view": "card",
+          "startYear": "{year}",
+          "endYear": "{year}",
+          "seasonNumber": "{season}",
+          "episodeNumber": "{episode}",
+          "tmdbId": "{tmdbId}",
+          "imdbId": "{imdbNumeric}",
+          "tvdbId": "{tvdbId}"
+        },
+        "category": {
+          "mode": "indexed",
+          "param": "categoryIds[{index}]",
+          "source": "native"
+        }
+      },
+      "search_source": "codebase"
     },
     {
       "id": "tracker:bootytape",
@@ -26389,29 +26357,14 @@
       "codebase_source": "prowlarr_comment",
       "mappings": [
         {
-          "id": 260,
-          "cat": "Movies/HD",
-          "desc": "Movie 1080P"
-        },
-        {
           "id": 32,
           "cat": "Movies/HD",
           "desc": "Movie HD"
         },
         {
-          "id": 268,
-          "cat": "Movies/WEB-DL",
-          "desc": "Movie WEB"
-        },
-        {
           "id": 196,
           "cat": "Movies/UHD",
           "desc": "Movie UHD"
-        },
-        {
-          "id": 26,
-          "cat": "Movies/HD",
-          "desc": "Movie HDR"
         },
         {
           "id": 208,
@@ -26459,11 +26412,6 @@
           "desc": "Serien HDR"
         },
         {
-          "id": 271,
-          "cat": "TV/WEB-DL",
-          "desc": "Serien WEB"
-        },
-        {
           "id": 215,
           "cat": "TV/UHD",
           "desc": "Serien UHD"
@@ -26489,19 +26437,14 @@
           "desc": "Serien SD"
         },
         {
-          "id": 212,
-          "cat": "TV/Anime",
-          "desc": "Anime Serie"
-        },
-        {
-          "id": 183,
-          "cat": "TV/Anime",
-          "desc": "Anime Serie 1080p"
-        },
-        {
           "id": 267,
           "cat": "Movies",
           "desc": "Anime Film"
+        },
+        {
+          "id": 212,
+          "cat": "TV/Anime",
+          "desc": "Anime Serie"
         },
         {
           "id": 189,
@@ -26529,24 +26472,14 @@
           "desc": "Anime 4K"
         },
         {
+          "id": 272,
+          "cat": "Movies/HD",
+          "desc": "Kids HD"
+        },
+        {
           "id": 270,
           "cat": "Movies/BluRay",
           "desc": "Kids BluRay"
-        },
-        {
-          "id": 222,
-          "cat": "Movies/HD",
-          "desc": "Kids 1080p"
-        },
-        {
-          "id": 269,
-          "cat": "Movies/WEB-DL",
-          "desc": "Kids WEB"
-        },
-        {
-          "id": 259,
-          "cat": "Movies/HD",
-          "desc": "Kids 720p"
         },
         {
           "id": 258,
@@ -26577,16 +26510,6 @@
           "id": 157,
           "cat": "Movies/HD",
           "desc": "Klassiker HD"
-        },
-        {
-          "id": 264,
-          "cat": "Movies/HD",
-          "desc": "Klassiker 1080P"
-        },
-        {
-          "id": 265,
-          "cat": "Movies/HD",
-          "desc": "Klassiker 720P"
         },
         {
           "id": 253,
@@ -26634,14 +26557,14 @@
           "desc": "Music Mixe"
         },
         {
-          "id": 239,
-          "cat": "Movies/DVD",
-          "desc": "Releaser DVD"
-        },
-        {
           "id": 245,
           "cat": "Movies/UHD",
           "desc": "Releaser UHD"
+        },
+        {
+          "id": 239,
+          "cat": "Movies/DVD",
+          "desc": "Releaser DVD"
         },
         {
           "id": 244,
@@ -26669,24 +26592,24 @@
           "desc": "XXX DVD"
         },
         {
-          "id": 221,
-          "cat": "TV/Documentary",
-          "desc": "Doku HD"
-        },
-        {
           "id": 235,
           "cat": "TV/Documentary",
           "desc": "Doku Serie"
         },
         {
-          "id": 120,
-          "cat": "Console/PS3",
-          "desc": "Game PlayStation"
+          "id": 221,
+          "cat": "TV/Documentary",
+          "desc": "Doku HD"
         },
         {
           "id": 218,
           "cat": "Console/Other",
           "desc": "Game Nintendo Switch"
+        },
+        {
+          "id": 120,
+          "cat": "Console/PS3",
+          "desc": "Game PlayStation"
         },
         {
           "id": 17,
@@ -40380,6 +40303,11 @@
           "desc": "Ultimate Edition"
         },
         {
+          "id": 65,
+          "cat": "PC/ISO",
+          "desc": "UmbrelOS"
+        },
+        {
           "id": 2222,
           "cat": "PC/ISO",
           "desc": "Univention Corporate Server"
@@ -40393,6 +40321,11 @@
           "id": 2173,
           "cat": "PC/ISO",
           "desc": "Uruk GNU/Linux"
+        },
+        {
+          "id": 64,
+          "cat": "PC/ISO",
+          "desc": "VaeVictis OS"
         },
         {
           "id": 2,
@@ -40463,6 +40396,11 @@
           "id": 2155,
           "cat": "PC/ISO",
           "desc": "Wifislax"
+        },
+        {
+          "id": 63,
+          "cat": "PC/ISO",
+          "desc": "XCP-ng"
         },
         {
           "id": 2251,
@@ -41701,9 +41639,8 @@
       "homepage": "https://magnetcatcat.com/",
       "hosts": [
         "0ayvvwct.8800592.xyz",
-        "18lryceh.8800591.xyz",
         "1i89e71s.8800593.xyz",
-        "1x3f6jqi.8800594.xyz",
+        "5kdm8820.8800592.xyz",
         "5tyib0j0.8800591.xyz",
         "5vv5ha0z.8800591.xyz",
         "6p3fzz7t.8800592.xyz",
@@ -41711,32 +41648,33 @@
         "8byg6vf0.8800593.xyz",
         "8ggojnwu.8800592.xyz",
         "9564k96l.8800594.xyz",
+        "9bwavvl6.8800591.xyz",
         "9gwf1eio.8800591.xyz",
         "9jvv64kk.8800591.xyz",
         "b6aidhan.8800591.xyz",
+        "bb6rr3uh.8800594.xyz",
         "blra74eg.8800593.xyz",
         "clmclm.com",
         "dbjh7j5s.8800593.xyz",
         "e8zdvd91.8800593.xyz",
         "i5s2o6zc.8800594.xyz",
-        "ibt72otb.8800593.xyz",
         "iwnczqz9.8800592.xyz",
         "k1dmgrpo.8800593.xyz",
-        "kkx5zcmu.8800592.xyz",
+        "kiko51u8.8800591.xyz",
         "magnetcatcat.com",
-        "mnoc5g40.8800592.xyz",
+        "mwesytgm.8800593.xyz",
         "n2cklec9.8800591.xyz",
         "o4vpt0sw.8800594.xyz",
-        "rag60oy1.8800594.xyz",
         "rxp35fpe.8800592.xyz",
         "s215j3wt.8800592.xyz",
         "sby3uegc.8800593.xyz",
+        "sdy0uwpl.8800592.xyz",
         "u7ngg047.8800591.xyz",
-        "vvxtg2gy.8800593.xyz",
+        "uwq75nok.8800593.xyz",
+        "vixw7swu.8800594.xyz",
         "wjn8xe3u.8800592.xyz",
         "xjlv7dn5.8800594.xyz",
         "yaeicoft.8800594.xyz",
-        "zcl69txv.8800591.xyz",
         "zr2pgx8x.8800594.xyz"
       ],
       "privacy": "public",
