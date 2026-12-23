@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:09:28+00:00",
+  "generated_at": "2026-12-23T12:51:28+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -1333,10 +1333,10 @@
     {
       "id": "tracker:52bt",
       "name": "52BT",
-      "homepage": "https://q2sv0ekc.529075.xyz/",
+      "homepage": "https://4gyma85b.529075.xyz/",
       "hosts": [
-        "0i8durjc.529075.xyz",
         "1czr17js.529075.xyz",
+        "4gyma85b.529075.xyz",
         "4hedkwid.529075.xyz",
         "52btbt.icu",
         "5dnq5vkq.529076.xyz",
@@ -1344,6 +1344,7 @@
         "8nxcbp6u.529076.xyz",
         "8vney4ul.529075.xyz",
         "9e2bmuve.529076.xyz",
+        "byar211x.529076.xyz",
         "f108jg09.529076.xyz",
         "ft28p1q8.529076.xyz",
         "g6dvq6ii.529075.xyz",
@@ -1356,7 +1357,6 @@
         "vzaqptv7.529076.xyz",
         "wk98up47.529075.xyz",
         "xrzocy76.529076.xyz",
-        "ytow713o.529076.xyz",
         "ytxwhdnw.529075.xyz"
       ],
       "privacy": "public",
@@ -38643,6 +38643,11 @@
           "desc": "Absolute"
         },
         {
+          "id": 67,
+          "cat": "PC/ISO",
+          "desc": "AçorOS"
+        },
+        {
           "id": 2311,
           "cat": "PC/ISO",
           "desc": "AlmaLinux OS"
@@ -39853,6 +39858,11 @@
           "desc": "Porteus Kiosk"
         },
         {
+          "id": 66,
+          "cat": "PC/ISO",
+          "desc": "PorteuX"
+        },
+        {
           "id": 2209,
           "cat": "PC/ISO",
           "desc": "PrimTux"
@@ -40241,6 +40251,11 @@
           "id": 2140,
           "cat": "PC/ISO",
           "desc": "TurnKey"
+        },
+        {
+          "id": 68,
+          "cat": "PC/ISO",
+          "desc": "TUXEDO OS"
         },
         {
           "id": 2206,
@@ -56236,6 +56251,148 @@
       "search_source": "prowlarr"
     },
     {
+      "id": "tracker:pepetorrent",
+      "name": "pepetorrent",
+      "homepage": "https://portail.pepetorrent.org",
+      "hosts": [
+        "portail.pepetorrent.org"
+      ],
+      "privacy": "private",
+      "language": "fr-FR",
+      "uses_api": true,
+      "codebase": "Custom",
+      "codebase_source": "unknown",
+      "mappings": [
+        {
+          "id": 1000,
+          "cat": "Console",
+          "desc": "Console"
+        },
+        {
+          "id": 1090,
+          "cat": "Console/Other",
+          "desc": "Console/Other"
+        },
+        {
+          "id": 2000,
+          "cat": "Movies",
+          "desc": "Movies"
+        },
+        {
+          "id": 2020,
+          "cat": "Movies/Other",
+          "desc": "Movies/Other"
+        },
+        {
+          "id": 3000,
+          "cat": "Audio",
+          "desc": "Audio"
+        },
+        {
+          "id": 3020,
+          "cat": "Audio/Video",
+          "desc": "Audio/Video"
+        },
+        {
+          "id": 3030,
+          "cat": "Audio/Audiobook",
+          "desc": "Audio/Audiobook"
+        },
+        {
+          "id": 3050,
+          "cat": "Audio/Other",
+          "desc": "Audio/Other"
+        },
+        {
+          "id": 4000,
+          "cat": "PC",
+          "desc": "PC"
+        },
+        {
+          "id": 4030,
+          "cat": "PC/Mac",
+          "desc": "PC/Mac"
+        },
+        {
+          "id": 4040,
+          "cat": "PC/Mobile-Other",
+          "desc": "PC/Mobile-Other"
+        },
+        {
+          "id": 4050,
+          "cat": "PC/Games",
+          "desc": "PC/Games"
+        },
+        {
+          "id": 5000,
+          "cat": "TV",
+          "desc": "TV"
+        },
+        {
+          "id": 5050,
+          "cat": "TV/Other",
+          "desc": "TV/Other"
+        },
+        {
+          "id": 5060,
+          "cat": "TV/Sport",
+          "desc": "TV/Sport"
+        },
+        {
+          "id": 5070,
+          "cat": "TV/Anime",
+          "desc": "TV/Anime"
+        },
+        {
+          "id": 5080,
+          "cat": "TV/Documentary",
+          "desc": "TV/Documentary"
+        },
+        {
+          "id": 6000,
+          "cat": "XXX",
+          "desc": "XXX"
+        },
+        {
+          "id": 6060,
+          "cat": "XXX/ImageSet",
+          "desc": "XXX/ImageSet"
+        },
+        {
+          "id": 7000,
+          "cat": "Books",
+          "desc": "Books"
+        },
+        {
+          "id": 7010,
+          "cat": "Books/Mags",
+          "desc": "Books/Mags"
+        },
+        {
+          "id": 7020,
+          "cat": "Books/EBook",
+          "desc": "Books/EBook"
+        },
+        {
+          "id": 7030,
+          "cat": "Books/Comics",
+          "desc": "Books/Comics"
+        },
+        {
+          "id": 8000,
+          "cat": "Other",
+          "desc": "Other"
+        },
+        {
+          "id": 8010,
+          "cat": "Other/Misc",
+          "desc": "Other/Misc"
+        }
+      ],
+      "search": null,
+      "search_source": null
+    },
+    {
       "id": "tracker:phoenixproject",
       "name": "Phoenix Project",
       "homepage": "https://phoenixproject.app/",
@@ -59348,6 +59505,83 @@
           "id": 449,
           "cat": "XXX",
           "desc": "9kg-H同(男同、女同、人妖)"
+        }
+      ],
+      "search": {
+        "path": "torrents.php",
+        "query_param": "search",
+        "category": {
+          "mode": "keyed",
+          "param": "cat{id}",
+          "value": "1",
+          "source": "native"
+        }
+      },
+      "search_source": "codebase"
+    },
+    {
+      "id": "tracker:ptying",
+      "name": "PTYING (樱花)",
+      "homepage": "https://pt.yinghuapt.top/",
+      "hosts": [
+        "pt.ying.us.kg",
+        "pt.yinghuapt.top"
+      ],
+      "privacy": "private",
+      "language": "zh-CN",
+      "uses_api": false,
+      "codebase": "NexusPHP",
+      "codebase_source": "prowlarr_comment",
+      "mappings": [
+        {
+          "id": 401,
+          "cat": "Movies",
+          "desc": "Movies/电影"
+        },
+        {
+          "id": 402,
+          "cat": "TV",
+          "desc": "TV Series/电视剧"
+        },
+        {
+          "id": 403,
+          "cat": "TV",
+          "desc": "TV Shows/综艺"
+        },
+        {
+          "id": 404,
+          "cat": "TV/Documentary",
+          "desc": "Documentaries/纪录片"
+        },
+        {
+          "id": 410,
+          "cat": "TV",
+          "desc": "Playlet/短剧"
+        },
+        {
+          "id": 405,
+          "cat": "TV/Anime",
+          "desc": "Anime/动漫"
+        },
+        {
+          "id": 406,
+          "cat": "Audio/Video",
+          "desc": "Music Video/MV"
+        },
+        {
+          "id": 407,
+          "cat": "TV/Sport",
+          "desc": "Sports/体育"
+        },
+        {
+          "id": 408,
+          "cat": "Audio",
+          "desc": "HQ Audio/音频"
+        },
+        {
+          "id": 409,
+          "cat": "Other",
+          "desc": "HQ Misc/其他"
         }
       ],
       "search": {
@@ -62477,6 +62711,154 @@
         }
       },
       "search_source": "codebase"
+    },
+    {
+      "id": "tracker:retroflix",
+      "name": "RetroFlix",
+      "homepage": "https://retroflix.net/",
+      "hosts": [
+        "retroflix.club",
+        "retroflix.net"
+      ],
+      "privacy": "private",
+      "language": "en-US",
+      "uses_api": true,
+      "codebase": "Custom",
+      "codebase_source": "unknown",
+      "mappings": [
+        {
+          "id": 2000,
+          "cat": "Movies",
+          "desc": "Movies"
+        },
+        {
+          "id": 2030,
+          "cat": "Movies/SD",
+          "desc": "Movies/SD"
+        },
+        {
+          "id": 2040,
+          "cat": "Movies/HD",
+          "desc": "Movies/HD"
+        },
+        {
+          "id": 2045,
+          "cat": "Movies/UHD",
+          "desc": "Movies/UHD"
+        },
+        {
+          "id": 2050,
+          "cat": "Movies/BluRay",
+          "desc": "Movies/BluRay"
+        },
+        {
+          "id": 2070,
+          "cat": "Movies/DVD",
+          "desc": "Movies/DVD"
+        },
+        {
+          "id": 3000,
+          "cat": "Audio",
+          "desc": "Audio"
+        },
+        {
+          "id": 4000,
+          "cat": "PC",
+          "desc": "PC"
+        },
+        {
+          "id": 4030,
+          "cat": "PC/Mac",
+          "desc": "PC/Mac"
+        },
+        {
+          "id": 4040,
+          "cat": "PC/Mobile-Other",
+          "desc": "PC/Mobile-Other"
+        },
+        {
+          "id": 4050,
+          "cat": "PC/Games",
+          "desc": "PC/Games"
+        },
+        {
+          "id": 5000,
+          "cat": "TV",
+          "desc": "TV"
+        },
+        {
+          "id": 5030,
+          "cat": "TV/SD",
+          "desc": "TV/SD"
+        },
+        {
+          "id": 5040,
+          "cat": "TV/HD",
+          "desc": "TV/HD"
+        },
+        {
+          "id": 5045,
+          "cat": "TV/UHD",
+          "desc": "TV/UHD"
+        },
+        {
+          "id": 5060,
+          "cat": "TV/Sport",
+          "desc": "TV/Sport"
+        },
+        {
+          "id": 5070,
+          "cat": "TV/Anime",
+          "desc": "TV/Anime"
+        },
+        {
+          "id": 5080,
+          "cat": "TV/Documentary",
+          "desc": "TV/Documentary"
+        },
+        {
+          "id": 6000,
+          "cat": "XXX",
+          "desc": "XXX"
+        },
+        {
+          "id": 6045,
+          "cat": "XXX/UHD",
+          "desc": "XXX/UHD"
+        },
+        {
+          "id": 6050,
+          "cat": "XXX/Pack",
+          "desc": "XXX/Pack"
+        },
+        {
+          "id": 6060,
+          "cat": "XXX/ImageSet",
+          "desc": "XXX/ImageSet"
+        },
+        {
+          "id": 6080,
+          "cat": "XXX/SD",
+          "desc": "XXX/SD"
+        },
+        {
+          "id": 7000,
+          "cat": "Books",
+          "desc": "Books"
+        },
+        {
+          "id": 7020,
+          "cat": "Books/EBook",
+          "desc": "Books/EBook"
+        },
+        {
+          "id": 8000,
+          "cat": "Other",
+          "desc": "Other"
+        }
+      ],
+      "search": null,
+      "search_source": null
     },
     {
       "id": "tracker:retromoviesclub-api",
@@ -76579,6 +76961,168 @@
       "search_source": "codebase"
     },
     {
+      "id": "tracker:speedapp",
+      "name": "SpeedApp",
+      "homepage": "https://speedapp.io/",
+      "hosts": [
+        "icetorrent.org",
+        "myxz.eu",
+        "myxz.org",
+        "scenefz.me",
+        "speedapp.io",
+        "u-torrents.ro"
+      ],
+      "privacy": "private",
+      "language": "ro-RO",
+      "uses_api": true,
+      "codebase": "Custom",
+      "codebase_source": "unknown",
+      "mappings": [
+        {
+          "id": 2000,
+          "cat": "Movies",
+          "desc": "Movies"
+        },
+        {
+          "id": 2030,
+          "cat": "Movies/SD",
+          "desc": "Movies/SD"
+        },
+        {
+          "id": 2040,
+          "cat": "Movies/HD",
+          "desc": "Movies/HD"
+        },
+        {
+          "id": 2045,
+          "cat": "Movies/UHD",
+          "desc": "Movies/UHD"
+        },
+        {
+          "id": 2050,
+          "cat": "Movies/BluRay",
+          "desc": "Movies/BluRay"
+        },
+        {
+          "id": 2070,
+          "cat": "Movies/DVD",
+          "desc": "Movies/DVD"
+        },
+        {
+          "id": 3000,
+          "cat": "Audio",
+          "desc": "Audio"
+        },
+        {
+          "id": 3020,
+          "cat": "Audio/Video",
+          "desc": "Audio/Video"
+        },
+        {
+          "id": 3040,
+          "cat": "Audio/Lossless",
+          "desc": "Audio/Lossless"
+        },
+        {
+          "id": 4000,
+          "cat": "PC",
+          "desc": "PC"
+        },
+        {
+          "id": 4030,
+          "cat": "PC/Mac",
+          "desc": "PC/Mac"
+        },
+        {
+          "id": 4040,
+          "cat": "PC/Mobile-Other",
+          "desc": "PC/Mobile-Other"
+        },
+        {
+          "id": 4050,
+          "cat": "PC/Games",
+          "desc": "PC/Games"
+        },
+        {
+          "id": 5000,
+          "cat": "TV",
+          "desc": "TV"
+        },
+        {
+          "id": 5030,
+          "cat": "TV/SD",
+          "desc": "TV/SD"
+        },
+        {
+          "id": 5040,
+          "cat": "TV/HD",
+          "desc": "TV/HD"
+        },
+        {
+          "id": 5045,
+          "cat": "TV/UHD",
+          "desc": "TV/UHD"
+        },
+        {
+          "id": 5060,
+          "cat": "TV/Sport",
+          "desc": "TV/Sport"
+        },
+        {
+          "id": 5070,
+          "cat": "TV/Anime",
+          "desc": "TV/Anime"
+        },
+        {
+          "id": 5080,
+          "cat": "TV/Documentary",
+          "desc": "TV/Documentary"
+        },
+        {
+          "id": 6000,
+          "cat": "XXX",
+          "desc": "XXX"
+        },
+        {
+          "id": 6045,
+          "cat": "XXX/UHD",
+          "desc": "XXX/UHD"
+        },
+        {
+          "id": 6050,
+          "cat": "XXX/Pack",
+          "desc": "XXX/Pack"
+        },
+        {
+          "id": 6060,
+          "cat": "XXX/ImageSet",
+          "desc": "XXX/ImageSet"
+        },
+        {
+          "id": 6080,
+          "cat": "XXX/SD",
+          "desc": "XXX/SD"
+        },
+        {
+          "id": 7000,
+          "cat": "Books",
+          "desc": "Books"
+        },
+        {
+          "id": 7020,
+          "cat": "Books/EBook",
+          "desc": "Books/EBook"
+        },
+        {
+          "id": 8000,
+          "cat": "Other",
+          "desc": "Other"
+        }
+      ],
+      "search": null,
+      "search_source": null
+    },
+    {
       "id": "tracker:speedmasterhd",
       "name": "Speedmaster HD",
       "homepage": "https://speedmaster-hd.net/",
@@ -88998,9 +89542,8 @@
     {
       "id": "tracker:torrentsome",
       "name": "Torrentsome",
-      "homepage": "https://torrentsome277.com/",
+      "homepage": "https://torrentsome278.com/",
       "hosts": [
-        "torrentsome262.com",
         "torrentsome263.com",
         "torrentsome264.com",
         "torrentsome265.com",
@@ -89015,7 +89558,8 @@
         "torrentsome274.com",
         "torrentsome275.com",
         "torrentsome276.com",
-        "torrentsome277.com"
+        "torrentsome277.com",
+        "torrentsome278.com"
       ],
       "privacy": "public",
       "language": "ko-KR",
@@ -89090,9 +89634,8 @@
     {
       "id": "tracker:torrenttip",
       "name": "Torrenttip",
-      "homepage": "https://torrenttip257.top/",
+      "homepage": "https://torrenttip258.top/",
       "hosts": [
-        "torrenttip242.top",
         "torrenttip243.top",
         "torrenttip244.top",
         "torrenttip245.top",
@@ -89107,7 +89650,8 @@
         "torrenttip254.top",
         "torrenttip255.top",
         "torrenttip256.top",
-        "torrenttip257.top"
+        "torrenttip257.top",
+        "torrenttip258.top"
       ],
       "privacy": "public",
       "language": "ko-KR",
