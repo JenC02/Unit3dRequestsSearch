@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T12:51:28+00:00",
+  "generated_at": "2026-12-24T12:55:49+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -38067,6 +38067,11 @@
           "id": 15,
           "cat": "TV",
           "desc": "Séries québécoises"
+        },
+        {
+          "id": 16,
+          "cat": "Movies",
+          "desc": "Films québécois"
         }
       ],
       "search": {
@@ -95658,6 +95663,83 @@
           "id": "PC",
           "cat": "PC",
           "desc": ""
+        }
+      ],
+      "search": null,
+      "search_source": null
+    },
+    {
+      "id": "tracker:vultu",
+      "name": "vultu",
+      "homepage": "https://vultu.org/",
+      "hosts": [
+        "vultu.org"
+      ],
+      "privacy": "private",
+      "language": "pt-BR",
+      "uses_api": true,
+      "codebase": "Custom",
+      "codebase_source": "unknown",
+      "mappings": [
+        {
+          "id": 2000,
+          "cat": "Movies",
+          "desc": "Movies"
+        },
+        {
+          "id": 2030,
+          "cat": "Movies/SD",
+          "desc": "Movies/SD"
+        },
+        {
+          "id": 2040,
+          "cat": "Movies/HD",
+          "desc": "Movies/HD"
+        },
+        {
+          "id": 2045,
+          "cat": "Movies/UHD",
+          "desc": "Movies/UHD"
+        },
+        {
+          "id": 3000,
+          "cat": "Audio",
+          "desc": "Audio"
+        },
+        {
+          "id": 4000,
+          "cat": "PC",
+          "desc": "PC"
+        },
+        {
+          "id": 4050,
+          "cat": "PC/Games",
+          "desc": "PC/Games"
+        },
+        {
+          "id": 5000,
+          "cat": "TV",
+          "desc": "TV"
+        },
+        {
+          "id": 5030,
+          "cat": "TV/SD",
+          "desc": "TV/SD"
+        },
+        {
+          "id": 5040,
+          "cat": "TV/HD",
+          "desc": "TV/HD"
+        },
+        {
+          "id": 5045,
+          "cat": "TV/UHD",
+          "desc": "TV/UHD"
+        },
+        {
+          "id": 5070,
+          "cat": "TV/Anime",
+          "desc": "TV/Anime"
         }
       ],
       "search": null,

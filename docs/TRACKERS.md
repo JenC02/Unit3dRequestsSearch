@@ -5,7 +5,7 @@
 > A generated search link is **not** proof that the search works on the website.
 > Search and category test results are recorded manually.
 
-**532 trackers** · **332 searchable**
+**533 trackers** · **332 searchable**
 
 Category links use fixed example terms so they can be tested manually.
 `*` means category selection requires JavaScript and the URL alone is insufficient.
@@ -375,7 +375,7 @@ Category links use fixed example terms so they can be tested manually.
 | [JPTV4us](https://jptv4.us/) | UNIT3D | ✅ | ❔ | [Movies](https://jptv4.us/torrents?view=card&name=Terminator&categoryIds[0]=6), [TV](https://jptv4.us/torrents?view=card&name=The+Sopranos&categoryIds[0]=1&categoryIds[1]=2&categoryIds[2]=3&categoryIds[3]=4&categoryIds[4]=5&categoryIds[5]=8&categoryIds[6]=9), [Audio](https://jptv4.us/torrents?view=card&name=Pink+Floyd&categoryIds[0]=7&categoryIds[1]=11), [Other](https://jptv4.us/torrents?view=card&name=Linux&categoryIds[0]=10) | 0/4 |
 | [Last Digital Underground](https://theldu.to/) | UNIT3D | ✅ | ❔ | [Movies](https://theldu.to/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=18&categoryIds[2]=8&categoryIds[3]=21&categoryIds[4]=25&categoryIds[5]=24&categoryIds[6]=19&categoryIds[7]=17&categoryIds[8]=12&categoryIds[9]=87&categoryIds[10]=33&categoryIds[11]=42&categoryIds[12]=27), [TV](https://theldu.to/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=9&categoryIds[2]=41&categoryIds[3]=31&categoryIds[4]=38&categoryIds[5]=40&categoryIds[6]=20&categoryIds[7]=35), [Audio](https://theldu.to/torrents?view=card&name=Pink+Floyd&categoryIds[0]=3&categoryIds[1]=16&categoryIds[2]=34&categoryIds[3]=44), [Books](https://theldu.to/torrents?view=card&name=Dune&categoryIds[0]=7&categoryIds[1]=84&categoryIds[2]=85&categoryIds[3]=53), [PC](https://theldu.to/torrents?view=card&name=Half+Life&categoryIds[0]=47&categoryIds[1]=48&categoryIds[2]=49&categoryIds[3]=83&categoryIds[4]=51), [Console](https://theldu.to/torrents?view=card&name=Super+Mario&categoryIds[0]=36), [XXX](https://theldu.to/torrents?view=card&name=Test&categoryIds[0]=6&categoryIds[1]=30&categoryIds[2]=15&categoryIds[3]=80&categoryIds[4]=75&categoryIds[5]=60&categoryIds[6]=67&categoryIds[7]=68&categoryIds[8]=69), [Other](https://theldu.to/torrents?view=card&name=Linux&categoryIds[0]=46&categoryIds[1]=86&categoryIds[2]=73&categoryIds[3]=74&categoryIds[4]=23&categoryIds[5]=43&categoryIds[6]=11) | 0/8 |
 | [Lat-Team](https://lat-team.com/) | UNIT3D | ✅ | ❔ | [Movies](https://lat-team.com/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://lat-team.com/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=5&categoryIds[2]=20&categoryIds[3]=8&categoryIds[4]=16&categoryIds[5]=22), [Audio](https://lat-team.com/torrents?view=card&name=Pink+Floyd&categoryIds[0]=3&categoryIds[1]=9&categoryIds[2]=11), [Books](https://lat-team.com/torrents?view=card&name=Dune&categoryIds[0]=18&categoryIds[1]=29&categoryIds[2]=30), [PC](https://lat-team.com/torrents?view=card&name=Half+Life&categoryIds[0]=17), [Console](https://lat-team.com/torrents?view=card&name=Super+Mario&categoryIds[0]=4), [XXX](https://lat-team.com/torrents?view=card&name=Test&categoryIds[0]=12), [Other](https://lat-team.com/torrents?view=card&name=Linux&categoryIds[0]=24) | 0/8 |
-| [LeSaloon](https://lsv3.net/) | UNIT3D | ✅ | ❔ | [Movies](https://lsv3.net/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=4), [TV](https://lsv3.net/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=3&categoryIds[2]=5&categoryIds[3]=12&categoryIds[4]=13&categoryIds[5]=15), [Audio](https://lsv3.net/torrents?view=card&name=Pink+Floyd&categoryIds[0]=6), [Books](https://lsv3.net/torrents?view=card&name=Dune&categoryIds[0]=8&categoryIds[1]=9&categoryIds[2]=10), [PC](https://lsv3.net/torrents?view=card&name=Half+Life&categoryIds[0]=7&categoryIds[1]=11), [Other](https://lsv3.net/torrents?view=card&name=Linux&categoryIds[0]=14) | 0/6 |
+| [LeSaloon](https://lsv3.net/) | UNIT3D | ✅ | ❔ | [Movies](https://lsv3.net/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=4&categoryIds[2]=16), [TV](https://lsv3.net/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=3&categoryIds[2]=5&categoryIds[3]=12&categoryIds[4]=13&categoryIds[5]=15), [Audio](https://lsv3.net/torrents?view=card&name=Pink+Floyd&categoryIds[0]=6), [Books](https://lsv3.net/torrents?view=card&name=Dune&categoryIds[0]=8&categoryIds[1]=9&categoryIds[2]=10), [PC](https://lsv3.net/torrents?view=card&name=Half+Life&categoryIds[0]=7&categoryIds[1]=11), [Other](https://lsv3.net/torrents?view=card&name=Linux&categoryIds[0]=14) | 0/6 |
 | [Locadora](https://locadora.cc/) | UNIT3D | ✅ | ❔ | [Movies](https://locadora.cc/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://locadora.cc/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=6), [Audio](https://locadora.cc/torrents?view=card&name=Pink+Floyd&categoryIds[0]=7) | 0/3 |
 | [LST](https://lst.gg/) | UNIT3D | ✅ | ❔ | [Movies](https://lst.gg/torrents?view=card&name=Terminator&categoryIds[0]=1&categoryIds[1]=11), [TV](https://lst.gg/torrents?view=card&name=The+Sopranos&categoryIds[0]=2&categoryIds[1]=6), [Audio](https://lst.gg/torrents?view=card&name=Pink+Floyd&categoryIds[0]=3), [Books](https://lst.gg/torrents?view=card&name=Dune&categoryIds[0]=9), [PC](https://lst.gg/torrents?view=card&name=Half+Life&categoryIds[0]=5), [Console](https://lst.gg/torrents?view=card&name=Super+Mario&categoryIds[0]=4), [XXX](https://lst.gg/torrents?view=card&name=Test&categoryIds[0]=8), [Other](https://lst.gg/torrents?view=card&name=Linux&categoryIds[0]=10) | 0/8 |
 | [Luminarr](https://luminarr.me/) | UNIT3D | ✅ | ❔ | [Movies](https://luminarr.me/torrents?view=card&name=Terminator&categoryIds[0]=1), [TV](https://luminarr.me/torrents?view=card&name=The+Sopranos&categoryIds[0]=2) | 0/2 |
@@ -614,7 +614,7 @@ Category links use fixed example terms so they can be tested manually.
 | [YTS](https://yts.pw/) | Custom | — | — | — | — |
 | [Zamunda LIFE](https://zamunda.life/) | Custom | — | — | — | — |
 
-## Unsupported (88)
+## Unsupported (89)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
@@ -700,6 +700,7 @@ Category links use fixed example terms so they can be tested manually.
 | [TribalMixes](https://www.tribalmixes.com/) | Custom | — | — | — | — |
 | [Ultrabits](https://ultrabits.org/) | Custom | — | — | — | — |
 | [V3X](https://v3x.club/) | Custom | — | — | — | — |
+| [vultu](https://vultu.org/) | Custom | — | — | — | — |
 | [White Angel](https://white-angel.hu/) | Custom | — | — | — | — |
 | [World-In-HD](https://world-in-hd.net/) | Custom | — | — | — | — |
 | [World-of-Tomorrow](https://w-o-t.pro/) | Custom | — | — | — | — |
