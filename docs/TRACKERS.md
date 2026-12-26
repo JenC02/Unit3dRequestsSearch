@@ -5,7 +5,7 @@
 > A generated search link is **not** proof that the search works on the website.
 > Search and category test results are recorded manually.
 
-**533 trackers** · **331 searchable**
+**533 trackers** · **330 searchable**
 
 Category links use fixed example terms so they can be tested manually.
 `*` means category selection requires JavaScript and the URL alone is insufficient.
@@ -115,7 +115,7 @@ Category links use fixed example terms so they can be tested manually.
 | [Torrent Trader](https://the-torrent-trader.com/) | NetVision | ✅ | ❔ | [Movies](https://the-torrent-trader.com/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Terminator&c135=1&c130=1&c134=1&c148=1&c146=1&c105=1&c127=1&c149=1&c150=1), [TV](https://the-torrent-trader.com/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=The+Sopranos&c142=1&c137=1&c138=1&c144=1&c116=1&c143=1&c118=1), [Audio](https://the-torrent-trader.com/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Pink+Floyd&c124=1&c123=1&c122=1&c133=1&c125=1), [Books](https://the-torrent-trader.com/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Dune&c120=1), [PC](https://the-torrent-trader.com/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Half+Life&c113=1&c114=1&c115=1&c109=1&c111=1&c110=1), [Console](https://the-torrent-trader.com/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Super+Mario&c112=1), [XXX](https://the-torrent-trader.com/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Test&c69=1), [Other](https://the-torrent-trader.com/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Linux&c119=1&c121=1&c129=1&c151=1) | 0/8 |
 | [Unbreakable](https://unbreakable5.eu/) | NetVision | ✅ | ❔ | [Movies](https://unbreakable5.eu/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Terminator&c168=1&c103=1&c104=1&c141=1&c154=1&c166=1&c139=1&c106=1&c105=1&c119=1&c153=1&c140=1&c102=1&c127=1), [TV](https://unbreakable5.eu/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=The+Sopranos&c157=1&c167=1&c156=1&c165=1&c164=1&c163=1&c135=1&c155=1&c115=1&c113=1&c125=1&c144=1&c138=1&c116=1&c137=1&c143=1&c133=1&c114=1&c169=1), [Audio](https://unbreakable5.eu/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Pink+Floyd&c118=1&c109=1&c129=1&c111=1&c112=1&c170=1), [Books](https://unbreakable5.eu/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Dune&c152=1&c151=1), [PC](https://unbreakable5.eu/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Half+Life&c150=1&c149=1), [Console](https://unbreakable5.eu/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Super+Mario&c161=1&c162=1), [XXX](https://unbreakable5.eu/browse.php?showsearch=1&incldead=1&orderby=added&sort=desc&search=Test&c69=1) | 0/7 |
 
-## NexusPHP (100)
+## NexusPHP (99)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
@@ -129,7 +129,6 @@ Category links use fixed example terms so they can be tested manually.
 | [BTSCHOOL](https://pt.btschool.club/) | NexusPHP | ✅ | ❔ | [Movies](https://pt.btschool.club/torrents.php?search=Terminator&cat405=1), [TV](https://pt.btschool.club/torrents.php?search=The+Sopranos&cat406=1&cat407=1&cat408=1&cat412=1&cat402=1&cat410=1), [Audio](https://pt.btschool.club/torrents.php?search=Pink+Floyd&cat409=1), [PC](https://pt.btschool.club/torrents.php?search=Half+Life&cat404=1&cat411=1), [Other](https://pt.btschool.club/torrents.php?search=Linux&cat415=1) | 0/5 |
 | [BYRBT](https://byr.pt/) | NexusPHP | ✅ | ❔ | [Movies](https://byr.pt/torrents.php?search=Terminator&cat408=1), [TV](https://byr.pt/torrents.php?search=The+Sopranos&cat401=1&cat404=1&cat407=1&cat409=1), [Audio](https://byr.pt/torrents.php?search=Pink+Floyd&cat402=1), [PC](https://byr.pt/torrents.php?search=Half+Life&cat406=1), [Console](https://byr.pt/torrents.php?search=Super+Mario&cat403=1), [Other](https://byr.pt/torrents.php?search=Linux&cat405=1&cat410=1) | 0/6 |
 | [Caishen (财神)](https://cspt.top/) | NexusPHP | ✅ | ❔ | [Movies](https://cspt.top/torrents.php?search=Terminator&cat401=1), [TV](https://cspt.top/torrents.php?search=The+Sopranos&cat418=1&cat407=1&cat404=1&cat403=1&cat402=1&cat405=1), [Audio](https://cspt.top/torrents.php?search=Pink+Floyd&cat408=1&cat406=1), [Other](https://cspt.top/torrents.php?search=Linux&cat409=1) | 0/4 |
-| [cangbaoge (CBG)](https://cangbao.ge/) | NexusPHP | ✅ | ❔ | [Movies](https://cangbao.ge/torrents.php?search=Terminator&cat401=1), [TV](https://cangbao.ge/torrents.php?search=The+Sopranos&cat402=1&cat403=1&cat404=1&cat405=1&cat406=1&cat407=1&cat408=1), [Audio](https://cangbao.ge/torrents.php?search=Pink+Floyd&cat409=1), [Books](https://cangbao.ge/torrents.php?search=Dune&cat410=1) | 0/4 |
 | [CarPT](https://carpt.net/) | NexusPHP | ✅ | ❔ | [Movies](https://carpt.net/torrents.php?search=Terminator&cat401=1), [TV](https://carpt.net/torrents.php?search=The+Sopranos&cat402=1&cat403=1&cat404=1&cat405=1), [Audio](https://carpt.net/torrents.php?search=Pink+Floyd&cat406=1), [Other](https://carpt.net/torrents.php?search=Linux&cat407=1) | 0/4 |
 | [CeskeForum](https://t.ceskeforum.com/) | NexusPHP | ✅ | ❔ | [Movies](https://t.ceskeforum.com/torrents.php?search=Terminator&cat401=1), [TV](https://t.ceskeforum.com/torrents.php?search=The+Sopranos&cat403=1&cat404=1&cat408=1&cat402=1&cat407=1), [Audio](https://t.ceskeforum.com/torrents.php?search=Pink+Floyd&cat413=1&cat406=1), [Books](https://t.ceskeforum.com/torrents.php?search=Dune&cat411=1), [PC](https://t.ceskeforum.com/torrents.php?search=Half+Life&cat410=1&cat412=1), [Other](https://t.ceskeforum.com/torrents.php?search=Linux&cat409=1) | 0/6 |
 | [CHDBits](https://ptchdbits.co/) | NexusPHP | ✅ | ❔ | [Movies](https://ptchdbits.co/torrents.php?search=Terminator&cat401=1), [TV](https://ptchdbits.co/torrents.php?search=The+Sopranos&cat404=1&cat405=1&cat402=1&cat403=1&cat407=1), [Audio](https://ptchdbits.co/torrents.php?search=Pink+Floyd&cat406=1&cat408=1), [Other](https://ptchdbits.co/torrents.php?search=Linux&cat409=1) | 0/4 |
@@ -171,7 +170,7 @@ Category links use fixed example terms so they can be tested manually.
 | [Musopia (音乐乌托邦)](https://www.musopia.vip/) | NexusPHP | ✅ | ❔ | [Audio](https://www.musopia.vip/torrents.php?incldead=0&spstate=0&search_area=0&search_mode=0&sort=4&type=desc&notnewword=1&search=Pink+Floyd&cat406=1&cat407=1&cat408=1&cat409=1) | 0/1 |
 | [Muxuege](https://pt.muxuege.org/) | NexusPHP | ✅ | ❔ | [Movies](https://pt.muxuege.org/torrents.php?search=Terminator&cat401=1), [TV](https://pt.muxuege.org/torrents.php?search=The+Sopranos&cat402=1&cat403=1&cat404=1&cat405=1&cat407=1&cat416=1), [Audio](https://pt.muxuege.org/torrents.php?search=Pink+Floyd&cat406=1&cat408=1&cat418=1&cat417=1), [Books](https://pt.muxuege.org/torrents.php?search=Dune&cat412=1), [PC](https://pt.muxuege.org/torrents.php?search=Half+Life&cat415=1&cat410=1), [Console](https://pt.muxuege.org/torrents.php?search=Super+Mario&cat411=1), [Other](https://pt.muxuege.org/torrents.php?search=Linux&cat414=1&cat413=1&cat409=1) | 0/7 |
 | [NetHD](https://nethd.org/) | NexusPHP | ✅ | ❔ | [Movies](https://nethd.org/torrents.php?search=Terminator&cat401=1), [TV](https://nethd.org/torrents.php?search=The+Sopranos&cat401=1), [Audio](https://nethd.org/torrents.php?search=Pink+Floyd&cat402=1), [Books](https://nethd.org/torrents.php?search=Dune&cat406=1), [PC](https://nethd.org/torrents.php?search=Half+Life&cat403=1&cat404=1), [Other](https://nethd.org/torrents.php?search=Linux&cat405=1) | 0/6 |
-| [NicePT](https://www.nicept.net/) | NexusPHP | ✅ | ❔ | [XXX](https://www.nicept.net/torrents.php?incldead=0&spstate=0&search_area=0&search_mode=0&sort=4&type=desc&notnewword=1&search=Test&cat500=1&cat401=1&cat402=1&cat501=1&cat403=1&cat503=1&cat404=1&cat504=1) | 0/1 |
+| [NicePT](https://www.nicept.net/) | NexusPHP | ✅ | ❔ | [Movies](https://www.nicept.net/torrents.php?incldead=0&spstate=0&search_area=0&search_mode=0&sort=4&type=desc&notnewword=1&search=Terminator&cat401=1), [TV](https://www.nicept.net/torrents.php?incldead=0&spstate=0&search_area=0&search_mode=0&sort=4&type=desc&notnewword=1&search=The+Sopranos&cat413=1&cat412=1&cat411=1&cat402=1&cat403=1&cat404=1&cat405=1&cat407=1), [Audio](https://www.nicept.net/torrents.php?incldead=0&spstate=0&search_area=0&search_mode=0&sort=4&type=desc&notnewword=1&search=Pink+Floyd&cat406=1&cat409=1), [XXX](https://www.nicept.net/torrents.php?incldead=0&spstate=0&search_area=0&search_mode=0&sort=4&type=desc&notnewword=1&search=Test&cat500=1&cat401=1&cat402=1&cat501=1&cat403=1&cat503=1&cat404=1&cat504=1), [Other](https://www.nicept.net/torrents.php?incldead=0&spstate=0&search_area=0&search_mode=0&sort=4&type=desc&notnewword=1&search=Linux&cat410=1) | 0/5 |
 | [njtupt (浦园)](https://njtupt.top/) | NexusPHP | ✅ | ❔ | [Movies](https://njtupt.top/torrents.php?search=Terminator&cat401=1), [TV](https://njtupt.top/torrents.php?search=The+Sopranos&cat402=1&cat403=1&cat405=1&cat404=1&cat407=1&cat415=1), [Audio](https://njtupt.top/torrents.php?search=Pink+Floyd&cat406=1&cat422=1), [PC](https://njtupt.top/torrents.php?search=Half+Life&cat425=1&cat428=1), [Other](https://njtupt.top/torrents.php?search=Linux&cat409=1) | 0/5 |
 | [NovaHD](https://pt.novahd.top/) | NexusPHP | ✅ | ❔ | [Movies](https://pt.novahd.top/torrents.php?search=Terminator&cat401=1), [TV](https://pt.novahd.top/torrents.php?search=The+Sopranos&cat413=1&cat412=1&cat411=1&cat402=1&cat403=1&cat404=1&cat405=1&cat407=1), [Audio](https://pt.novahd.top/torrents.php?search=Pink+Floyd&cat406=1&cat409=1), [Other](https://pt.novahd.top/torrents.php?search=Linux&cat410=1) | 0/4 |
 | [OKPT](https://www.okpt.net/) | NexusPHP | ✅ | ❔ | [Movies](https://www.okpt.net/torrents.php?search=Terminator&cat401=1), [TV](https://www.okpt.net/torrents.php?search=The+Sopranos&cat402=1&cat403=1&cat404=1&cat407=1&cat405=1), [Audio](https://www.okpt.net/torrents.php?search=Pink+Floyd&cat432=1&cat415=1&cat406=1&cat437=1), [Books](https://www.okpt.net/torrents.php?search=Dune&cat436=1&cat434=1), [PC](https://www.okpt.net/torrents.php?search=Half+Life&cat431=1), [Console](https://www.okpt.net/torrents.php?search=Super+Mario&cat413=1), [XXX](https://www.okpt.net/torrents.php?search=Test&cat411=1&cat410=1), [Other](https://www.okpt.net/torrents.php?search=Linux&cat409=1) | 0/8 |
@@ -536,7 +535,7 @@ Category links use fixed example terms so they can be tested manually.
 | --- | --- | :---: | :---: | --- | :---: |
 | [0Magnet](https://16mag.net/) | Custom | — | — | — | — |
 | [1337x](https://1337x.to/) | Custom | ✅ | ❔ | — | — |
-| [52BT](https://4gyma85b.529075.xyz/) | Custom | — | — | — | — |
+| [52BT](https://ofp2vaxq.529075.xyz/) | Custom | — | — | — | — |
 | [97D](https://97d.org/) | Custom | — | — | — | — |
 | [ACG.RIP](https://acg.rip/) | Custom | — | — | — | — |
 | [Anibt](https://anibt.net/) | Custom | — | — | — | — |
@@ -613,7 +612,7 @@ Category links use fixed example terms so they can be tested manually.
 | [YTS](https://yts.pw/) | Custom | — | — | — | — |
 | [Zamunda LIFE](https://zamunda.life/) | Custom | — | — | — | — |
 
-## Unsupported (90)
+## Unsupported (91)
 
 | Tracker | Codebase | Search | Search tested | Category filters | Category tested |
 | --- | --- | :---: | :---: | --- | :---: |
@@ -638,6 +637,7 @@ Category links use fixed example terms so they can be tested manually.
 | [Boxing Torrents](https://tc-boxing.com/) | Custom | — | — | — | — |
 | [BTArg](https://www.btarg.com.ar/) | Custom | — | — | — | — |
 | [C411](https://c411.org/) | Custom | — | — | — | — |
+| [cangbaoge (CBG)](https://cangbao.ge/) | Custom | — | — | — | — |
 | [Cinemageddon](https://cinemageddon.net/) | Custom | — | — | — | — |
 | [CinemaMovieS_ZT](https://cinemamovies.pl/) | Custom | — | — | — | — |
 | [comicat](https://www.comicat.org/) | Custom | — | — | — | — |
