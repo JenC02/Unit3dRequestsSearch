@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T12:05:08+00:00",
+  "generated_at": "2026-12-28T15:02:58+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -2082,7 +2082,7 @@
       ],
       "privacy": "public",
       "language": "zh-CN",
-      "uses_api": false,
+      "uses_api": true,
       "codebase": "Custom",
       "codebase_source": "unknown",
       "mappings": [
@@ -20473,6 +20473,11 @@
           "desc": "Music Videos"
         },
         {
+          "id": "Music video",
+          "cat": "Audio/Video",
+          "desc": "Music Video"
+        },
+        {
           "id": "NDS",
           "cat": "Console/NDS",
           "desc": "Games NDS"
@@ -20777,145 +20782,6 @@
         }
       },
       "search_source": "prowlarr"
-    },
-    {
-      "id": "tracker:eztv",
-      "name": "EZTV",
-      "homepage": "https://eztvx.to/",
-      "hosts": [
-        "eztv.abcproxy.org",
-        "eztv.ag",
-        "eztv.ch",
-        "eztv.io",
-        "eztv.it",
-        "eztv.li",
-        "eztv.mrunblock.bond",
-        "eztv.ninjaproxy1.com",
-        "eztv.nocensor.cloud",
-        "eztv.proxyninja.org",
-        "eztv.re",
-        "eztv.tf",
-        "eztv.unblockit.download",
-        "eztv.unblockninja.com",
-        "eztv.wf",
-        "eztv.yt",
-        "eztv1.xyz",
-        "eztvx.to"
-      ],
-      "privacy": "public",
-      "language": "en-US",
-      "uses_api": false,
-      "codebase": "Custom",
-      "codebase_source": "unknown",
-      "mappings": [
-        {
-          "id": 1,
-          "cat": "TV",
-          "desc": ""
-        }
-      ],
-      "search": null,
-      "search_source": null
-    },
-    {
-      "id": "tracker:f1carreras-api",
-      "name": "F1Carreras",
-      "homepage": "https://f1carreras.xyz/",
-      "hosts": [
-        "f1carreras.xyz"
-      ],
-      "privacy": "private",
-      "language": "es-MX",
-      "uses_api": true,
-      "codebase": "UNIT3D",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 1,
-          "cat": "Movies",
-          "desc": "Movies"
-        },
-        {
-          "id": 2,
-          "cat": "TV",
-          "desc": "TV"
-        },
-        {
-          "id": 3,
-          "cat": "TV/Sport",
-          "desc": "Formula 1"
-        },
-        {
-          "id": 4,
-          "cat": "TV/Sport",
-          "desc": "IndyCar Series"
-        },
-        {
-          "id": 5,
-          "cat": "TV/Sport",
-          "desc": "Formula 2"
-        },
-        {
-          "id": 6,
-          "cat": "TV/Sport",
-          "desc": "Formula E"
-        },
-        {
-          "id": 7,
-          "cat": "TV/Sport",
-          "desc": "MotoGP"
-        },
-        {
-          "id": 8,
-          "cat": "TV/Sport",
-          "desc": "Nascar"
-        },
-        {
-          "id": 9,
-          "cat": "TV/Sport",
-          "desc": "Formula 3"
-        },
-        {
-          "id": 10,
-          "cat": "TV/Sport",
-          "desc": "DTM"
-        },
-        {
-          "id": 11,
-          "cat": "TV/Sport",
-          "desc": "Rally"
-        },
-        {
-          "id": 12,
-          "cat": "TV/Sport",
-          "desc": "WEC"
-        },
-        {
-          "id": 13,
-          "cat": "TV/Sport",
-          "desc": "Other Series"
-        }
-      ],
-      "search": {
-        "path": "torrents",
-        "query_param": "name",
-        "params": {
-          "view": "card",
-          "startYear": "{year}",
-          "endYear": "{year}",
-          "seasonNumber": "{season}",
-          "episodeNumber": "{episode}",
-          "tmdbId": "{tmdbId}",
-          "imdbId": "{imdbNumeric}",
-          "tvdbId": "{tvdbId}"
-        },
-        "category": {
-          "mode": "indexed",
-          "param": "categoryIds[{index}]",
-          "source": "native"
-        }
-      },
-      "search_source": "codebase"
     },
     {
       "id": "tracker:fanoin",
@@ -27738,96 +27604,6 @@
         }
       },
       "search_source": "codebase"
-    },
-    {
-      "id": "tracker:hdbao",
-      "name": "HDBao",
-      "homepage": "https://hdbao.cc/",
-      "hosts": [
-        "hdbao.cc"
-      ],
-      "privacy": "private",
-      "language": "zh-CN",
-      "uses_api": true,
-      "codebase": "NexusPHP",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 407,
-          "cat": "TV/Sport",
-          "desc": "Sports/赛事"
-        },
-        {
-          "id": 401,
-          "cat": "Movies",
-          "desc": "Movies/电影"
-        },
-        {
-          "id": 402,
-          "cat": "TV",
-          "desc": "TV Series/电视剧"
-        },
-        {
-          "id": 404,
-          "cat": "TV/Documentary",
-          "desc": "Documentaries/纪录片"
-        },
-        {
-          "id": 403,
-          "cat": "TV",
-          "desc": "TV Shows/综艺"
-        },
-        {
-          "id": 409,
-          "cat": "Audio",
-          "desc": "Misc/音乐"
-        },
-        {
-          "id": 408,
-          "cat": "Audio/Video",
-          "desc": "Concert/演唱会"
-        },
-        {
-          "id": 406,
-          "cat": "Audio/Video",
-          "desc": "Music Videos/音乐MV"
-        },
-        {
-          "id": 405,
-          "cat": "TV/Other",
-          "desc": "Animations/动漫&动画"
-        },
-        {
-          "id": 410,
-          "cat": "Books/Technical",
-          "desc": "Tutorial/教程"
-        },
-        {
-          "id": 411,
-          "cat": "Other",
-          "desc": "Others/其他"
-        }
-      ],
-      "search": {
-        "path": "torrents.php",
-        "query_param": "search",
-        "params": {
-          "incldead": "0",
-          "spstate": "0",
-          "search_area": "0",
-          "search_mode": "0",
-          "sort": "4",
-          "type": "desc",
-          "notnewword": "1"
-        },
-        "category": {
-          "mode": "keyed",
-          "param": "cat{id}",
-          "value": "1",
-          "source": "native"
-        }
-      },
-      "search_source": "prowlarr"
     },
     {
       "id": "tracker:hdchina",
@@ -49815,7 +49591,12 @@
         {
           "id": 885,
           "cat": "Movies",
-          "desc": " |- Зарубежная Классика (HD, FHD, UHD, 3D)"
+          "desc": " |- Зарубежная Классика (HD, FHD, 3D)"
+        },
+        {
+          "id": 1383,
+          "cat": "Movies",
+          "desc": " |- Зарубежная Классика (UHD)"
         },
         {
           "id": 908,
@@ -78125,236 +77906,6 @@
       "search_source": "prowlarr"
     },
     {
-      "id": "tracker:sportshd-api",
-      "name": "SportsHD",
-      "homepage": "https://www.sportshd.online/",
-      "hosts": [
-        "sportshd.online"
-      ],
-      "privacy": "private",
-      "language": "en-US",
-      "uses_api": true,
-      "codebase": "UNIT3D",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 11,
-          "cat": "TV/Sport",
-          "desc": "Wrestling"
-        },
-        {
-          "id": 3,
-          "cat": "TV/Sport",
-          "desc": "Football"
-        },
-        {
-          "id": 4,
-          "cat": "TV/Sport",
-          "desc": "Boxing"
-        },
-        {
-          "id": 5,
-          "cat": "TV/Sport",
-          "desc": "UFC"
-        },
-        {
-          "id": 6,
-          "cat": "TV/Sport",
-          "desc": "Formula 1"
-        },
-        {
-          "id": 7,
-          "cat": "TV/Sport",
-          "desc": "NBA"
-        },
-        {
-          "id": 8,
-          "cat": "TV/Sport",
-          "desc": "NFL"
-        },
-        {
-          "id": 9,
-          "cat": "TV/Sport",
-          "desc": "Cricket"
-        },
-        {
-          "id": 10,
-          "cat": "TV/Sport",
-          "desc": "Darts"
-        },
-        {
-          "id": 12,
-          "cat": "TV/Sport",
-          "desc": "Sports Movie"
-        },
-        {
-          "id": 14,
-          "cat": "TV/Sport",
-          "desc": "MLS"
-        },
-        {
-          "id": 15,
-          "cat": "TV/Sport",
-          "desc": "EFL Championship"
-        },
-        {
-          "id": 16,
-          "cat": "TV/Sport",
-          "desc": "Hockey"
-        },
-        {
-          "id": 17,
-          "cat": "TV/Sport",
-          "desc": "Field Hockey"
-        },
-        {
-          "id": 19,
-          "cat": "TV/Sport",
-          "desc": "Snooker"
-        },
-        {
-          "id": 20,
-          "cat": "TV/Sport",
-          "desc": "Cue Sports"
-        },
-        {
-          "id": 18,
-          "cat": "TV/Sport",
-          "desc": "Nascar"
-        },
-        {
-          "id": 21,
-          "cat": "TV/Sport",
-          "desc": "AMS"
-        },
-        {
-          "id": 22,
-          "cat": "TV/Sport",
-          "desc": "BTCC"
-        },
-        {
-          "id": 23,
-          "cat": "TV/Sport",
-          "desc": "F1H20"
-        },
-        {
-          "id": 24,
-          "cat": "TV/Sport",
-          "desc": "FIA TCR World Tour"
-        },
-        {
-          "id": 25,
-          "cat": "TV/Sport",
-          "desc": "FIM MXGP"
-        },
-        {
-          "id": 26,
-          "cat": "TV/Sport",
-          "desc": "FIM Speedway"
-        },
-        {
-          "id": 27,
-          "cat": "TV/Sport",
-          "desc": "IMSA"
-        },
-        {
-          "id": 28,
-          "cat": "TV/Sport",
-          "desc": "IndyCar Series"
-        },
-        {
-          "id": 29,
-          "cat": "TV/Sport",
-          "desc": "IndyNXT Series"
-        },
-        {
-          "id": 30,
-          "cat": "TV/Sport",
-          "desc": "Isle Of Man TT"
-        },
-        {
-          "id": 31,
-          "cat": "TV/Sport",
-          "desc": "MotoGp"
-        },
-        {
-          "id": 32,
-          "cat": "TV/Sport",
-          "desc": "NASCAR Craftsman Truck Series"
-        },
-        {
-          "id": 33,
-          "cat": "TV/Sport",
-          "desc": "NASCAR Cup Series"
-        },
-        {
-          "id": 34,
-          "cat": "TV/Sport",
-          "desc": "NASCAR O'Reilly Auto Parts Series"
-        },
-        {
-          "id": 35,
-          "cat": "TV/Sport",
-          "desc": "NHRA"
-        },
-        {
-          "id": 36,
-          "cat": "TV/Sport",
-          "desc": "Porsche Mobil 1 Supercup"
-        },
-        {
-          "id": 37,
-          "cat": "TV/Sport",
-          "desc": "Supercars"
-        },
-        {
-          "id": 38,
-          "cat": "TV/Sport",
-          "desc": "WEC"
-        },
-        {
-          "id": 39,
-          "cat": "TV/Sport",
-          "desc": "WRC"
-        },
-        {
-          "id": 40,
-          "cat": "TV/Sport",
-          "desc": "WSBK"
-        },
-        {
-          "id": 41,
-          "cat": "TV/Sport",
-          "desc": "AFL"
-        },
-        {
-          "id": 13,
-          "cat": "TV/Sport",
-          "desc": "Other"
-        }
-      ],
-      "search": {
-        "path": "torrents",
-        "query_param": "name",
-        "params": {
-          "view": "card",
-          "startYear": "{year}",
-          "endYear": "{year}",
-          "seasonNumber": "{season}",
-          "episodeNumber": "{episode}",
-          "tmdbId": "{tmdbId}",
-          "imdbId": "{imdbNumeric}",
-          "tvdbId": "{tvdbId}"
-        },
-        "category": {
-          "mode": "indexed",
-          "param": "categoryIds[{index}]",
-          "source": "native"
-        }
-      },
-      "search_source": "codebase"
-    },
-    {
       "id": "tracker:springsunday",
       "name": "SpringSunday",
       "homepage": "https://springsunday.net/",
@@ -87777,63 +87328,6 @@
       "search_source": null
     },
     {
-      "id": "tracker:torrentbyte",
-      "name": "TorrentByte",
-      "homepage": "https://torrentbyte.cc/",
-      "hosts": [
-        "torrentbyte.cc"
-      ],
-      "privacy": "public",
-      "language": "en-US",
-      "uses_api": false,
-      "codebase": "Custom",
-      "codebase_source": "unknown",
-      "mappings": [
-        {
-          "id": "Movies",
-          "cat": "Movies",
-          "desc": "Movies"
-        },
-        {
-          "id": "TV",
-          "cat": "TV",
-          "desc": "TV"
-        },
-        {
-          "id": "Games",
-          "cat": "PC/Games",
-          "desc": "Games"
-        },
-        {
-          "id": "Anime",
-          "cat": "TV/Anime",
-          "desc": "Anime"
-        },
-        {
-          "id": "Music",
-          "cat": "Audio",
-          "desc": "Music"
-        },
-        {
-          "id": "Software",
-          "cat": "PC/0day",
-          "desc": "Software"
-        },
-        {
-          "id": "XXX",
-          "cat": "XXX",
-          "desc": "XXX"
-        },
-        {
-          "id": "Other",
-          "cat": "Other",
-          "desc": "Other"
-        }
-      ],
-      "search": null,
-      "search_source": null
-    },
-    {
       "id": "tracker:torrentccf",
       "name": "TorrentCCF",
       "homepage": "https://et8.org/",
@@ -92244,44 +91738,9 @@
       "codebase_source": "prowlarr_comment",
       "mappings": [
         {
-          "id": 157,
+          "id": 171,
           "cat": "TV/Documentary",
-          "desc": "Doku 1080p"
-        },
-        {
-          "id": 167,
-          "cat": "TV/Documentary",
-          "desc": "Doku 2160p"
-        },
-        {
-          "id": 156,
-          "cat": "TV/Documentary",
-          "desc": "Doku 720p"
-        },
-        {
-          "id": 165,
-          "cat": "TV/Documentary",
-          "desc": "Doku Pack 1080p"
-        },
-        {
-          "id": 164,
-          "cat": "TV/Documentary",
-          "desc": "Doku Pack 720p"
-        },
-        {
-          "id": 163,
-          "cat": "TV/Documentary",
-          "desc": "Doku Pack SD"
-        },
-        {
-          "id": 135,
-          "cat": "TV/Documentary",
-          "desc": "Doku Packs 2160p"
-        },
-        {
-          "id": 155,
-          "cat": "TV/Documentary",
-          "desc": "Doku SD x264/x265"
+          "desc": "Doku"
         },
         {
           "id": 152,
@@ -96548,8 +96007,10 @@
         "darkfox6.cc",
         "darkfox8.cc",
         "oxtorrent.ml",
+        "oxtorrent.officiel.cc",
         "oxtorrent.proxy-site.cc",
         "oxtorrent.proxy-site2.cc",
+        "oxtorrent.rocks",
         "oxtorrent.store",
         "oxtorrent.ws",
         "oxtorrent2.my",
@@ -96576,9 +96037,11 @@
         "torrent-site.my",
         "torrent.onl",
         "torrent911.mom",
+        "torrent911.officiel.cc",
         "torrent911.proxy-site.cc",
         "torrent911.proxy-site2.cc",
         "torrent911.pw",
+        "torrent911.rocks",
         "torrent911.run",
         "torrent911.store",
         "torrent911.wiki",
@@ -96592,8 +96055,10 @@
         "vidlox6.cc",
         "vidlox7.cc",
         "wikibox.mom",
+        "wikibox.officiel.cc",
         "wikibox.proxy-site.cc",
         "wikibox.proxy-site2.cc",
+        "wikibox.rocks",
         "wikibox.store",
         "wikibox.ws",
         "wikibox3.cc",
