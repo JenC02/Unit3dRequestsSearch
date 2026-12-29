@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T15:02:58+00:00",
+  "generated_at": "2026-12-29T14:10:52+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -1333,20 +1333,18 @@
     {
       "id": "tracker:52bt",
       "name": "52BT",
-      "homepage": "https://ofp2vaxq.529075.xyz/",
+      "homepage": "https://t1csr304.529075.xyz/",
       "hosts": [
         "1czr17js.529075.xyz",
         "4gyma85b.529075.xyz",
         "4hedkwid.529075.xyz",
         "52btbt.icu",
         "5dnq5vkq.529076.xyz",
-        "71zlavfb.529075.xyz",
         "8vney4ul.529075.xyz",
         "9e2bmuve.529076.xyz",
         "byar211x.529076.xyz",
         "f108jg09.529076.xyz",
         "f2cwrflq.529076.xyz",
-        "ft28p1q8.529076.xyz",
         "g6dvq6ii.529075.xyz",
         "is290ll2.529075.xyz",
         "m31770xb.529075.xyz",
@@ -1354,10 +1352,12 @@
         "ofp2vaxq.529075.xyz",
         "q2sv0ekc.529075.xyz",
         "rxc3rcm0.529076.xyz",
+        "t1csr304.529075.xyz",
         "u5m2egbz.529076.xyz",
         "vzaqptv7.529076.xyz",
         "xrzocy76.529076.xyz",
-        "ytxwhdnw.529075.xyz"
+        "ytxwhdnw.529075.xyz",
+        "ziyftoa6.529076.xyz"
       ],
       "privacy": "public",
       "language": "en-US",
@@ -12375,6 +12375,7 @@
       "homepage": "https://c411.org/",
       "hosts": [
         "c411.org",
+        "c411.tw",
         "staging-68d548c5bd4.c411.org"
       ],
       "privacy": "private",
@@ -25038,6 +25039,11 @@
           "desc": "Porn"
         },
         {
+          "id": "porn/Ai-porn",
+          "cat": "XXX",
+          "desc": "Ai-porn"
+        },
+        {
           "id": "porn/Amateur",
           "cat": "XXX",
           "desc": "Amateur"
@@ -25191,6 +25197,11 @@
           "id": "nonporn",
           "cat": "Other",
           "desc": "NonPorn"
+        },
+        {
+          "id": "nonporn/Ai-nonporn",
+          "cat": "Other",
+          "desc": "Ai-nonporn"
         },
         {
           "id": "nonporn/Anime",
@@ -41428,10 +41439,8 @@
         "1i89e71s.8800593.xyz",
         "4cgdqndp.8800594.xyz",
         "5kdm8820.8800592.xyz",
-        "5tyib0j0.8800591.xyz",
         "5vv5ha0z.8800591.xyz",
         "6p3fzz7t.8800592.xyz",
-        "8byg6vf0.8800593.xyz",
         "8ggojnwu.8800592.xyz",
         "9564k96l.8800594.xyz",
         "9bwavvl6.8800591.xyz",
@@ -41442,6 +41451,7 @@
         "c17ckwm5.8800593.xyz",
         "clmclm.com",
         "dbjh7j5s.8800593.xyz",
+        "e2ruwhkc.8800591.xyz",
         "e8zdvd91.8800593.xyz",
         "i5s2o6zc.8800594.xyz",
         "iwnczqz9.8800592.xyz",
@@ -41452,13 +41462,14 @@
         "magnetcatcat.com",
         "mwesytgm.8800593.xyz",
         "n2cklec9.8800591.xyz",
-        "o4vpt0sw.8800594.xyz",
-        "rxp35fpe.8800592.xyz",
+        "rx0tw4ow.8800593.xyz",
         "s215j3wt.8800592.xyz",
         "sdy0uwpl.8800592.xyz",
+        "ttaazc7h.8800592.xyz",
         "u7ngg047.8800591.xyz",
         "uwq75nok.8800593.xyz",
         "vixw7swu.8800594.xyz",
+        "viz6kiod.8800594.xyz",
         "wjn8xe3u.8800592.xyz",
         "xjlv7dn5.8800594.xyz",
         "yaeicoft.8800594.xyz",
@@ -46164,7 +46175,7 @@
       ],
       "privacy": "private",
       "language": "en-US",
-      "uses_api": false,
+      "uses_api": true,
       "codebase": "Custom",
       "codebase_source": "unknown",
       "mappings": [
@@ -46245,6 +46256,96 @@
         },
         {
           "id": 38,
+          "cat": "TV",
+          "desc": "WOC"
+        },
+        {
+          "id": 2000,
+          "cat": "Movies",
+          "desc": "Movies"
+        },
+        {
+          "id": 100035,
+          "cat": "Movies",
+          "desc": "Movies"
+        },
+        {
+          "id": 5000,
+          "cat": "TV",
+          "desc": "TV"
+        },
+        {
+          "id": 100031,
+          "cat": "TV",
+          "desc": "Adult Swim"
+        },
+        {
+          "id": 100030,
+          "cat": "TV",
+          "desc": "Animation"
+        },
+        {
+          "id": 100025,
+          "cat": "TV",
+          "desc": "Cartoon Network"
+        },
+        {
+          "id": 100003,
+          "cat": "TV",
+          "desc": "Comedy"
+        },
+        {
+          "id": 100026,
+          "cat": "TV",
+          "desc": "Comedy Central"
+        },
+        {
+          "id": 100033,
+          "cat": "TV",
+          "desc": "Fan Edits"
+        },
+        {
+          "id": 100034,
+          "cat": "TV",
+          "desc": "G4techTV"
+        },
+        {
+          "id": 100024,
+          "cat": "TV",
+          "desc": "MST3K"
+        },
+        {
+          "id": 100028,
+          "cat": "TV",
+          "desc": "MTV"
+        },
+        {
+          "id": 100029,
+          "cat": "TV",
+          "desc": "Nick"
+        },
+        {
+          "id": 100020,
+          "cat": "Other",
+          "desc": "Other"
+        },
+        {
+          "id": 100036,
+          "cat": "TV",
+          "desc": "Rage"
+        },
+        {
+          "id": 100037,
+          "cat": "TV",
+          "desc": "Star Trek"
+        },
+        {
+          "id": 100032,
+          "cat": "TV",
+          "desc": "Star Wars"
+        },
+        {
+          "id": 100038,
           "cat": "TV",
           "desc": "WOC"
         }
@@ -75072,8 +75173,9 @@
     {
       "id": "tracker:shadow-api",
       "name": "Shadow",
-      "homepage": "https://shadow.vip3ra.org/",
+      "homepage": "https://shadow-hd.org/",
       "hosts": [
+        "shadow-hd.org",
         "shadow.vip3ra.org"
       ],
       "privacy": "private",
@@ -89064,9 +89166,8 @@
     {
       "id": "tracker:torrentsome",
       "name": "Torrentsome",
-      "homepage": "https://torrentsome278.com/",
+      "homepage": "https://torrentsome279.com/",
       "hosts": [
-        "torrentsome263.com",
         "torrentsome264.com",
         "torrentsome265.com",
         "torrentsome266.com",
@@ -89081,7 +89182,8 @@
         "torrentsome275.com",
         "torrentsome276.com",
         "torrentsome277.com",
-        "torrentsome278.com"
+        "torrentsome278.com",
+        "torrentsome279.com"
       ],
       "privacy": "public",
       "language": "ko-KR",
@@ -89156,9 +89258,8 @@
     {
       "id": "tracker:torrenttip",
       "name": "Torrenttip",
-      "homepage": "https://torrenttip258.top/",
+      "homepage": "https://torrenttip259.top/",
       "hosts": [
-        "torrenttip243.top",
         "torrenttip244.top",
         "torrenttip245.top",
         "torrenttip246.top",
@@ -89173,7 +89274,8 @@
         "torrenttip255.top",
         "torrenttip256.top",
         "torrenttip257.top",
-        "torrenttip258.top"
+        "torrenttip258.top",
+        "torrenttip259.top"
       ],
       "privacy": "public",
       "language": "ko-KR",
@@ -90530,8 +90632,9 @@
     {
       "id": "tracker:turktorrent",
       "name": "TurkTorrent",
-      "homepage": "https://turktorrent.us/",
+      "homepage": "https://turktorrent.net/",
       "hosts": [
+        "turktorrent.net",
         "turktorrent.us",
         "turktorrent1.in"
       ],
@@ -96025,6 +96128,7 @@
         "sharkibox.officiel.cc",
         "sharkibox.proxy-site.cc",
         "sharkibox.proxy-site2.cc",
+        "sharkibox.rocks",
         "sharkibox.store",
         "sharkibox.ws",
         "sharkibox1.cc",
@@ -96065,15 +96169,19 @@
         "wikibox4.cc",
         "workino.cc",
         "workino.mom",
+        "workino.officiel.cc",
         "workino.proxy-site.cc",
         "workino.proxy-site2.cc",
+        "workino.rocks",
         "workino.run",
         "workino.store",
         "workino.ws",
         "worldivx.cc",
         "worldivx.mom",
+        "worldivx.officiel.cc",
         "worldivx.proxy-site.cc",
         "worldivx.proxy-site2.cc",
+        "worldivx.rocks",
         "worldivx.store",
         "worldivx.ws",
         "worldivx1.cc",
