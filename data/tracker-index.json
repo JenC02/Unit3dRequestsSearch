@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T14:10:52+00:00",
+  "generated_at": "2026-12-30T13:21:33+00:00",
   "sources": {
     "prowlarr": "https://codeload.github.com/Prowlarr/Indexers/tar.gz/refs/heads/master"
   },
@@ -97,241 +97,6 @@
         }
       },
       "search_source": "prowlarr"
-    },
-    {
-      "id": "tracker:0dayfiles-api",
-      "name": "0DayFiles",
-      "homepage": "https://0dayfiles.net/",
-      "hosts": [
-        "0dayfiles.net"
-      ],
-      "privacy": "private",
-      "language": "en-US",
-      "uses_api": true,
-      "codebase": "UNIT3D",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 9,
-          "cat": "Movies/SD",
-          "desc": "Movies/480p"
-        },
-        {
-          "id": 10,
-          "cat": "Movies/UHD",
-          "desc": "Movies/4K"
-        },
-        {
-          "id": 11,
-          "cat": "Movies/BluRay",
-          "desc": "Movies/Bluray"
-        },
-        {
-          "id": 12,
-          "cat": "Movies/BluRay",
-          "desc": "Movies/Bluray-Full"
-        },
-        {
-          "id": 13,
-          "cat": "Movies/SD",
-          "desc": "Movies/Cam"
-        },
-        {
-          "id": 14,
-          "cat": "Movies/DVD",
-          "desc": "Movies/DVD-R"
-        },
-        {
-          "id": 17,
-          "cat": "Movies",
-          "desc": "Movies/Packs"
-        },
-        {
-          "id": 18,
-          "cat": "Movies/HD",
-          "desc": "Movies/x264"
-        },
-        {
-          "id": 19,
-          "cat": "Movies/HD",
-          "desc": "Movies/x265"
-        },
-        {
-          "id": 20,
-          "cat": "Movies/SD",
-          "desc": "Movies/XviD"
-        },
-        {
-          "id": 58,
-          "cat": "Movies/WEB-DL",
-          "desc": "Movies/WEB"
-        },
-        {
-          "id": 21,
-          "cat": "TV/SD",
-          "desc": "TV/480p"
-        },
-        {
-          "id": 22,
-          "cat": "TV/UHD",
-          "desc": "TV/4K"
-        },
-        {
-          "id": 23,
-          "cat": "TV/HD",
-          "desc": "TV/Bluray"
-        },
-        {
-          "id": 25,
-          "cat": "TV/SD",
-          "desc": "TV/DVD-Rip"
-        },
-        {
-          "id": 26,
-          "cat": "TV/Other",
-          "desc": "TV/Mobile"
-        },
-        {
-          "id": 28,
-          "cat": "TV",
-          "desc": "TV/Packs"
-        },
-        {
-          "id": 30,
-          "cat": "TV/HD",
-          "desc": "TV/x264"
-        },
-        {
-          "id": 31,
-          "cat": "TV/HD",
-          "desc": "TV/x265"
-        },
-        {
-          "id": 32,
-          "cat": "TV/SD",
-          "desc": "TV/XviD"
-        },
-        {
-          "id": 59,
-          "cat": "TV/WEB-DL",
-          "desc": "TV/WEB"
-        },
-        {
-          "id": 33,
-          "cat": "Console",
-          "desc": "Nintendo"
-        },
-        {
-          "id": 34,
-          "cat": "PC/Games",
-          "desc": "PC/Games"
-        },
-        {
-          "id": 43,
-          "cat": "TV/Anime",
-          "desc": "Anime"
-        },
-        {
-          "id": 61,
-          "cat": "TV/Anime",
-          "desc": "Anime/Packs"
-        },
-        {
-          "id": 62,
-          "cat": "Movies",
-          "desc": "Anime/Movies"
-        },
-        {
-          "id": 63,
-          "cat": "Movies",
-          "desc": "Anime/Movie Pack"
-        },
-        {
-          "id": 38,
-          "cat": "Audio",
-          "desc": "Music/Audio"
-        },
-        {
-          "id": 39,
-          "cat": "Audio/Lossless",
-          "desc": "Music/Flac"
-        },
-        {
-          "id": 41,
-          "cat": "Audio",
-          "desc": "Music/Packs"
-        },
-        {
-          "id": 42,
-          "cat": "Audio/Video",
-          "desc": "Music/Video"
-        },
-        {
-          "id": 44,
-          "cat": "Audio/Audiobook",
-          "desc": "Audio Books"
-        },
-        {
-          "id": 46,
-          "cat": "Books",
-          "desc": "Books"
-        },
-        {
-          "id": 48,
-          "cat": "TV/Documentary",
-          "desc": "Documentary"
-        },
-        {
-          "id": 49,
-          "cat": "Other",
-          "desc": "Educational"
-        },
-        {
-          "id": 51,
-          "cat": "PC/Mac",
-          "desc": "Mac"
-        },
-        {
-          "id": 1,
-          "cat": "PC/0day",
-          "desc": "Software"
-        },
-        {
-          "id": 54,
-          "cat": "XXX",
-          "desc": "XXX/0Day"
-        },
-        {
-          "id": 55,
-          "cat": "XXX/x264",
-          "desc": "XXX/Movies"
-        },
-        {
-          "id": 56,
-          "cat": "XXX/Pack",
-          "desc": "XXX/Packs"
-        }
-      ],
-      "search": {
-        "path": "torrents",
-        "query_param": "name",
-        "params": {
-          "view": "card",
-          "startYear": "{year}",
-          "endYear": "{year}",
-          "seasonNumber": "{season}",
-          "episodeNumber": "{episode}",
-          "tmdbId": "{tmdbId}",
-          "imdbId": "{imdbNumeric}",
-          "tvdbId": "{tvdbId}"
-        },
-        "category": {
-          "mode": "indexed",
-          "param": "categoryIds[{index}]",
-          "source": "native"
-        }
-      },
-      "search_source": "codebase"
     },
     {
       "id": "tracker:0magnet",
@@ -4381,364 +4146,6 @@
           "internel": "0",
           "order": "3",
           "by": "2"
-        }
-      },
-      "search_source": "prowlarr"
-    },
-    {
-      "id": "tracker:arabscene",
-      "name": "ArabScene",
-      "homepage": "https://arabscene.me/",
-      "hosts": [
-        "arabscene.me"
-      ],
-      "privacy": "private",
-      "language": "ar-AE",
-      "uses_api": false,
-      "codebase": "TS Special Edition",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 103,
-          "cat": "Other",
-          "desc": "منوعات"
-        },
-        {
-          "id": 105,
-          "cat": "Other",
-          "desc": "  |-- مسرحيات"
-        },
-        {
-          "id": 104,
-          "cat": "TV/Other",
-          "desc": "  |-- اسلاميات "
-        },
-        {
-          "id": 120,
-          "cat": "TV/Other",
-          "desc": "  |-- توك شــو"
-        },
-        {
-          "id": 106,
-          "cat": "PC/0day",
-          "desc": "  |-- دورات تعليمية "
-        },
-        {
-          "id": 117,
-          "cat": "TV/Foreign",
-          "desc": "مسلسلات مترجمة "
-        },
-        {
-          "id": 122,
-          "cat": "TV/Foreign",
-          "desc": "  |--  beIN "
-        },
-        {
-          "id": 123,
-          "cat": "TV/Foreign",
-          "desc": "  |-- OSN"
-        },
-        {
-          "id": 128,
-          "cat": "TV/Foreign",
-          "desc": "  |-- اجنبى"
-        },
-        {
-          "id": 160,
-          "cat": "TV/Foreign",
-          "desc": "  |-- تركى"
-        },
-        {
-          "id": 174,
-          "cat": "TV/Foreign",
-          "desc": "  |-- حلقات منفردة"
-        },
-        {
-          "id": 133,
-          "cat": "TV/Foreign",
-          "desc": "مسلسلات مدبلجة"
-        },
-        {
-          "id": 136,
-          "cat": "TV/Foreign",
-          "desc": "  |-- هندى"
-        },
-        {
-          "id": 140,
-          "cat": "TV/Foreign",
-          "desc": "  |-- اجنبى"
-        },
-        {
-          "id": 173,
-          "cat": "TV/Foreign",
-          "desc": "  |-- تركى"
-        },
-        {
-          "id": 175,
-          "cat": "TV/Foreign",
-          "desc": "  |-- حلقات منفردة"
-        },
-        {
-          "id": 56,
-          "cat": "TV",
-          "desc": "VIP"
-        },
-        {
-          "id": 81,
-          "cat": "TV",
-          "desc": "  |-- Full-Pack"
-        },
-        {
-          "id": 53,
-          "cat": "TV/Foreign",
-          "desc": "  |-- مسلسلات مدبلجة "
-        },
-        {
-          "id": 55,
-          "cat": "TV",
-          "desc": "  |-- مسلسلات عربية "
-        },
-        {
-          "id": 57,
-          "cat": "Movies",
-          "desc": "  |-- افلام عربية "
-        },
-        {
-          "id": 54,
-          "cat": "TV/Anime",
-          "desc": "  |-- الكرتون والانمى "
-        },
-        {
-          "id": 58,
-          "cat": "TV/WEB-DL",
-          "desc": "Web-DL"
-        },
-        {
-          "id": 65,
-          "cat": "Movies/WEB-DL",
-          "desc": "  |-- Arabic Movies"
-        },
-        {
-          "id": 66,
-          "cat": "TV/WEB-DL",
-          "desc": "  |-- Arabic Series"
-        },
-        {
-          "id": 67,
-          "cat": "TV/WEB-DL",
-          "desc": "  |-- Dubbed Series"
-        },
-        {
-          "id": 73,
-          "cat": "TV/WEB-DL",
-          "desc": "  |-- Full-Pack "
-        },
-        {
-          "id": 113,
-          "cat": "Movies/Foreign",
-          "desc": "افلام مترجمة "
-        },
-        {
-          "id": 121,
-          "cat": "Movies/Foreign",
-          "desc": "  |-- beIN"
-        },
-        {
-          "id": 125,
-          "cat": "Movies/Foreign",
-          "desc": "  |-- OSN"
-        },
-        {
-          "id": 115,
-          "cat": "Movies/Foreign",
-          "desc": "  |-- هندى  "
-        },
-        {
-          "id": 114,
-          "cat": "Movies/Foreign",
-          "desc": "  |-- اجنبى"
-        },
-        {
-          "id": 161,
-          "cat": "Movies/Foreign",
-          "desc": "  |-- تركى"
-        },
-        {
-          "id": 143,
-          "cat": "Movies/Foreign",
-          "desc": "افلام مدبلجة"
-        },
-        {
-          "id": 149,
-          "cat": "Movies/Foreign",
-          "desc": "  |-- beIN"
-        },
-        {
-          "id": 148,
-          "cat": "Movies/Foreign",
-          "desc": "  |-- OSN"
-        },
-        {
-          "id": 145,
-          "cat": "Movies/Foreign",
-          "desc": "  |-- هندى"
-        },
-        {
-          "id": 146,
-          "cat": "Movies/Foreign",
-          "desc": "  |-- اجنبى"
-        },
-        {
-          "id": 144,
-          "cat": "Movies/Foreign",
-          "desc": "  |-- تركى"
-        },
-        {
-          "id": 109,
-          "cat": "Audio",
-          "desc": "الموسيقى العربية "
-        },
-        {
-          "id": 110,
-          "cat": "Audio/Lossless",
-          "desc": "  |-- FLAC"
-        },
-        {
-          "id": 111,
-          "cat": "Audio/MP3",
-          "desc": "  |-- Mp3"
-        },
-        {
-          "id": 112,
-          "cat": "Audio",
-          "desc": "  |-- كليبات"
-        },
-        {
-          "id": 99,
-          "cat": "TV",
-          "desc": "المسلسلات العربية"
-        },
-        {
-          "id": 100,
-          "cat": "TV",
-          "desc": "  |-- مصرية"
-        },
-        {
-          "id": 139,
-          "cat": "TV",
-          "desc": "  |-- مغربية"
-        },
-        {
-          "id": 138,
-          "cat": "TV",
-          "desc": "  |-- تونسية"
-        },
-        {
-          "id": 172,
-          "cat": "TV",
-          "desc": "  |-- حلقات منفردة"
-        },
-        {
-          "id": 101,
-          "cat": "TV",
-          "desc": "  |-- خليجية"
-        },
-        {
-          "id": 102,
-          "cat": "TV",
-          "desc": "  |-- سورية"
-        },
-        {
-          "id": 84,
-          "cat": "TV/Documentary",
-          "desc": "الوثائقيات "
-        },
-        {
-          "id": 85,
-          "cat": "TV/Documentary",
-          "desc": "  |-- مترجمة"
-        },
-        {
-          "id": 87,
-          "cat": "TV/Documentary",
-          "desc": "  |-- عربية "
-        },
-        {
-          "id": 89,
-          "cat": "Movies",
-          "desc": "الافلام العربية"
-        },
-        {
-          "id": 95,
-          "cat": "Movies",
-          "desc": "  |-- 2000s"
-        },
-        {
-          "id": 137,
-          "cat": "Movies",
-          "desc": "  |-- 2010s"
-        },
-        {
-          "id": 49,
-          "cat": "Movies",
-          "desc": "  |-- 2020s"
-        },
-        {
-          "id": 98,
-          "cat": "Movies",
-          "desc": "  |-- 40s"
-        },
-        {
-          "id": 90,
-          "cat": "Movies",
-          "desc": "  |-- 50s"
-        },
-        {
-          "id": 91,
-          "cat": "Movies",
-          "desc": "  |-- 60s"
-        },
-        {
-          "id": 92,
-          "cat": "Movies",
-          "desc": "  |-- 70s"
-        },
-        {
-          "id": 93,
-          "cat": "Movies",
-          "desc": "  |-- 80s"
-        },
-        {
-          "id": 94,
-          "cat": "Movies",
-          "desc": "  |-- 90s"
-        },
-        {
-          "id": 4,
-          "cat": "Movies/Other",
-          "desc": "الرسوم المتحركة"
-        },
-        {
-          "id": 5,
-          "cat": "Movies/Other",
-          "desc": "  |-- مترجم"
-        },
-        {
-          "id": 6,
-          "cat": "Movies/Other",
-          "desc": "  |-- مدبلج"
-        }
-      ],
-      "search": {
-        "path": "browse.php",
-        "query_param": "keywords",
-        "params": {
-          "do": "search",
-          "search_type": "t_both",
-          "category": "0",
-          "include_dead_torrents": "true",
-          "sort": "added",
-          "order": "desc"
         }
       },
       "search_source": "prowlarr"
@@ -10573,6 +9980,16 @@
           "id": 3,
           "cat": "Books/Comics",
           "desc": "Comics & Graphic Novels"
+        },
+        {
+          "id": 4,
+          "cat": "Books/Technical",
+          "desc": "Scientific Articles"
+        },
+        {
+          "id": 5,
+          "cat": "Books/Mags",
+          "desc": "Magazines"
         }
       ],
       "search": {
@@ -13010,51 +12427,6 @@
       "search_source": "codebase"
     },
     {
-      "id": "tracker:cathoderaytube",
-      "name": "Cathode-Ray.Tube",
-      "homepage": "https://www.cathode-ray.tube/",
-      "hosts": [
-        "cathode-ray.tube"
-      ],
-      "privacy": "private",
-      "language": "en-GB",
-      "uses_api": false,
-      "codebase": "Luminance",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 13,
-          "cat": "PC/Games",
-          "desc": "Games"
-        },
-        {
-          "id": 4,
-          "cat": "Other",
-          "desc": "Misc"
-        },
-        {
-          "id": 1,
-          "cat": "Movies",
-          "desc": "Movies"
-        },
-        {
-          "id": 2,
-          "cat": "TV",
-          "desc": "TV"
-        },
-        {
-          "id": 3,
-          "cat": "Other",
-          "desc": "WOC"
-        }
-      ],
-      "search": {
-        "path": "torrents.php",
-        "query_param": "searchtext"
-      },
-      "search_source": "codebase"
-    },
-    {
       "id": "tracker:catorrent",
       "name": "Catorrent",
       "homepage": "https://catorrent.net/",
@@ -14908,6 +14280,51 @@
         }
       },
       "search_source": "prowlarr"
+    },
+    {
+      "id": "tracker:crt2fa",
+      "name": "CRT2FA",
+      "homepage": "https://www.cathode-ray.tube/",
+      "hosts": [
+        "cathode-ray.tube"
+      ],
+      "privacy": "private",
+      "language": "en-GB",
+      "uses_api": false,
+      "codebase": "Luminance",
+      "codebase_source": "prowlarr_comment",
+      "mappings": [
+        {
+          "id": 13,
+          "cat": "PC/Games",
+          "desc": "Games"
+        },
+        {
+          "id": 4,
+          "cat": "Other",
+          "desc": "Misc"
+        },
+        {
+          "id": 1,
+          "cat": "Movies",
+          "desc": "Movies"
+        },
+        {
+          "id": 2,
+          "cat": "TV",
+          "desc": "TV"
+        },
+        {
+          "id": 3,
+          "cat": "Other",
+          "desc": "WOC"
+        }
+      ],
+      "search": {
+        "path": "torrents.php",
+        "query_param": "searchtext"
+      },
+      "search_source": "codebase"
     },
     {
       "id": "tracker:cyanbug",
@@ -27448,56 +26865,6 @@
       ],
       "search": null,
       "search_source": null
-    },
-    {
-      "id": "tracker:hd-unit3d-api",
-      "name": "HD-UNiT3D",
-      "homepage": "https://hd-united.vn/",
-      "hosts": [
-        "hd-united.vn"
-      ],
-      "privacy": "private",
-      "language": "en-US",
-      "uses_api": true,
-      "codebase": "UNIT3D",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 1,
-          "cat": "Movies",
-          "desc": "Movie"
-        },
-        {
-          "id": 2,
-          "cat": "TV",
-          "desc": "TV"
-        },
-        {
-          "id": 3,
-          "cat": "Audio",
-          "desc": "Audio"
-        }
-      ],
-      "search": {
-        "path": "torrents",
-        "query_param": "name",
-        "params": {
-          "view": "card",
-          "startYear": "{year}",
-          "endYear": "{year}",
-          "seasonNumber": "{season}",
-          "episodeNumber": "{episode}",
-          "tmdbId": "{tmdbId}",
-          "imdbId": "{imdbNumeric}",
-          "tvdbId": "{tvdbId}"
-        },
-        "category": {
-          "mode": "indexed",
-          "param": "categoryIds[{index}]",
-          "source": "native"
-        }
-      },
-      "search_source": "codebase"
     },
     {
       "id": "tracker:hdarea",
@@ -44047,142 +43414,6 @@
       ],
       "search": null,
       "search_source": null
-    },
-    {
-      "id": "tracker:mesevilag",
-      "name": "MeseVilág",
-      "homepage": "https://mese-vilag.net/",
-      "hosts": [
-        "mese-vilag.net"
-      ],
-      "privacy": "private",
-      "language": "hu-HU",
-      "uses_api": false,
-      "codebase": "Custom",
-      "codebase_source": "unknown",
-      "mappings": [
-        {
-          "id": 1,
-          "cat": "TV/Anime",
-          "desc": "Anime/Cam"
-        },
-        {
-          "id": 2,
-          "cat": "TV/Anime",
-          "desc": "Anime/Eng"
-        },
-        {
-          "id": 21,
-          "cat": "TV/Anime",
-          "desc": "Anime/HD"
-        },
-        {
-          "id": 3,
-          "cat": "TV/Anime",
-          "desc": "Anime/Hun"
-        },
-        {
-          "id": 13,
-          "cat": "TV/Anime",
-          "desc": "Anime/Sorozat(Series)"
-        },
-        {
-          "id": 4,
-          "cat": "Movies",
-          "desc": "Családi/Cam(Family)"
-        },
-        {
-          "id": 5,
-          "cat": "Movies",
-          "desc": "Családi/Eng(Family)"
-        },
-        {
-          "id": 19,
-          "cat": "Movies/HD",
-          "desc": "Családi/HD(Family)"
-        },
-        {
-          "id": 6,
-          "cat": "Movies",
-          "desc": "Családi/Hun(Family)"
-        },
-        {
-          "id": 17,
-          "cat": "Movies",
-          "desc": "Családi/Romantikus/Cam(Family Romantic)"
-        },
-        {
-          "id": 16,
-          "cat": "Movies",
-          "desc": "Családi/Romantikus/Eng(Family Romantic)"
-        },
-        {
-          "id": 15,
-          "cat": "Movies",
-          "desc": "Családi/Romantikus/Hun(Family Romantic)"
-        },
-        {
-          "id": 18,
-          "cat": "TV",
-          "desc": "Családi/Romantikus/Sorozat(Family Romantic Series)"
-        },
-        {
-          "id": 14,
-          "cat": "TV",
-          "desc": "Családi/Sorozat(Family Series)"
-        },
-        {
-          "id": 8,
-          "cat": "Audio/Audiobook",
-          "desc": "Hangoskönyv(Audiobooks)"
-        },
-        {
-          "id": 9,
-          "cat": "PC/Games",
-          "desc": "Játék/ISO(Games)"
-        },
-        {
-          "id": 11,
-          "cat": "Console",
-          "desc": "Játék/Konzol(Console)"
-        },
-        {
-          "id": 10,
-          "cat": "PC/Games",
-          "desc": "Játék/RIP(Games)"
-        },
-        {
-          "id": 7,
-          "cat": "Books",
-          "desc": "Könyv(Books)"
-        },
-        {
-          "id": 20,
-          "cat": "Movies/HD",
-          "desc": "Romantikus/HD(Romantic)"
-        },
-        {
-          "id": 12,
-          "cat": "Audio",
-          "desc": "Zene/Hun(Music)"
-        }
-      ],
-      "search": {
-        "path": "letoltes.php",
-        "query_param": "search",
-        "params": {
-          "incldead": "1",
-          "sort": "4",
-          "type": "desc"
-        },
-        "category": {
-          "mode": "keyed",
-          "param": "c{id}",
-          "value": "1",
-          "source": "native"
-        }
-      },
-      "search_source": "prowlarr"
     },
     {
       "id": "tracker:metaltracker",
@@ -80249,6 +79480,11 @@
           "id": 16,
           "cat": "TV/Sport",
           "desc": "Sports"
+        },
+        {
+          "id": 17,
+          "cat": "Audio/Audiobook",
+          "desc": "audiobook"
         }
       ],
       "search": {
@@ -98515,93 +97751,6 @@
         "category": {
           "mode": "indexed",
           "param": "categoryIds[{index}]",
-          "source": "native"
-        }
-      },
-      "search_source": "codebase"
-    },
-    {
-      "id": "tracker:zrpt",
-      "name": "ZRPT (自然)",
-      "homepage": "https://naturept.top/",
-      "hosts": [
-        "naturept.top",
-        "zrpt.cc"
-      ],
-      "privacy": "private",
-      "language": "zh-CN",
-      "uses_api": false,
-      "codebase": "NexusPHP",
-      "codebase_source": "prowlarr_comment",
-      "mappings": [
-        {
-          "id": 412,
-          "cat": "TV/Documentary",
-          "desc": "Nature"
-        },
-        {
-          "id": 413,
-          "cat": "TV/Documentary",
-          "desc": "NatureWeb"
-        },
-        {
-          "id": 401,
-          "cat": "TV/Documentary",
-          "desc": "军事纪实"
-        },
-        {
-          "id": 402,
-          "cat": "TV/Documentary",
-          "desc": "生物自然"
-        },
-        {
-          "id": 403,
-          "cat": "TV/Documentary",
-          "desc": "餐饮美食"
-        },
-        {
-          "id": 404,
-          "cat": "TV/Documentary",
-          "desc": "人文记录"
-        },
-        {
-          "id": 405,
-          "cat": "TV/Documentary",
-          "desc": "宇宙星球"
-        },
-        {
-          "id": 406,
-          "cat": "TV/Documentary",
-          "desc": "音乐视频"
-        },
-        {
-          "id": 407,
-          "cat": "TV/Documentary",
-          "desc": "体育运动"
-        },
-        {
-          "id": 409,
-          "cat": "TV/Documentary",
-          "desc": "其它"
-        },
-        {
-          "id": 415,
-          "cat": "TV/Documentary",
-          "desc": "旅游风景"
-        },
-        {
-          "id": 416,
-          "cat": "TV/Documentary",
-          "desc": "纪录片"
-        }
-      ],
-      "search": {
-        "path": "torrents.php",
-        "query_param": "search",
-        "category": {
-          "mode": "keyed",
-          "param": "cat{id}",
-          "value": "1",
           "source": "native"
         }
       },
